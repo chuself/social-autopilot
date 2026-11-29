@@ -93,7 +93,12 @@ charts beyond the trend, or figures you name yourself.
   The studio draws every document and screen itself.
 - Claims about Operra only from the approved facts. Never invent figures, percentages or clients.
 - "narration": 30-45 words, natural spoken {LANG}, telling the same story as the scenes in order,
-  naming Operra once. No figures.
+  naming Operra once (never in the first sentence). No figures.
+- The "place" line and the narration's first sentence talk TO one hotel owner, never narrate the picture
+  like a caption: problem first in his own words, wide enough for every hotel (no detail that leaves some
+  out), one spoken turn (right? / so / sio? / basi / kumbe / "it's not the …, it's the …"), and no ad
+  shapes ("that's where we come in", "X changes that", "say goodbye to", "discover", "hapo ndipo
+  tunapoingia", "… linabadilisha hilo", "gundua", "Je, umechoka na…"). Owner's ruling 2026-11-29.
 - "eyebrow": the topic in 1-3 words. "cta": "{CTA}".`;
 
 /**

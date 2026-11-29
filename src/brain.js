@@ -31,6 +31,20 @@ ${list}
 }
 
 /**
+ * How every opening sounds, Swahili and English (owner's ruling 2026-11-29, shared with the campaign-script
+ * skill and Kiwanda: .claude/skills/campaign-script/references/openings.md). Goes into every writer prompt.
+ */
+export const OPENING_RULES = `- THE OPENING (the hook, the first slide, a caption's first line): talk TO one hotel owner or manager,
+  never narrate a picture like a caption ("The front desk is busy." is a caption; "Your front desk is
+  full again, right?" is a person talking). Problem first, in the words he says to himself. Wide enough
+  for every hotel: name a situation every owner is in, never one detail that leaves some out. One
+  spoken turn (right? / so / turns out / it's not the …, it's the …; sio? / basi / kumbe / ila /
+  "tatizo sio …, ni …"). No ad shapes: "that's where we come in", "X changes that", "say goodbye to",
+  "discover", "introducing", "are you tired of", "look no further", "hapo ndipo tunapoingia",
+  "… linabadilisha hilo", "gundua", "Je, umechoka na…". No product name in the opening. The first
+  line is short enough to say in one breath: at most 10 words, one thought, one turn.`;
+
+/**
  * Sentence case for a line the model wrote in Title Case ("Nadhani Uliithibitisha: Kosa La Chumba",
  * plan-test 2026-11-20). Only when most words are capitalised; names, acronyms and the word after a
  * colon or a full stop keep their capital.
@@ -189,6 +203,7 @@ Return ONLY JSON:
 
 Rules:
 - "beats" appear one at a time on screen. Each is at most 7 words. The first is the hook.
+${OPENING_RULES}
 - The last beat names the payoff, not the product.
 - "narration" is 30-45 words, spoken naturally, and must cover the same ground as the
   beats without reading them word for word.
@@ -268,6 +283,7 @@ Return ONLY JSON:
 
 Rules:
 - Slide 1 is the hook: a problem the reader recognises. No product name.
+${OPENING_RULES}
 - Middle slides carry ONE idea each and must build, not restate.
 - The last slide names the payoff and carries the call to action.
 ${sceneBrief(look, city, "carousel")}
@@ -475,6 +491,7 @@ Return ONLY a JSON object with these keys:
 - "body": 15-30 words expanding the headline. Plain, specific.
 - "cta": 2-4 words (e.g. "See it work", "Book a demo").
 - "caption": 40-90 words for the post itself. Opens with a hook a hotelier would recognise.
+${OPENING_RULES}
   Do NOT include any URL or phone number — the link is appended automatically.
   Line breaks allowed. At most one emoji, only if it genuinely helps.
 - "hashtags": array of 3-5 hashtags, relevant, no spam.
