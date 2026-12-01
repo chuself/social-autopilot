@@ -18359,5 +18359,111 @@
       "facebook:1049514968255534_122188062711351110",
       "instagram:18098665238689349"
     ]
+  },
+  {
+    "id": "operra-2026-12-01-13-industry-note",
+    "eyebrow": "Revenue Integrity",
+    "headline": "Unauthorised rate edits quietly erode hotel margins",
+    "body": "When room rates drop without approval, yield suffers. Transparent logs keep pricing consistent across every shift.",
+    "cta": "See how it works",
+    "caption": "Turns out, that discounted room wasn't on the rate sheet. Across lakeside properties in Mwanza, silent rate adjustments for friends or walk-ins slowly drain monthly margins. Without accountability, staff can override pricing without leaving a trace. Real operational integrity requires complete visibility. Operra binds every rate edit to a specific user, role, and timestamp, keeping full historical logs across financial and front office views. When every change stays visible, room revenue stays protected.",
+    "hashtags": [
+      "#TanzaniaHospitality",
+      "#HotelManagement",
+      "#MwanzaHotels",
+      "#HotelOperations"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a dark polished wooden desk inside a lakeside hotel in Mwanza, with Lake Victoria soft in the background. Arranged with intent across the surface are seven objects: a heavy brass room key with a leather fob, a metal desk calculator, a ceramic cup on a coaster, reading glasses, a plain untitled dark-green cloth notebook, a brass pen, and a stack of blank off-white paper. Hands rest at the top edge. Composition: overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. Light/tone: even soft daylight from a nearby window, mid-tone, true colours. Treatment: crisp editorial still-life photography, soft natural shadows, tactile materials. Visual calm zone across the center.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "audit-center",
+    "angle": "a room rate lowered for a friend",
+    "backgroundPath": "state/bg/operra-2026-12-01-13-industry-note.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-01T10:00:00.000Z",
+    "createdAt": "2026-12-01T08:30:57.448Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2262397504
+  },
+  {
+    "id": "operra-2026-12-01-16-feature-spotlight",
+    "eyebrow": "Kumbukumbu za Wageni",
+    "headline": "Mgeni wa mara ya tatu sio mgeni mpya mapokezi",
+    "body": "Mfumo unahifadhi historia ya kila stay, vitambulisho vya NIDA au pasipoti kwenye fomu moja, na kutoa taarifa ya VIP mgeni anaporudi.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mgeni anarudi Moshi mara ya tatu, kumbe bado anaulizwa jina?\n\nInakatisha tamaa mgeni wa kawaida anapochukuliwa kama mgeni mpya kila anapofika mapokezi. Operra inahifadhi historia ya mgeni kwa kila stay, pamoja na NIDA na pasipoti kwenye fomu moja. Akistahili daraja la VIP au kampuni, mfumo unatoa taarifa hiyo moja kwa moja. Pia kila mara mfanyakazi anapofungua profaili, mfumo unahifadhi kumbukumbu dhidi ya mfanyakazi aliyeifungua.",
+    "hashtags": [
+      "#MoshiHotels",
+      "#TanzaniaHospitality",
+      "#HotelManagement",
+      "#OperraTech"
+    ],
+    "imagePrompt": "Overhead view looking straight down onto a warm sandstone counter inside a highland lodge in Moshi, where seven related arrival preparation items are arranged with intent. Soft daylight streams evenly from a nearby window, illuminating tactile natural materials in true mid-tone colors. Right of centre, a plain, untitled dark-brown leather binder lies flat beside blank, unprinted cream paper sheets. Nearby sit a heavy brass key tag stamped with a simple number, a small woven basket of fresh coffee cherries, a brass pen, and a polished wooden tray holding two ceramic cups. In the soft-focus background, a receptionist is seen from behind in neat attire. The centre band remains visually quiet with smooth sandstone texture and soft shadows.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Moshi",
+    "series": null,
+    "feature": "guest-crm",
+    "angle": "the loyal guest treated like a stranger on the third visit",
+    "backgroundPath": "state/bg/operra-2026-12-01-16-feature-spotlight.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-01T13:00:00.000Z",
+    "createdAt": "2026-12-01T08:31:35.111Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1435726296
+  },
+  {
+    "id": "operra-2026-12-01-20-pain-point",
+    "eyebrow": "Mgahawa Na Baa",
+    "headline": "Kuhamisha meza katikati ya chakula bila kuvuruga bili",
+    "body": "Mgeni akiomba kuhamia meza ya terrace, hamisha oda na bili kwa mara moja. Mfumo unahakikisha meza mpya haijahifadhiwa na mgeni mwingine.",
+    "cta": "Tazama inavyofanya kazi",
+    "caption": "Wateja wameomba kuhamia meza ya terrace katikati ya mlo, sio? Basi mhudumu anaanza kuhangaika kuhamisha oda kwa mkono, au mbaya zaidi meza ya nje ilikuwa tayari imehifadhiwa. Operra inakuonyesha ramani nzima ya mgahawa wako Dar es Salaam. Ukihamisha meza kwenye kioo, oda, mhudumu na bili yote inahama papo hapo bila kupoteza kumbukumbu wala kuingiliana na reservations zingine.",
+    "hashtags": [
+      "#HotelOps",
+      "#TanzaniaHospitality",
+      "#RestaurantManagement",
+      "#OperraTech"
+    ],
+    "imagePrompt": "Setting : a seafront hotel terrace along the Msasani Peninsula in Dar es Salaam. Moment : table adjustments during lunch service. Hero detail : right of centre, a plain, untitled charcoal-grey leather bill folder lying flat. Story props : a brass table number block showing number 14, two crystal glasses, a ceramic bowl of cashews, a folded white linen napkin, and silver cutlery. People : none visible. Look : Composition : overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. Light/tone : even soft daylight, mid-tone, true colours. Treatment : crisp editorial still-life photography, soft natural shadows, tactile materials. Calm zone : keep the left half of the frame, from the middle down to the bottom, visually quiet with plain teak wood texture.",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "table-management",
+    "angle": "a couple asks to move to the terrace mid-meal",
+    "backgroundPath": "state/bg/operra-2026-12-01-20-pain-point.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-01T17:00:00.000Z",
+    "createdAt": "2026-12-01T08:31:47.617Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 4018385125
   }
 ]
