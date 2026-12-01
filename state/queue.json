@@ -18391,7 +18391,7 @@
     ],
     "scheduledFor": "2026-12-01T10:00:00.000Z",
     "createdAt": "2026-12-01T08:30:57.448Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 2262397504,
     "reel": {
@@ -18418,10 +18418,14 @@
         "images: could not be inspected (vision unavailable)"
       ],
       "builtAt": "2026-12-01T09:24:20.857Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-01T10:31:11.297Z",
+      "postIds": [
+        "instagram:17998644060073305",
+        "facebook:1818605202731976"
+      ]
     },
-    "lastAttempt": "2026-12-01T09:29:24.492Z",
-    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
+    "lastAttempt": "2026-12-01T10:31:11.297Z"
   },
   {
     "id": "operra-2026-12-01-16-feature-spotlight",
