@@ -18461,7 +18461,30 @@
     "createdAt": "2026-12-01T08:31:35.111Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1435726296
+    "bgSeed": 1435726296,
+    "reel": {
+      "file": "operra-2026-12-01-16-feature-spotlight.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-01-16-feature-spotlight.mp4",
+      "beats": [
+        "Mgeni anarudi, bado anaulizwa jina?",
+        "Historia ya kila mgeni ipo wazi",
+        "Taarifa zote kwenye fomu moja",
+        "Mgeni anapokelewa kama mwenyeji"
+      ],
+      "narration": "Mgeni anarudi hotelini mara kadhaa, kumbe mapokezi bado wanamchukulia kama mgeni mpya, sio? Operra inakusanya historia ya kila ukaaji, vitambulisho, na hadhi ya VIP moja kwa moja. Mhudumu anajua mgeni wake mapema, na mgeni anajisikia nyumbani kila anapowasili.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:frontdesk",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-01T11:44:11.102Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-01-20-pain-point",
