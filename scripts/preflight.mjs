@@ -200,6 +200,25 @@ await check(
   { group: "code" }
 );
 
+// Photo edits (src/edit.js) are optional: a fault here never stops a post, but it would quietly
+// stop the same-place pairs, so it is reported. The gateway is asked for its status only (free).
+await check(
+  "photo edits (same place, lettering repair)",
+  async () => {
+    const { editBlocked, editsToday, calmErrors } = await import("../src/edit.js");
+    if (calmErrors("take away the heap of suitcases and the waiting guests").length) throw new Error("calmErrors rejects a good calm");
+    if (!calmErrors("stand the bell upright").length) throw new Error("calmErrors lets a move through");
+    const why = editBlocked();
+    if (why && /not set/.test(why)) throw new Error(why);
+    const r = await fetch(`${process.env.MOSS_EDIT_URL.replace(/\/$/, "")}/status`, { headers: { authorization: `Bearer ${process.env.MOSS_API_KEY}` }, signal: AbortSignal.timeout(30_000) });
+    if (!r.ok) throw new Error(`edit gateway status ${r.status}`);
+    const s = await r.json();
+    if (s.off) throw new Error("edit gateway is switched off");
+    return `${editsToday()} used today${why ? ` (${why})` : ""}; gateway $${s.estimated_spend_usd} of $${s.cap_usd} this month`;
+  },
+  { group: "code", level: "warn", net: true }
+);
+
 // An ink slot is only safe if the ink engine can draw a reel here: its textures
 // are in the repo and a known-good brief composes. Dry, no render.
 await check(

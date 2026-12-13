@@ -39,6 +39,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MOSS_URL: ${{ secrets.MOSS_URL }}
+          MOSS_EDIT_URL: ${{ secrets.MOSS_EDIT_URL }}
           MOSS_API_KEY: ${{ secrets.MOSS_API_KEY }}
           QUEUE_FILE: state/frames/test-queue.json
         run: |

@@ -271,6 +271,31 @@ drawable.forEach((r, i) => {
   if (d.seed) r.bgSeed = d.seed;
 });
 
+// Same place, twice (src/edit.js): a carousel whose photo shows a visible problem, with an
+// "imageCalm" saying what to take away, opens on that photo and closes on the same place with the
+// trouble edited out. Edits run back to back so the GPU starts once. If the edit cannot be made
+// (budget, gateway) or comes back lettered, the last slide is words only rather than the problem.
+{
+  const { editImage, calmErrors, calmPrompt, hasLettering } = await import("./edit.js");
+  for (const r of planned) {
+    if (!r.imageCalm) continue;
+    const bad = calmErrors(r.imageCalm);
+    if (r.format !== "carousel" || !r.backgroundPath || bad.length) {
+      if (bad.length) console.warn(`  ${r.id}: calm dropped (${bad.join(", ")})`);
+      if (r.format === "carousel" && r.backgroundPath) r.calmMissing = true;
+      delete r.imageCalm;
+      continue;
+    }
+    const out = path.join(ROOT, "state", "bg", `${r.id}-calm.png`);
+    const f = await editImage(path.join(ROOT, r.backgroundPath), calmPrompt(r.imageCalm), out, { feature: "plan-pair", post: r.id, kind: "pair" });
+    if (f && (await hasLettering(f, { post: r.id })) !== true) r.calmPath = path.relative(ROOT, f).split(path.sep).join("/");
+    else {
+      if (f) console.warn(`  ${r.id}: the calm version came back with lettering; the last slide is words only`);
+      r.calmMissing = true;
+    }
+  }
+}
+
 // One post that cannot be drawn is dropped on its own; it never takes the rest of the plan with it.
 const failed = new Set();
 for (const record of planned) {
@@ -293,6 +318,9 @@ for (const record of planned) {
           // In the app look one photo opens and closes the carousel; a middle slide without a
           // screen is words only, not the same photo again.
           ...(record.template === "app" && i > 0 && i < slides.length - 1 && !slide.screen ? { backgroundPath: null } : {}),
+          // the hook shows the place with its problem; the last slide shows it calm (or words only)
+          ...(i === slides.length - 1 && record.calmPath ? { backgroundPath: record.calmPath } : {}),
+          ...(i === slides.length - 1 && i > 0 && record.calmMissing ? { backgroundPath: null } : {}),
           // Only the last slide asks for anything.
           cta: i === slides.length - 1 ? record.cta : "",
         },

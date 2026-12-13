@@ -17,5 +17,10 @@
       "hour": 20,
       "format": "poster"
     }
-  ]
+  ],
+  "edits": {
+    "enabled": true,
+    "perDay": 3,
+    "note": "Ideogram 4.6 photo edits (src/edit.js): same-place before/after + lettering repair. Owner OK 2026-12-13; gateway cap $29."
+  }
 }

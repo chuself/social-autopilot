@@ -67,6 +67,8 @@ for (const h of history) {
       look: post.look ?? null,
       // Did it show the real Operra app (studio/screens.mjs, from 2026-11-20) or drawn/no screens?
       screens: post.screen || post.slides?.some((x) => x.screen) || post.reel?.scenes?.some((x) => String(x).startsWith("app:")) ? "real" : "drawn",
+      // Same place before and after (src/edit.js, from 2026-12-13) or not.
+      place: post.calmPath || post.reel?.pair ? "same-place" : "single",
       headline: post.headline,
       ...stats,
     });
@@ -125,7 +127,7 @@ await writeFile(path.join(ROOT, "state", "top-performers.json"), JSON.stringify(
 // The shape a future fleet could pool: what was varied, what happened, how many
 // times, and how much to trust it.
 const lessons = [];
-for (const dimension of ["pillar", "format", "language", "look", "screens"]) {
+for (const dimension of ["pillar", "format", "language", "look", "screens", "place"]) {
   lessons.push(...learn(posts, dimension));
 }
 await writeFile(

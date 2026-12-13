@@ -54,6 +54,7 @@ jobs:
           # reached, background.js falls through to the free providers and the
           # day still gets a picture.
           MOSS_URL: ${{ secrets.MOSS_URL }}
+          MOSS_EDIT_URL: ${{ secrets.MOSS_EDIT_URL }}
           MOSS_API_KEY: ${{ secrets.MOSS_API_KEY }}
           # --replace destroys planned work, so it has to be able to say what it
           # threw away and hand over any reel that was already filmed.

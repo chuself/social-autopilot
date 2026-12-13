@@ -120,6 +120,9 @@ if (cfg.studio !== false && process.env.STUDIO !== "0") {
         attempts: (r.report.attempt ?? 0) + 1,
         warnings: r.report.problems.filter((p) => p.warn).map((p) => `${p.check}: ${p.msg}`).slice(0, 5),
         hasVoice: Boolean(r.meta?.voice),
+        // same place before/after, and any lettering taken off by an edit (src/edit.js)
+        ...(r.meta?.pair ? { pair: r.meta.pair.calm } : {}),
+        ...(r.meta?.repaired?.length ? { repaired: r.meta.repaired } : {}),
       };
     } else {
       fallbackWhy = `checker: ${r.report.problems.filter((p) => !p.warn).slice(0, 3).map((p) => `${p.check} ${p.msg}`).join("; ")}`;
@@ -192,6 +195,8 @@ post.reel = {
   hasVoice: studio ? studio.hasVoice : Boolean(audio),
   engine: studio ? (brief?.style === "ink" ? "studio-ink" : "studio") : "classic",
   ...(studio ? { scenes: studio.scenes, attempts: studio.attempts, warnings: studio.warnings } : {}),
+  ...(studio?.pair ? { pair: studio.pair } : {}),
+  ...(studio?.repaired ? { repaired: studio.repaired } : {}),
   ...(fallbackWhy ? { fallback: fallbackWhy } : {}),
   builtAt: new Date().toISOString(),
   status: "ready",

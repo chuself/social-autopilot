@@ -278,6 +278,7 @@ Return ONLY JSON:
   "caption": "40-90 words, the post caption",
   "hashtags": ["3-5"],
   "imagePrompt": "one background description used across every slide",
+  "imageCalm": "optional, see the rule below; leave it out when it does not fit",
   "cta": "2-4 words for the last slide"
 }
 
@@ -288,6 +289,14 @@ ${OPENING_RULES}
 - The last slide names the payoff and carries the call to action.
 ${sceneBrief(look, city, "carousel")}
   One picture sits behind every slide, so make it about the carousel's whole idea.
+- "imageCalm" (optional): when slide 1's problem is something a camera can SEE in a place (things
+  piled up, people waiting, a mess), make "imagePrompt" show that problem, big and in the middle of
+  the frame, and add "imageCalm": what to TAKE AWAY from that same photo, starting "take away",
+  4-30 words. Slide 1 shows the problem and the last slide shows the very same place with it taken
+  away. Example: "take away the heap of suitcases, the waiting guests and the tray on the floor".
+  ONLY take things away (never move, stand up, straighten, add or replace). Nothing that carries
+  writing, no digits. Leave it out when the problem cannot be seen (a wrong rate, a missing report)
+  or slide 1 is not a problem; then "imagePrompt" stays about the carousel's whole idea.
 - ${language === "sw"
       ? "Write EVERY field in natural Tanzanian Kiswahili, as a hotelier speaks."
       : "Write in English."}

@@ -14,6 +14,7 @@
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { compose, validateBrief } from "./compose.mjs";
@@ -24,17 +25,29 @@ import { renderPage } from "./render.mjs";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SFX_BUS = 0.6; // effects bus, about -4.4 dB under unity
 
-export async function makeReel(brief, { out, voice = null, work = null, fps = 30, brandId = "operra", reuse = false, pageOnly = false, reseed = {} } = {}) {
+export async function makeReel(brief, { out, voice = null, work = null, fps = 30, brandId = "operra", reuse = false, pageOnly = false, reseed = {}, override = {} } = {}) {
   validateBrief(brief);
   const dir = work ?? path.join(ROOT, "state", "frames", "studio", brief.id ?? "reel");
   mkdirSync(dir, { recursive: true });
   const brand = { ...JSON.parse(readFileSync(path.join(ROOT, "brands", brandId, "brand.json"), "utf8")), id: brandId };
   if (brief.style === "ink") return makeInk(brief, brand, dir, { out, voice, fps, reuse, pageOnly });
 
+  // Same place, twice (src/edit.js): with a "calm" the hook is MOSS's photo of the problem, and the
+  // payoff is that same photo with the trouble taken away by an edit. The payoff's own prompt is
+  // then not drawn; it is kept only as the fallback if the edit cannot be made.
+  const last = brief.scenes.length - 1;
+  const { editBlocked, editImage, calmPrompt, calmErrors } = await import("../src/edit.js");
+  const pairing = Boolean(brief.calm) && !calmErrors(brief.calm).length && brief.scenes[0]?.type === "place" && brief.scenes[last]?.type === "payoff"
+    && typeof brief.scenes[0].image === "string" && !existsSync(path.resolve(brief.scenes[0].image))
+    && (!editBlocked() || (reuse && existsSync(path.join(dir, "s-calm.png"))));
+
   // Images: existing files are used as they are; prompts go to MOSS together.
   const jobs = [];
   const scenes = brief.scenes.map((s, i) => {
     if (!s.image) return { ...s };
+    // a repaired picture (lettering taken off by an edit) stands in for the drawn one; its prompt stays for a redraw
+    if (override[i] && existsSync(override[i])) return { ...s, image: override[i], imagePrompt: s.image, imageSeed: reseed[i] ?? s.seed, repaired: true };
+    if (pairing && i === last) return { ...s, imagePrompt: s.image, image: null, pairedTo: 0 };
     if (existsSync(path.resolve(s.image))) return { ...s, image: path.resolve(s.image) };
     const file = path.join(dir, `s${i}.png`);
     // --reuse: an image already made for this scene is kept (iterating on layout costs nothing)
@@ -54,6 +67,28 @@ export async function makeReel(brief, { out, voice = null, work = null, fps = 30
       scenes[jobs[k].i].image = d.file;
       scenes[jobs[k].i].imageSeed = d.seed;
     });
+  }
+  let pair = null;
+  if (pairing) {
+    const hook = scenes[0].image; // the problem, as drawn (or as repaired)
+    const file = path.join(dir, "s-calm.png");
+    const key = `${file}.key.txt`;
+    const want = `${createHash("sha1").update(readFileSync(hook)).digest("hex")}\n${brief.calm}`; // same photo + same calm = same edit
+    const calm = reuse && existsSync(file) && existsSync(key) && readFileSync(key, "utf8") === want
+      ? file
+      : await editImage(hook, calmPrompt(brief.calm), file, { feature: "reel-pair", post: brief.id, kind: "pair" });
+    if (calm) {
+      writeFileSync(key, want);
+      scenes[last] = { ...scenes[last], image: calm, imageSeed: scenes[0].imageSeed };
+      pair = { calm: brief.calm };
+    } else {
+      // no edit today: the payoff draws its own place, as before
+      const { generateBackgrounds } = await import("../src/background.js");
+      const out = path.join(dir, `s${last}.png`);
+      const [d] = await generateBackgrounds([{ i: last, prompt: scenes[last].imagePrompt, outFile: out, aspect: "9:16", seed: reseed[last] ?? brief.scenes[last].seed }], { fallbackProviders: false });
+      if (!d?.file) throw new Error(`scene ${last + 1}: no image could be made`);
+      scenes[last] = { ...scenes[last], image: d.file, imageSeed: d.seed, pairedTo: undefined };
+    }
   }
   const imageFiles = scenes.map((s) => s.image ?? null);
   for (const s of scenes) if (s.image) s.image = `file:///${s.image.replace(/\\/g, "/")}`;
@@ -84,7 +119,7 @@ export async function makeReel(brief, { out, voice = null, work = null, fps = 30
   const meta = { id: brief.id, out, duration: reel.duration, cuts: reel.cuts, joins: reel.joins, ledger: reel.ledger, cues: reel.cues, voice: voiceFile,
     windows: reel.windows, endAt: reel.endAt, allowed: reel.allowed, imageFiles,
     images: scenes.map((s) => (s.imagePrompt ? { prompt: s.imagePrompt, seed: s.imageSeed } : null)),
-    screens: scenes.map((s) => s.seqInfo ?? null) };
+    screens: scenes.map((s) => s.seqInfo ?? null), pair, repaired: scenes.map((s, i) => (s.repaired ? i : -1)).filter((i) => i >= 0) };
   writeFileSync(path.join(dir, "reel.json"), JSON.stringify(meta, null, 1));
   if (pageOnly) return { ...meta, page, dir };
   await finish(page, voiceFile, reel.cues, reel.duration, dir, out, fps);
@@ -172,6 +207,8 @@ async function makeInk(brief, brand, dir, { out, voice, fps, reuse, pageOnly }) 
 export async function produceReel(brief, opts = {}) {
   const { checkReel } = await import("./check.mjs");
   let reseed = {};
+  const override = {}; // scene index -> a repaired picture (lettering edited off)
+  const repaired = new Set();
   let last;
   for (let attempt = 0; attempt <= 2; attempt++) {
     // Ink has no images to redraw, but its camera moves, scene variants and
@@ -180,7 +217,7 @@ export async function produceReel(brief, opts = {}) {
       console.log(`  check: redrawing the ink reel with a new seed (attempt ${attempt + 1})`);
       brief = { ...brief, seed: `${brief.id}#${attempt + 1}` };
     }
-    const meta = await makeReel(brief, { ...opts, reuse: opts.reuse || attempt > 0, reseed });
+    const meta = await makeReel(brief, { ...opts, reuse: opts.reuse || attempt > 0, reseed, override });
     last = await checkReel(meta.dir, meta.out);
     last.attempt = attempt;
     if (last.ok) return { ok: true, meta, report: last };
@@ -191,11 +228,34 @@ export async function produceReel(brief, opts = {}) {
     // Only a MOSS prompt can be redrawn; a supplied file with a fault is final.
     const canRedraw = (p) => p.fix === "reimage" && p.scene && meta.images[Number(p.scene.slice(1))]?.prompt;
     const hard = last.problems.filter((p) => !p.warn && !canRedraw(p));
-    const redraw = [...new Set(last.problems.filter(canRedraw).map((p) => Number(p.scene.slice(1))))];
-    if (hard.length || !redraw.length || attempt === 2) return { ok: false, meta, report: last };
+    // A paired payoff is an edit of the hook's photo: redrawing it means redrawing scene 1.
+    const sceneOf = (p) => { const i = Number(p.scene.slice(1)); return meta.pair && i === meta.images.length - 1 ? 0 : i; };
+    if (hard.length || attempt === 2) return { ok: false, meta, report: last };
+    // Lettering alone is repaired with an edit (src/edit.js) before the picture is thrown away:
+    // the photo was right, only the words on it were wrong. Once per scene; a second fault redraws.
+    const faults = last.problems.filter(canRedraw);
+    const repairable = [...new Set(faults.filter((p) => /^lettering/.test(p.msg)).map((p) => Number(p.scene.slice(1))))]
+      .filter((i) => !repaired.has(i) && !faults.some((p) => Number(p.scene.slice(1)) === i && !/^lettering/.test(p.msg)) && !(meta.pair && i === meta.images.length - 1));
+    const fixedNow = new Set();
+    for (const i of repairable) {
+      const { editImage, REPAIR } = await import("../src/edit.js");
+      const file = path.join(meta.dir, `s${i}-repaired.png`);
+      if (await editImage(meta.imageFiles[i], REPAIR, file, { feature: "reel-repair", post: brief.id, kind: "repair" })) {
+        override[i] = file;
+        repaired.add(i);
+        fixedNow.add(i);
+      }
+    }
+    const redraw = [...new Set(faults.map(sceneOf).filter((i) => !fixedNow.has(i)))];
+    if (!redraw.length && !fixedNow.size) return { ok: false, meta, report: last };
     reseed = {};
-    for (const i of redraw) reseed[i] = 7919 * (attempt + 1) + i * 104729 + ((meta.images[i]?.seed ?? 0) % 100000);
-    console.log(`  check: redrawing scene(s) ${redraw.map((i) => i + 1).join(", ")} (attempt ${attempt + 2})`);
+    for (const i of redraw) {
+      reseed[i] = 7919 * (attempt + 1) + i * 104729 + ((meta.images[i]?.seed ?? 0) % 100000);
+      delete override[i]; // a redrawn scene drops its repair
+      repaired.delete(i);
+    }
+    if (fixedNow.size) console.log(`  check: lettering taken off scene(s) ${[...fixedNow].map((i) => i + 1).join(", ")} by an edit (attempt ${attempt + 2})`);
+    if (redraw.length) console.log(`  check: redrawing scene(s) ${redraw.map((i) => i + 1).join(", ")} (attempt ${attempt + 2})`);
   }
   return { ok: false, report: last };
 }

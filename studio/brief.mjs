@@ -14,6 +14,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { completeJson } from "../src/llm.js";
 import { setUsageContext } from "../src/usage.js";
+import { calmErrors } from "../src/edit.js";
 import { compose, validateBrief } from "./compose.mjs";
 import { composeInk } from "./ink/engine.mjs";
 import { factsFor, topicBlock, topicOf } from "../src/topics.js";
@@ -146,6 +147,27 @@ const INK_RULE = `- This reel is DRAWN, not photographed: hand-drawn line art wi
 `;
 
 /**
+ * Same place, twice (src/edit.js, owner's go-ahead 2026-12-13). Photo reels only: the hook's photo
+ * shows the problem, and the studio edits the trouble OUT of that same photo for the payoff.
+ */
+const CALM_RULE = `
+## Same place, before and after (optional, top-level field "calm")
+- When the hook's problem is something a camera can SEE in a place (things piled up, people waiting,
+  mess, a mess on the floor), draw that problem in the "place" image, then add "calm": what to TAKE
+  AWAY from that same photo so it reads calm, starting "take away", 4-30 words. The studio removes it
+  and shows the very same place calm at the payoff, so the story ends where it began.
+- Example. place image: "...a heap of suitcases and duffel bags in the middle of the marble floor
+  beside the counter, guests seen from behind waiting with arms folded, a tray dropped on the floor..."
+  calm: "take away the heap of suitcases and bags, the waiting guests and the tray on the floor".
+- ONLY take things away. Never ask to move, stand up, straighten, add or replace anything: the editor
+  draws those wrong. The problem objects should be big and in the middle of the picture.
+- Nothing that carries writing, no digits. Still write the payoff's own image (used only if the edit
+  cannot be made).
+- Leave "calm" out when the problem cannot be seen (a wrong rate, a missing report) or the hook is
+  a question rather than a visible problem.
+`;
+
+/**
  * The real app. When the post's feature has footage in the screen library, the reel shows the
  * actual Operra v2 app (the demo hotel's recording) instead of a drawn screen, and the line under
  * it may only say what that step's own words say.
@@ -226,8 +248,8 @@ ${topicBlock(topic, brandId)}${!real && topic?.feature.reel?.scenes ? `Scenes th
 ` : ""}${recentShapes(post) ? `Scene shapes used by the last reels (pick a different one if the subject allows): ${recentShapes(post)}
 ` : ""}
 ${spec}
-${real ? APP_RULE(real, ink) : ""}
-Return ONLY JSON: {"narration": "...", "eyebrow": "...", "cta": "${cta}", "scenes": [ ... ]}`;
+${real ? APP_RULE(real, ink) : ""}${ink ? "" : CALM_RULE}
+Return ONLY JSON: {"narration": "...", "eyebrow": "...", "cta": "${cta}", ${ink ? "" : '"calm": "only when it fits, else leave it out", '}"scenes": [ ... ]}`;
 
   setUsageContext({ feature: "reel-brief", post: post.id });
   let errors = [];
@@ -244,6 +266,16 @@ Return ONLY JSON: {"narration": "...", "eyebrow": "...", "cta": "${cta}", "scene
     }
     const brief = normalizeBrief({ ...raw, id: post.id, language, cta: raw.cta || cta, ...(ink ? { style: "ink", city: post.city ?? undefined } : {}) });
     if (ink) for (const sc of brief.scenes) delete sc.image;
+    // A calm that would move things or make the model write is dropped, never retried: the reel is
+    // fine without it.
+    if (ink || !brief.calm || /^only when/i.test(String(brief.calm))) delete brief.calm;
+    else {
+      const bad = calmErrors(brief.calm);
+      if (bad.length) {
+        console.warn(`  calm dropped (${bad.join(", ")}): ${brief.calm}`);
+        delete brief.calm;
+      }
+    }
     // The words under a real screen are the library's own caption, never the model's: a writer's
     // line said "accept multiple tenders" over a screen choosing one (studio-test, 2026-11-20).
     for (const sc of brief.scenes) {
