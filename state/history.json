@@ -1,19 +1,5 @@
 [
   {
-    "platform": "instagram",
-    "postId": "18120147860006335",
-    "id": "operra-2026-10-27-16-client-proof",
-    "format": "reel",
-    "postedAt": "2026-10-27T14:00:48.501Z"
-  },
-  {
-    "platform": "facebook",
-    "postId": "1840244793977820",
-    "id": "operra-2026-10-27-16-client-proof",
-    "format": "reel",
-    "postedAt": "2026-10-27T14:01:26.836Z"
-  },
-  {
     "platform": "tiktok",
     "postId": "https://app.metricool.com/planner/calendar?blogId=6307384&openWithPostUuid=-5243960862784077471",
     "scheduledFor": "2026-10-27T17:07:27+03:00",
@@ -1424,5 +1410,19 @@
     "id": "operra-2026-12-13-16-number-that-lands",
     "format": "reel",
     "postedAt": "2026-12-13T13:10:55.707Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "1049514968255534_122196382161351110",
+    "url": "https://facebook.com/1049514968255534_122196382161351110",
+    "id": "operra-2026-12-13-20-client-proof",
+    "postedAt": "2026-12-13T17:31:11.891Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18164324452512973",
+    "url": null,
+    "id": "operra-2026-12-13-20-client-proof",
+    "postedAt": "2026-12-13T17:31:25.769Z"
   }
 ]
