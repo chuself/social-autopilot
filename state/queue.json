@@ -18532,5 +18532,243 @@
       "facebook:1049514968255534_122192045127351110",
       "instagram:18122595322962882"
     ]
+  },
+  {
+    "id": "operra-2026-12-13-16-number-that-lands",
+    "eyebrow": "Reports Hub",
+    "headline": "30 live reports across 7 categories in seconds",
+    "body": "Export branded PDFs instantly to track RevPAR, waiter voids, and room revenue without waiting for manual morning summaries.",
+    "cta": "See live reports",
+    "caption": "Waiting for morning numbers while traveling is frustrating, right?\n\nWhen managing a property in Arusha from abroad, you shouldn't rely on staff manually compiling numbers into daily email updates.\n\nOperra runs 30+ live reports across 7 categories straight from your central ledger. Generate clear PDF exports for occupancy, ADR, RevPAR, and waiter voids wherever you are.",
+    "hashtags": [
+      "#HotelManagement",
+      "#EastAfricaHospitality",
+      "#HotelAnalytics",
+      "#ArushaHotels"
+    ],
+    "imagePrompt": "An exterior timber lodge veranda in Arusha framed against a deep blue hour twilight sky with the subtle silhouette of Mount Meru on the distant horizon. Warm practical light glows from floor-to-ceiling glass windows and hanging copper lanterns, illuminating rich teak decking. Right of centre, on a dark wooden patio table rests a plain untitled brass reading lamp alongside a plain dark ceramic mug. In the soft-focus background, a silent figure stands by the veranda railing looking out into the twilight. Shot on a 35mm lens with a calm cinematic feel, cool evening sky contrasting against glowing interiors. The central band of the image remains visually quiet with clear dusk sky and dark shadowed timber.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Arusha",
+    "series": null,
+    "feature": "reports",
+    "angle": "the owner abroad waiting for numbers by email",
+    "backgroundPath": "state/bg/operra-2026-12-13-16-number-that-lands.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-13T13:00:00.000Z",
+    "createdAt": "2026-12-13T12:22:13.919Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 61592317
+  },
+  {
+    "id": "operra-2026-12-13-20-client-proof",
+    "eyebrow": "Uhifadhi wa Vyumba",
+    "headline": "Hakuna tena nukuu inayopotea wala chumba kilichogongana",
+    "body": "Nukuu inabadilika kuwa uhifadhi kwa click moja tu. Mapokezi wawili hawawezi kukatia mgeni chumba kimoja kwa wakati mmoja.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Unadhani mwenzako alishathibitisha booking, kumbe mgeni anafika mapokezi Zanzibar hana chumba. Basi kero hiyo imeisha.\n\nOperra inazuia wafanyakazi wawili kuhifadhi chumba kimoja kwa wakati mmoja. Nukuu ya bei inatumwa kama PDF yenye nembo yako, na mgeni akithibitisha, inabadilika kuwa uhifadhi rasmi kwa click moja ikiwa na historia yote ya maamuzi.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HotelManagement",
+      "#EastAfricaHospitality",
+      "#OperraTech"
+    ],
+    "imagePrompt": "An exterior terrace view of a historic boutique hotel in Stone Town, Zanzibar, built from rich coral-stone walls with intricately carved archways. It is the deep blue hour, with the cool twilight sky contrasting against warm brass lanterns glowing along the veranda. Right of centre, a plain, untitled dark teak tray holding two clear glass water carafes and woven coasters rests on a low stone ledge. Soft palm silhouettes frame the upper edge. In the far background, a blurred figure of a hotel staff member is seen from behind walking through a warm lit doorway. Composition is an exterior view framed against the evening sky. 35mm lens, long-exposure feel, calm cinematic mood. The left half of the frame remains visually quiet with plain shadowed masonry and deep blue sky.",
+    "screen": "newbooking-mobile#4",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "reservations",
+    "angle": "'I thought you confirmed it'",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-13T17:00:00.000Z",
+    "createdAt": "2026-12-13T12:22:37.950Z",
+    "status": "pending"
+  },
+  {
+    "id": "operra-2026-12-14-08-swahili-tip",
+    "slides": [
+      {
+        "eyebrow": "Mgahawa na baa",
+        "headline": "Nusu kadi, nusu M-Pesa; mhudumu anakwama, sio?",
+        "body": "Mteja asisubiri meneja aje kugawa bili kwa kikokotoo mezani wakati wengine wanangoja."
+      },
+      {
+        "headline": "Ona jumla, chagua mteja analipaje",
+        "screen": "counter-mobile#2",
+        "body": "Gusa kikapu chini kuona jumla, kisha chagua mteja analipaje."
+      },
+      {
+        "headline": "Imelipwa, imerekodiwa, tayari kwa anayefuata",
+        "screen": "counter-mobile#3",
+        "body": "Pokea malipo. Mauzo yanarekodiwa na kikapu kiko tayari kwa mteja anayefuata."
+      },
+      {
+        "eyebrow": "Usimamizi rahisi",
+        "headline": "Gawa bili na funga bila foleni",
+        "body": "Pokea njia mbalimbali za malipo papo hapo bila kupoteza kumbukumbu ya mauzo wala ushuru."
+      }
+    ],
+    "caption": "Mteja anataka kulipa nusu kadi, nusu M-Pesa, sio? Hapo ndipo foleni inapoanzia kaunta kama mfumo haukuruhusu kugawanya malipo kwa urahisi. Mhudumu anaanza kupiga mahesabu pembeni au kusubiri idhini mezani. Ukiwa na utaratibu unaopokea malipo ya aina mbili kwenye oda moja, muamala unafungwa papo hapo bila mkanganyiko wa mahesabu ya usiku.",
+    "hashtags": [
+      "#HoteliTanzania",
+      "#MwanzaHotels",
+      "#UsimamiziWaHoteli",
+      "#OperraPOS"
+    ],
+    "imagePrompt": "A tranquil lakeside hotel dining terrace in Mwanza overlooking the still waters of Lake Victoria, where rounded granite boulders rise in silhouette against the distant horizon. Twilight envelops the open-air wooden deck. Right of centre, on a dark polished timber dining table, sits an open, plain and untitled dark leather bill presenter, flanked by two heavy drinking glasses and folded linen napkins. In the warm blurred background, soft-focus silhouettes of diners and a server in uniform are seen from behind near glowing hanging lanterns. Deep blue hour sky contrasts with warm ambient restaurant lights. 35mm lens, long-exposure feel, calm cinematic atmosphere. The left half of the frame remains clear and in soft shadow.",
+    "cta": "Rahisisha mauzo sasa",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Mwanza",
+    "feature": "restaurant-pos",
+    "angle": "the walk-in who pays half by card and half by M-Pesa",
+    "backgroundPath": "state/bg/operra-2026-12-14-08-swahili-tip.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-14T05:00:00.000Z",
+    "createdAt": "2026-12-13T12:23:20.488Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1362035653,
+    "slideFiles": [
+      "operra-2026-12-14-08-swahili-tip-1.png",
+      "operra-2026-12-14-08-swahili-tip-2.png",
+      "operra-2026-12-14-08-swahili-tip-3.png",
+      "operra-2026-12-14-08-swahili-tip-4.png"
+    ],
+    "headline": "Nusu kadi, nusu M-Pesa; mhudumu anakwama, sio?"
+  },
+  {
+    "id": "operra-2026-12-14-13-industry-note",
+    "eyebrow": "Night Audit",
+    "headline": "Stop keeping your night auditor up to print reports",
+    "body": "A six-step audit balances POS drawers, rolls folios forward, and emails ADR, RevPAR, and occupancy at sunrise. All steps succeed or none do.",
+    "cta": "See it work",
+    "caption": "Your night auditor is still up printing reports, right?\n\nAcross busy safari lodges in Moshi, closing the business day often drags into hours of manual ledger checks and paper printouts. It does not have to.\n\nOperra runs a six-step night audit that executes automatically. Unsettled folios, over-limit accounts, and drawer mismatches are flagged before closing. Either all steps succeed or none do—meaning no half-closed days. By sunrise, your occupancy, ADR, and RevPAR summary sit balanced in your inbox.",
+    "hashtags": [
+      "#HotelOperations",
+      "#MoshiHotels",
+      "#NightAudit",
+      "#HospitalityManagement"
+    ],
+    "imagePrompt": "A peaceful highland lodge tucked into the forested lower slopes of Mount Kilimanjaro in Moshi, constructed from dressed volcanic fieldstone and heavy cedar timber. At dusk, after the dinner service ends, warm yellow light pours through the lodge's large framed windows out onto the flagstone veranda. Right of centre, a heavy black wrought-iron lantern with a warm glowing filament rests on a dark basalt ledge beside an untitled, plain copper tray. A couple of folded woollen safari throws rest on low timber chairs nearby, while light mist drifts past tall mountain ferns. Through the soft-focus window in the background, a night duty staff member is seen from behind in silhouette near a warm desk lamp. Deep blue hour sky contrasting with warm interior illumination, shot on a 35mm lens with long-exposure calm cinematic tone. The central horizontal band stays softly shadowed and visually quiet.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Moshi",
+    "series": null,
+    "feature": "night-audit",
+    "angle": "the night auditor kept awake only to print reports",
+    "backgroundPath": "state/bg/operra-2026-12-14-13-industry-note.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-14T10:00:00.000Z",
+    "createdAt": "2026-12-13T12:24:13.591Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1679350906
+  },
+  {
+    "id": "operra-2026-12-14-16-feature-spotlight",
+    "eyebrow": "Matukio na Mikutano",
+    "headline": "Vinywaji vya ziada kwenye mkutano visipotee",
+    "body": "Wajumbe wakiagiza vinywaji vya ziada wakati wa mkutano, menu ya hafla inahusishwa moja kwa moja na bili kuu ya tukio bila kusaulika.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Tatizo sio ukumbi kujaa, ni vinywaji vya ziada kusahaulika. Mkutano wa siku tatu jijini Dar es Salaam unakwenda vizuri, lakini wakati wa kukagua risiti ya mwisho, vinywaji vilivyoagizwa katikati ya kipindi havipo kwenye bili. Kwenye Operra, menu ya hafla inatoka moja kwa moja kwenye menu ya mgahawa na bar. Kila oda inayopita inasasisha bili ya tukio hapo hapo. Hakuna vinywaji vinavyopotea njiani kabla mteja hajawasili kulipa kwa M-Pesa au kadi.",
+    "hashtags": [
+      "#HospitalityTanzania",
+      "#HotelManagement",
+      "#DarEsSalaam",
+      "#HotelOps"
+    ],
+    "imagePrompt": "A corporate hotel lobby terrace along the Kivukoni waterfront in Dar es Salaam framed against glass business towers and distant harbour cranes at dusk. The setting shows an outdoor banquet area prepared after meetings. Right of centre rests a plain, untitled dark leather dossier folder on a mahogany table. Story props include a brass table marker, crystal water glasses, folded linen napkins, and a sleek pen. Soft-focus background figures seen from behind set up dining tables. Composition : exterior or terrace at dusk, lit windows and lanterns, the building framed against the sky. Light/tone : deep blue hour, cool sky against warm practical light, quiet. Treatment : 35mm lens, long-exposure feel, glowing interiors, calm cinematic mood. The centre band remains blurred in calm shadow.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "events",
+    "angle": "extra drinks at the conference that never reached the invoice",
+    "backgroundPath": "state/bg/operra-2026-12-14-16-feature-spotlight.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-14T13:00:00.000Z",
+    "createdAt": "2026-12-13T12:28:05.846Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2458373105
+  },
+  {
+    "id": "operra-2026-12-14-20-pain-point",
+    "eyebrow": "Front Desk",
+    "headline": "Overdue check-outs quietly block your rooms",
+    "body": "One live dashboard shows who stayed past departure, outstanding balances, and real-time room status before shift handover.",
+    "cta": "See live status",
+    "caption": "Turns out room 14 never checked out yesterday, right? Housekeeping thinks it is occupied, reception thinks it is vacant, and your afternoon arrival is waiting in the lobby. In Arusha, when shift handovers rely on quick verbal notes, overdue guests stay hidden. Operra keeps today's arrivals, departures, in-house guests, and unpaid balances on one live screen. Live occupancy recalculates the moment a status changes, so no room stays blocked by mistake.",
+    "hashtags": [
+      "#HotelManagement",
+      "#ArushaHotels",
+      "#FrontDesk",
+      "#EastAfricaHospitality"
+    ],
+    "imagePrompt": "A peaceful boutique safari lodge in Arusha framed against Mount Meru during dusk. Warm glowing lanterns illuminate a polished timber veranda leading into an open-air front desk area. To the right of centre sits a stack of plain, untitled dark olive-green clothbound folders alongside a small brass counter bell and a single ceramic mug. In the soft background, a staff member in a neat uniform stands turned away near a wooden key rack. Deep blue hour sky contrasts with the warm interior amber lights. Shot on 35mm lens with long-exposure atmospheric depth. The left half of the frame remains visually calm, filled with deep twilight shadows and smooth timber textures.",
+    "screen": "today-mobile#0",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "nightfall",
+    "city": "Arusha",
+    "series": null,
+    "feature": "front-desk",
+    "angle": "a guest who should have checked out yesterday is still in room",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-14T17:00:00.000Z",
+    "createdAt": "2026-12-13T12:28:27.283Z",
+    "status": "needs-review",
+    "heldFigures": [
+      "14"
+    ]
   }
 ]
