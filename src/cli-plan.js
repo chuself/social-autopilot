@@ -271,8 +271,11 @@ drawable.forEach((r, i) => {
   if (d.seed) r.bgSeed = d.seed;
 });
 
+// One post that cannot be drawn is dropped on its own; it never takes the rest of the plan with it.
+const failed = new Set();
 for (const record of planned) {
   const id = record.id;
+  try {
   if (record.format === "carousel") {
     // One PNG per slide, numbered in swipe order.
     const slides = record.slides ?? [];
@@ -304,7 +307,12 @@ for (const record of planned) {
     await renderPoster(record, brandId, path.join(ROOT, "public", `${id}.png`));
     console.log(`planned ${id} [${record.format}] [${record.status}] — "${record.headline}"`);
   }
+  } catch (err) {
+    failed.add(id);
+    console.error(`  ${id}: could not be drawn, dropped from the plan — ${String(err.message ?? err).split("\n")[0]}`);
+  }
 }
+if (failed.size) console.warn(`${failed.size} post(s) dropped because they could not be drawn: ${[...failed].join(", ")}`);
 
-await writeQueue([...queue, ...planned]);
-console.log(`\n${planned.length} post(s) queued. Review: state/queue.json`);
+await writeQueue([...queue, ...planned.filter((r) => !failed.has(r.id))]);
+console.log(`\n${planned.length - failed.size} post(s) queued. Review: state/queue.json`);

@@ -30,9 +30,16 @@ export async function renderPoster(post, brandId = "operra", outFile) {
   const template = post.template ?? "spotlight";
   // A real app screen (studio/screens.mjs) is cut from the committed recording on demand, so any
   // re-render, on any machine, shows exactly the same frame.
+  // A screen that cannot be cut never costs the post: it renders with its photo (or words) instead,
+  // and says so. Without this, a runner missing ffmpeg crashed every plan for three weeks
+  // (21 Nov - 13 Dec 2026) and Alice queued nothing.
   if (post.screen && !post.shotPath && template === "app") {
-    const { still } = await import("../studio/screens.mjs");
-    post = { ...post, shotPath: path.relative(ROOT, still(post.screen, path.join(ROOT, "state", "frames", "shots"), 896)) };
+    try {
+      const { still } = await import("../studio/screens.mjs");
+      post = { ...post, shotPath: path.relative(ROOT, still(post.screen, path.join(ROOT, "state", "frames", "shots"), 896)) };
+    } catch (err) {
+      console.warn(`  ${post.id ?? "poster"}: real screen ${post.screen} could not be cut (${String(err.message ?? err).split("\n")[0]}); rendering without it`);
+    }
   }
   const templatePath = path.join(brandDir, "templates", `${template}.html`);
   if (!existsSync(templatePath)) throw new Error(`No template "${template}" for brand ${brandId}`);

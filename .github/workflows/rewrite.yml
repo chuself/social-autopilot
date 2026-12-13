@@ -30,6 +30,9 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci --omit=dev || npm install --omit=dev
       - run: npx playwright install --with-deps chromium
+      # Posters and slides that show the real app cut their still from a recording with ffmpeg
+      # (studio/screens.mjs). Missing here, every plan from 21 Nov to 13 Dec crashed and nothing was queued.
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
       - name: Redo it
         env:
