@@ -18565,7 +18565,7 @@
     ],
     "scheduledFor": "2026-12-13T13:00:00.000Z",
     "createdAt": "2026-12-13T12:22:13.919Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 61592317,
     "reel": {
@@ -18589,8 +18589,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-13T13:09:37.344Z",
-      "status": "ready"
-    }
+      "status": "posted",
+      "postedAt": "2026-12-13T13:10:52.555Z",
+      "postIds": [
+        "instagram:18157352848471298",
+        "facebook:997548003115305"
+      ]
+    },
+    "lastAttempt": "2026-12-13T13:10:52.555Z"
   },
   {
     "id": "operra-2026-12-13-20-client-proof",
