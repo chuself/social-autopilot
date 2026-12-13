@@ -1,0 +1,2 @@
+{"t":"2026-12-13T13:07:41.015Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-13-16-number-that-lands","in":3008,"out":249,"think":3339,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-13T13:08:15.124Z","provider":"gemini","model":"gemini-2.5-flash-preview-tts","feature":"tts","post":"voice","in":49,"out":351,"think":0,"outAudio":351,"inImage":0,"ok":true,"wf":"reel"}

@@ -18567,7 +18567,30 @@
     "createdAt": "2026-12-13T12:22:13.919Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 61592317
+    "bgSeed": 61592317,
+    "reel": {
+      "file": "operra-2026-12-13-16-number-that-lands.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-13-16-number-that-lands.mp4",
+      "beats": [
+        "Waiting on email updates while traveling, right?",
+        "The manager sees what needs them first",
+        "Company balances and earnings by department",
+        "Get live updates wherever you are."
+      ],
+      "narration": "Waiting on email updates while traveling, right? You should not have to wait for staff to compile daily summaries. Operra runs live reports straight from your central ledger. See department earnings and company balances instantly from anywhere.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:overview-mobile#0",
+        "app:overview-mobile#2",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-13T13:09:37.344Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-13-20-client-proof",
