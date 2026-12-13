@@ -121,6 +121,12 @@ jobs:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: node src/cli-digest.js
 
+      # The digest makes the Approve / Drop buttons for held posts, AFTER "Commit the queue"
+      # has run, so until 13 Dec 2026 they were never saved and every tap said "That button has
+      # expired" (only one approve token, from August, was ever stored). Save them here.
+      - name: Keep the digest's buttons
+        run: bash scripts/push-state.sh "chore: digest buttons [skip ci]" state/actions.json
+
       - name: Shout if the plan failed
         if: failure()
         env:
