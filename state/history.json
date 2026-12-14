@@ -1,13 +1,6 @@
 [
   {
     "platform": "instagram",
-    "postId": "18097949117397755",
-    "slides": 4,
-    "id": "operra-2026-10-28-08-industry-note",
-    "postedAt": "2026-10-28T06:00:00.005Z"
-  },
-  {
-    "platform": "instagram",
     "postId": "18101807411409195",
     "id": "operra-2026-10-28-13-feature-spotlight",
     "format": "reel",
@@ -1423,5 +1416,12 @@
     "id": "operra-2026-12-14-13-industry-note",
     "format": "reel",
     "postedAt": "2026-12-14T10:26:57.793Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18463220365122601",
+    "id": "operra-2026-12-14-16-feature-spotlight",
+    "format": "reel",
+    "postedAt": "2026-12-14T13:40:53.262Z"
   }
 ]

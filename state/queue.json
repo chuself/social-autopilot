@@ -18800,7 +18800,7 @@
     ],
     "scheduledFor": "2026-12-14T13:00:00.000Z",
     "createdAt": "2026-12-13T12:28:05.846Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 2458373105,
     "reel": {
@@ -18824,10 +18824,13 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-14T04:19:40.538Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-14T13:41:03.185Z",
+      "postIds": [
+        "instagram:18463220365122601"
+      ]
     },
-    "lastAttempt": "2026-12-14T12:40:04.739Z",
-    "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
+    "lastAttempt": "2026-12-14T13:41:03.185Z"
   },
   {
     "id": "operra-2026-12-14-20-pain-point",
