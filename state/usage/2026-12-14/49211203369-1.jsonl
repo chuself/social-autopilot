@@ -1,0 +1,2 @@
+{"t":"2026-12-14T04:18:03.229Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-14-16-feature-spotlight","in":2733,"out":408,"think":1903,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-14T04:18:12.222Z","provider":"gemini","model":"gemini-2.5-flash-preview-tts","feature":"tts","post":"voice","in":87,"out":455,"think":0,"outAudio":455,"inImage":0,"ok":true,"wf":"reel"}

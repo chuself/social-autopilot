@@ -18792,7 +18792,30 @@
     "createdAt": "2026-12-13T12:28:05.846Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 2458373105
+    "bgSeed": 2458373105,
+    "reel": {
+      "file": "operra-2026-12-14-16-feature-spotlight.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-14-16-feature-spotlight.mp4",
+      "beats": [
+        "Vinywaji vya ziada kwenye mkutano visipotee kabisa",
+        "Ratiba ya ukumbi na bili zote sehemu moja",
+        "Usimamizi kamili wa mikutano na hafla hotelini",
+        "Kila oda ya mkutano inalipwa bila kusahaulika"
+      ],
+      "narration": "Tatizo sio ukumbi kujaa, ni vinywaji vya ziada vya mkutano kusahaulika kwenye bili ya mwisho. Operra inahusisha menu ya hafla na bar au mgahawa moja kwa moja. Kila oda inayopita inasasisha bili ya tukio hapo hapo bila kupoteza mapato.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:events",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-14T04:19:40.538Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-14-20-pain-point",
