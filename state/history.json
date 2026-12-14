@@ -1,20 +1,6 @@
 [
   {
     "platform": "instagram",
-    "postId": "18128986033846655",
-    "url": null,
-    "id": "operra-2026-10-27-20-swahili-tip",
-    "postedAt": "2026-10-27T17:01:26.860Z"
-  },
-  {
-    "platform": "facebook",
-    "postId": "1049514968255534_122177707941351110",
-    "slides": 4,
-    "id": "operra-2026-10-28-08-industry-note",
-    "postedAt": "2026-10-28T05:59:19.763Z"
-  },
-  {
-    "platform": "instagram",
     "postId": "18097949117397755",
     "slides": 4,
     "id": "operra-2026-10-28-08-industry-note",
@@ -1423,5 +1409,19 @@
     "slides": 4,
     "id": "operra-2026-12-14-08-swahili-tip",
     "postedAt": "2026-12-14T06:38:15.315Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18028281545716022",
+    "id": "operra-2026-12-14-13-industry-note",
+    "format": "reel",
+    "postedAt": "2026-12-14T10:26:22.416Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "2551006752088842",
+    "id": "operra-2026-12-14-13-industry-note",
+    "format": "reel",
+    "postedAt": "2026-12-14T10:26:57.793Z"
   }
 ]
