@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-22T12:25:00.565Z"
+    "missedAt": "2026-12-22T13:24:25.390Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18958,7 +18958,7 @@
     ],
     "scheduledFor": "2026-12-22T13:00:00.000Z",
     "createdAt": "2026-12-22T06:25:41.884Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 2673918357,
     "reel": {
@@ -18982,10 +18982,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-22T12:40:28.823Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-22T13:25:38.503Z",
+      "postIds": [
+        "instagram:17923648668549261",
+        "facebook:1662363005668256"
+      ]
     },
-    "lastAttempt": "2026-12-22T12:40:40.365Z",
-    "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
+    "lastAttempt": "2026-12-22T13:25:38.503Z"
   },
   {
     "id": "operra-2026-12-22-20-swahili-tip",
