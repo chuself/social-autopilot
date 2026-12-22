@@ -18869,5 +18869,279 @@
       "14"
     ],
     "missedAt": "2026-12-22T05:21:24.539Z"
+  },
+  {
+    "id": "operra-2026-12-22-13-number-that-lands",
+    "eyebrow": "Hotel Finance",
+    "headline": "18% VAT applied after the discount on every line",
+    "body": "Discounts shouldn't break your tax math. Operra applies 18% VAT after discounts automatically across room folios, restaurants, and banquets.",
+    "cta": "See it work",
+    "caption": "Discounts before tax, or after? The auditor always notices.\n\nIn Zanzibar, settling negotiated group stays shouldn't mean recalculating tax by hand. Knock 10% off a room or banquet bill, and the tax has to follow the net amount. Operra applies 18% VAT after the discount on every line, keeping folio numbers sequential with no gaps. Every room charge, POS post, and event payment rolls straight into one ledger. Clean books, zero audit panic.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HotelFinance",
+      "#HotelOperations",
+      "#HospitalityEastAfrica"
+    ],
+    "imagePrompt": "A quiet administrative office inside a Stone Town hotel in Zanzibar, featuring thick whitewashed coral-stone walls and high timber ceiling beams. Late-afternoon golden light rakes low through a tall shuttered window, casting long warm shadows across a dark mahogany working desk. Right of centre in sharp focus sits a heavy vintage brass desk calculator beside a neat, unlabelled stack of plain matte cream paper sheets and a turned-wood pen tray. In the soft-focus background, a hotel accountant in a linen shirt sits with their back to the camera near an open archway. The centre of the frame stays calm and visually uncluttered against muted stone plaster. Shot on a 35mm lens at f/2.8, cinematic editorial photography with warm natural colour and gentle film texture.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "finance",
+    "angle": "discounts applied before VAT, and the auditor notices",
+    "backgroundPath": "state/bg/operra-2026-12-22-13-number-that-lands.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-22T10:00:00.000Z",
+    "createdAt": "2026-12-22T06:24:17.295Z",
+    "status": "needs-review",
+    "heldFigures": [
+      "10%"
+    ],
+    "bgProvider": "moss-fast",
+    "bgSeed": 650052199
+  },
+  {
+    "id": "operra-2026-12-22-16-client-proof",
+    "eyebrow": "Housekeeping",
+    "headline": "Stop the quiet loss of room amenities",
+    "body": "Housekeepers log every towel and slipper during room turns. A per-item checklist ensures your inventory matches your occupancy every day.",
+    "cta": "See it work",
+    "caption": "Your laundry count never matches the room count, right?\n\nIt is the slippers and towels that quietly walk out every week. One hotel in Mwanza stopped this leakage by using the Operra housekeeping board. Housekeepers now perform a per-item amenity check during every room turn. Every status change is logged with a name and a timestamp. Now, inventory and room turns match perfectly. No more missing stock at month-end. 🏨",
+    "hashtags": [
+      "MwanzaHotels",
+      "HotelManagement",
+      "Housekeeping",
+      "Operra"
+    ],
+    "imagePrompt": "A lakeside hotel corridor in Mwanza, with the unique granite boulders of Bismarck Rock visible through a wide window overlooking Lake Victoria at the end of the hall. The scene captures a quiet afternoon room turn in progress. In the foreground, right of center, is a sharp hero detail of a stack of plain, untitled white cotton towels resting on a dark wood side table. Next to the towels sits a single glass bottle of water without a label and a pair of plain white fabric slippers in a small woven grass basket. In the background, the hands of a housekeeper are visible in soft focus as they neatly arrange the linens. Composition: layered depth with the foreground towels in sharp focus and the corridor stretching back into a soft blur. Light/tone: late-afternoon golden light raking low through the window, casting long shadows. Treatment: 35mm lens at f/2.8, warm natural color, cinematic editorial photography.",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "housekeeping",
+    "angle": "towels and slippers that quietly walk out every week",
+    "backgroundPath": "state/bg/operra-2026-12-22-16-client-proof.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-22T13:00:00.000Z",
+    "createdAt": "2026-12-22T06:25:41.884Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2673918357
+  },
+  {
+    "id": "operra-2026-12-22-20-swahili-tip",
+    "eyebrow": "Service",
+    "headline": "Stop losing revenue to lost room service chits",
+    "body": "Link every order to the guest folio with a secure QR menu. Orders reach the kitchen only after your approval.",
+    "cta": "See it work",
+    "caption": "You find a tray in the corridor, but no chit at the front desk. It is a common leak, especially when the lodge is full of trekking groups in Moshi. Paper slips get lost or forgotten in the rush.\n\nKeep a permanent QR menu in every room. Guests order from their phones using a stay PIN, you approve it at the desk, and the charge posts to the folio automatically. No manual entry and no forgotten bills. ☕",
+    "hashtags": [
+      "#MoshiHotels",
+      "#HospitalityOperations",
+      "#HotelRevenue",
+      "#EastAfricaHospitality"
+    ],
+    "imagePrompt": "A highland lodge guest room in Moshi with dark timber walls and a stone fireplace in the background. Through the window, the soft silhouette of the mountain base is visible behind lush banana trees. In the foreground, on a dark polished wooden side table, sits a small, plain, untitled matte-black acrylic block with a white geometric pattern. A ceramic mug and a smartphone lie next to it. A pair of muddy trekking boots is tucked neatly under the bed in soft focus. Late-afternoon golden light rakes low across the room, casting long, warm shadows. The left side of the frame is a plain, dark-clothed armchair in deep shadow. Cinematic editorial photography, 35mm lens, f/2.8, warm natural color.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Moshi",
+    "series": null,
+    "feature": "digital-menu",
+    "angle": "the room-service chit that was never charged",
+    "backgroundPath": "state/bg/operra-2026-12-22-20-swahili-tip.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-22T17:00:00.000Z",
+    "createdAt": "2026-12-22T06:27:08.558Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1975912568
+  },
+  {
+    "id": "operra-2026-12-23-08-industry-note",
+    "slides": [
+      {
+        "eyebrow": "Multi-property",
+        "headline": "Moving a manager across your hotels, right?",
+        "body": "Transferring experienced staff between branches shouldn't mean sharing root logins or exposing other folios."
+      },
+      {
+        "eyebrow": "Hierarchy",
+        "headline": "Clear roles from owner to outlet",
+        "body": "Structure runs from Owner to Business Unit, Property, Outlet, and Employee. Everyone gets the right view."
+      },
+      {
+        "eyebrow": "Data isolation",
+        "headline": "Staff never see another property's folios",
+        "body": "Teams stay focused locally, while one company credit limit stays respected across all your properties."
+      },
+      {
+        "eyebrow": "Group view",
+        "headline": "Group roll-up, separate branding",
+        "body": "Each property keeps its own logo and PDF templates while reports consolidate live in Operra."
+      }
+    ],
+    "caption": "As hotel groups across East Africa expand, moving seasoned managers between properties is standard practice. The friction usually starts in the software: shared super-admin logins, overlapping user rights, or messy visibility into unrelated guest bills. In Operra, structured tiers—Owner, Business Unit, Property, Outlet, Employee—keep each property isolated. Staff at one property cannot see another property's folios, while corporate credit limits stay unified and each location keeps its own logo and PDF templates.",
+    "hashtags": [
+      "#HotelManagement",
+      "#EastAfricaHospitality",
+      "#HotelOperations",
+      "#MultiProperty"
+    ],
+    "imagePrompt": "A corporate hotel manager's office overlooking the Kivukoni waterfront in Dar es Salaam, with tall windows revealing distant harbour cranes under humid coastal light. The room features dark mvule timber paneling and polished grey terrazzo. In the sharp foreground right of centre rests a plain, untitled navy-blue clothbound binder alongside a matte black fabric lanyard on a dark desk. Beside it sit an unbranded terracotta mug and a slim brass pen. In the soft-focus background, a hotel manager stands by the window looking out toward the water, seen strictly from behind. Deep warm raking afternoon light creates long shadows. Shot on a 35mm lens at f/2.8 with gentle film grain. The left lower frame remains deeply blurred in shadow.",
+    "cta": "Manage several properties",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Dar es Salaam",
+    "feature": "multi-property",
+    "angle": "moving a manager between properties",
+    "backgroundPath": "state/bg/operra-2026-12-23-08-industry-note.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-23T05:00:00.000Z",
+    "createdAt": "2026-12-22T06:30:56.944Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3506549027,
+    "slideFiles": [
+      "operra-2026-12-23-08-industry-note-1.png",
+      "operra-2026-12-23-08-industry-note-2.png",
+      "operra-2026-12-23-08-industry-note-3.png",
+      "operra-2026-12-23-08-industry-note-4.png"
+    ],
+    "headline": "Moving a manager across your hotels, right?"
+  },
+  {
+    "id": "operra-2026-12-23-13-feature-spotlight",
+    "eyebrow": "Fedha",
+    "headline": "Linganisha malipo ya simu na folio papo hapo",
+    "body": "Unganisha namba ya muamala ya M-Pesa, Tigo Pesa, na Airtel Money moja kwa moja kwenye folio kwa usawazishaji wa haraka.",
+    "cta": "Angalia inavyofanya kazi",
+    "caption": "Mgeni ameshatuma screenshot, ila kuitafuta ni kazi, sio?\n\nKatika pilikapilika za lodge hapa Arusha, kutafuta meseji moja ya M-Pesa kwenye simu ya ofisi ni usumbufu. Inachelewesha mgeni na kuvuruga night audit.\n\nOperra inaingiza namba ya muamala moja kwa moja kwenye folio ya mgeni. Malipo yanahakikiwa na kubaki kwenye kumbukumbu kwa ajili ya ukaguzi wa baadaye. Usipoteze tena muda kulinganisha screenshot na bili.",
+    "hashtags": [
+      "#ArushaHospitality",
+      "#HotelManagement",
+      "#FintechTanzania",
+      "#Operra"
+    ],
+    "imagePrompt": "A tranquil timber lodge veranda in Arusha, overlooking a lush coffee estate with the hazy silhouette of Mount Meru on the far horizon. In the foreground, resting on a dark polished wooden side table, is a modern smartphone lying flat, its screen glowing with a soft blur where a mobile money message would be, though no text is legible. Next to it sit a pair of vintage brass binoculars and a plain, untitled ceramic mug of coffee. In the soft-focus background, a safari Land Cruiser with a pop-up roof is parked near a stone entryway where a staff member is assisting guests with plain olive-green duffel bags. Composition: layered depth with the phone and mug sharp on the right. Light/tone: late-afternoon golden light raking low across the veranda, long warm shadows. Treatment: 35mm lens at f/2.8, warm natural colour, cinematic editorial photography. The centre band of the frame is visually quiet, showing only the soft blur of the coffee estate.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Arusha",
+    "series": null,
+    "feature": "mobile-money",
+    "angle": "a screenshot of an M-Pesa message as proof of payment",
+    "backgroundPath": "state/bg/operra-2026-12-23-13-feature-spotlight.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-23T10:00:00.000Z",
+    "createdAt": "2026-12-22T06:32:10.689Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3774195111
+  },
+  {
+    "id": "operra-2026-12-23-16-pain-point",
+    "eyebrow": "Akaunti na Mikopo",
+    "headline": "Kampuni imevuka limit, mgeni anazidi kuagiza?",
+    "body": "Zuia madeni yasiyolipika kwa kuweka ukomo wa mkopo kwa kila kampuni. Mfumo unazuia huduma mpya mpaka idara ya fedha itoe idhini.",
+    "cta": "Angalia mfumo",
+    "caption": "Mgeni wa kampuni amekaa Zanzibar wiki nzima. Kila kitu anaweka kwenye bili, kumbe kampuni yake imeshafika kikomo cha mkopo walichowekewa.\n\nTatizo sio mgeni, ni mfumo kutokutoa taarifa mapema mpaka mwezi uishe. Operra inafunga folio ya kampuni pindi limit ikifikiwa, hivyo mapokezi hawawezi kuongeza huduma mpya bila ruhusa.\n\nUnapata ripoti za madeni (ageing buckets) kuanzia siku 0 mpaka 90+ papo hapo. Hakuna tena madeni sugu ya kushtukiza. 🏨",
+    "hashtags": [
+      "Operra",
+      "HotelManagement",
+      "ZanzibarHotels",
+      "HospitalityTanzania"
+    ],
+    "imagePrompt": "A high-end boutique hotel corridor in Stone Town, Zanzibar, featuring thick coral-stone walls and an intricately carved dark wooden door with brass studs in the background. In the foreground, right of centre, sits a stack of plain, untitled charcoal-grey clothbound folders on a polished dark mahogany side table. A small, unbranded brass hand-bell and a single set of room keys with a plain wooden fob lie next to the folders. The scene is bathed in late-afternoon golden light raking through a high arched window, creating long, warm shadows across the limestone floor. A soft-focus figure of a staff member in a white tunic is seen from behind further down the hall. Composition: layered depth with sharp foreground detail. Light: warm, cinematic editorial photography. 35mm lens at f/2.8.",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "credit-accounts",
+    "angle": "a corporate guest charges past the company's limit",
+    "backgroundPath": "state/bg/operra-2026-12-23-16-pain-point.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-23T13:00:00.000Z",
+    "createdAt": "2026-12-22T06:38:32.459Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3662151368
+  },
+  {
+    "id": "operra-2026-12-23-20-number-that-lands",
+    "eyebrow": "Guest Folio",
+    "headline": "Three taps to post any charge to the folio",
+    "body": "Minibar, laundry, and room service post directly to the open folio in three taps, so no unpaid charges get left behind at check-out.",
+    "cta": "See it work",
+    "caption": "The guest left, then the laundry chit arrived, right?\n\nBy the time the slip reaches your reception desk in Mwanza, the car is already gone. Paper chits get delayed between housekeeping and front office, and your hotel absorbs the cost.\n\nAny charge posts to the guest's folio in three taps. Laundry, minibar, or late check-out updates the live balance instantly. Nothing is left waiting on paper.",
+    "hashtags": [
+      "#HotelManagement",
+      "#TanzaniaHotels",
+      "#MwanzaHotels",
+      "#HotelOperations"
+    ],
+    "imagePrompt": "A quiet housekeeping staging area inside a lakeside hotel in Mwanza, with massive rounded granite boulders and the open water of Lake Victoria visible through tall slatted timber windows. In the sharp foreground to the right sits a woven wicker laundry basket holding neatly pressed, folded white cotton shirts tied with plain twine, beside a small matte-black brass handheld calculator. In the soft-focus background, a staff member in a muted grey uniform walks away down the cool tiled hallway toward the linen room. Late-afternoon golden light rakes low across the polished red-oxide floor, casting long warm shadows. The left half of the composition remains visually quiet, dominated by deep shadows and an unadorned plastered wall. 35mm lens at f/2.8, warm natural colour, gentle film texture, cinematic editorial photography.",
+    "screen": "stay-mobile#1",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "guest-stay",
+    "angle": "the laundry or minibar charge that never reached the bill",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-23T17:00:00.000Z",
+    "createdAt": "2026-12-22T06:42:46.031Z",
+    "status": "pending"
   }
 ]
