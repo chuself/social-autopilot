@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T08:22:21.698Z",
+    "lastAttempt": "2026-12-22T09:23:00.325Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T08:22:21.699Z",
+    "lastAttempt": "2026-12-22T09:23:00.325Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T08:22:21.699Z",
+    "lastAttempt": "2026-12-22T09:23:00.325Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-22T08:22:21.618Z"
+    "missedAt": "2026-12-22T09:23:00.265Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
