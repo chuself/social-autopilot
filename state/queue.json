@@ -19119,7 +19119,23 @@
     "createdAt": "2026-12-22T06:32:10.689Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 3774195111
+    "bgSeed": 3774195111,
+    "reel": {
+      "file": "operra-2026-12-23-13-feature-spotlight.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-23-13-feature-spotlight.mp4",
+      "beats": [
+        "Kutafuta screenshot ya malipo ni kazi, sio?",
+        "Malipo ya simu? Andika namba ya muamala",
+        "Ameingia chumbani, bili imefunguliwa",
+        "Malipo yote yanalingana na folio sasa"
+      ],
+      "narration": "Kutafuta screenshot ya malipo ya mgeni kwenye simu ni usumbufu mkubwa wakati wa kazi. Operra inarahisisha maisha kwa kuingiza namba ya muamala ya M-Pesa moja kwa moja kwenye folio. Usawazishaji unakamilika kwa sekunde chache na kuondoa mkanganyiko wa mahesabu.",
+      "hasVoice": true,
+      "engine": "classic",
+      "fallback": "checker: images lettering in the image: unclear text on window notice",
+      "builtAt": "2026-12-22T15:15:40.945Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-23-16-pain-point",
