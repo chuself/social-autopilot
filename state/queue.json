@@ -18960,7 +18960,30 @@
     "createdAt": "2026-12-22T06:25:41.884Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 2673918357
+    "bgSeed": 2673918357,
+    "reel": {
+      "file": "operra-2026-12-22-16-client-proof.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-22-16-client-proof.mp4",
+      "beats": [
+        "Taulo na ndala zinapotea kimya kimya, sio?",
+        "Vyumba vya kusafisha vinakuja kwanza",
+        "Weka alama taulo au vitu vya minibar",
+        "Kila kifaa cha chumba sasa kinalindwa"
+      ],
+      "narration": "Kila wiki taulo na ndala zinapungua bila kujua zimeenda wapi, sio? Kwenye Operra, wahudumu wa vyumba wanaona vyumba vya kusafisha mara moja. Wakikagua, wanaweka alama kila taulo, maji au minibar iliyotumika. Hesabu ya stoo inalingana na wageni kila siku.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:hk-mobile#0",
+        "app:hk-mobile#3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-22T12:40:28.823Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-22-20-swahili-tip",
