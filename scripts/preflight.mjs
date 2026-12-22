@@ -200,6 +200,24 @@ await check(
   { group: "code" }
 );
 
+// A workflow file GitHub cannot parse never runs and never fails, it just disappears from the
+// schedule: plan.yml did that 13-22 Dec 2026 ("run: bash ... "chore: x"" read as a mapping).
+await check(
+  "workflow files parse",
+  async () => {
+    const { readdirSync } = await import("node:fs");
+    const { spawnSync } = await import("node:child_process");
+    const dir = path.join(ROOT, ".github", "workflows");
+    const files = readdirSync(dir).filter((f) => /\.ya?ml$/.test(f));
+    const py = "import sys,yaml\nbad=[]\nfor f in sys.argv[1:]:\n  try:\n    d=yaml.safe_load(open(f,encoding='utf-8'))\n    assert isinstance(d,dict) and d.get('jobs'), 'no jobs'\n  except Exception as e: bad.append(f.split('/')[-1]+': '+str(e).splitlines()[0])\nprint('\\n'.join(bad))";
+    const r = spawnSync(process.platform === "win32" ? "python" : "python3", ["-c", py, ...files.map((f) => path.join(dir, f).split(path.sep).join("/"))], { encoding: "utf8" });
+    if (r.status !== 0) throw new Error(`could not run python yaml: ${(r.stderr || "").trim().split("\n").pop()}`);
+    if (r.stdout.trim()) throw new Error(`GitHub will not run: ${r.stdout.trim().replace(/\n/g, " | ")}`);
+    return `${files.length} workflow files parse`;
+  },
+  { group: "code" }
+);
+
 // Photo edits (src/edit.js) are optional: a fault here never stops a post, but it would quietly
 // stop the same-place pairs, so it is reported. The gateway is asked for its status only (free).
 await check(
