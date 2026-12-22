@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T14:25:54.570Z",
+    "lastAttempt": "2026-12-22T15:15:52.622Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T14:25:54.570Z",
+    "lastAttempt": "2026-12-22T15:15:52.622Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T14:25:54.570Z",
+    "lastAttempt": "2026-12-22T15:15:52.622Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18923,7 +18923,7 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-22T14:25:54.570Z",
+    "lastAttempt": "2026-12-22T15:15:52.622Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff"
   },
   {
@@ -19135,7 +19135,9 @@
       "fallback": "checker: images lettering in the image: unclear text on window notice",
       "builtAt": "2026-12-22T15:15:40.945Z",
       "status": "ready"
-    }
+    },
+    "lastAttempt": "2026-12-22T15:15:52.622Z",
+    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
   },
   {
     "id": "operra-2026-12-23-16-pain-point",
