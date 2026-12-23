@@ -19350,7 +19350,30 @@
     "createdAt": "2026-12-23T18:04:32.023Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 3404536212
+    "bgSeed": 3404536212,
+    "reel": {
+      "file": "operra-2026-12-24-13-swahili-tip.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-24-13-swahili-tip.mp4",
+      "beats": [
+        "Ubao wa mapokezi unachelewa kila wakati, sio?",
+        "Kila chumba kwa ghorofa, na hali yake",
+        "Hoteli nzima kwenye skrini moja",
+        "Vyumba vyote na hali zake mahali pamoja"
+      ],
+      "narration": "Ubao wa mapokezi unachelewa kila wakati, sio? Chumba kimeshafanyiwa usafi lakini mapokezi wanadhani bado kina wageni. Operra inaonyesha hali za vyumba vyote moja kwa moja kwenye skrini. Tazama vyumba vilivyo wazi, usafi na matengenezo bila kuchelewa.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "app:rooms-mobile#0",
+        "app:rooms-mobile#3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-23T19:35:47.324Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-24-16-industry-note",
