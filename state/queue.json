@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-23T05:33:16.010Z"
+    "missedAt": "2026-12-23T06:33:55.415Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18923,9 +18923,9 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-23T05:33:16.011Z"
+    "missedAt": "2026-12-23T06:33:55.416Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19149,7 +19149,7 @@
       "builtAt": "2026-12-22T15:15:40.945Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
   },
   {
@@ -19210,7 +19210,7 @@
       "builtAt": "2026-12-22T19:55:34.819Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-23T05:34:01.818Z",
+    "lastAttempt": "2026-12-23T06:33:55.497Z",
     "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
   },
   {
