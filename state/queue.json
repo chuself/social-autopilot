@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-23T09:34:58.445Z"
+    "missedAt": "2026-12-23T10:35:28.232Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2026-12-23T09:34:58.503Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-23T09:34:58.446Z"
+    "missedAt": "2026-12-23T10:35:28.233Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19130,7 +19130,7 @@
     ],
     "scheduledFor": "2026-12-23T10:00:00.000Z",
     "createdAt": "2026-12-22T06:32:10.689Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 3774195111,
     "reel": {
@@ -19147,10 +19147,14 @@
       "engine": "classic",
       "fallback": "checker: images lettering in the image: unclear text on window notice",
       "builtAt": "2026-12-22T15:15:40.945Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-23T10:36:46.183Z",
+      "postIds": [
+        "instagram:18203432317386289",
+        "facebook:1747289240156392"
+      ]
     },
-    "lastAttempt": "2026-12-23T09:34:58.503Z",
-    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
+    "lastAttempt": "2026-12-23T10:36:46.183Z"
   },
   {
     "id": "operra-2026-12-23-16-pain-point",
