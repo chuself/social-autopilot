@@ -19260,5 +19260,166 @@
       "facebook:1049514968255534_122200195263351110",
       "instagram:17892285342626702"
     ]
+  },
+  {
+    "id": "operra-2026-12-24-08-client-proof",
+    "slides": [
+      {
+        "eyebrow": "Stoo na baa",
+        "headline": "Vinywaji vimetoka stoo, baa havijafika?",
+        "body": "Chupa sita zimetoka stoo kuu asubuhi. Jioni baa ina chupa nne tu — mbili zimepotelea njiani."
+      },
+      {
+        "eyebrow": "Uzoefu Moshi",
+        "headline": "Pande zote zinasaini uhamisho wa bidhaa",
+        "body": "Lodge ya Moshi ilidhibiti upotevu kwa kuweka kumbukumbu kamili ya bidhaa zote zinazotoka stoo kwenda baa."
+      },
+      {
+        "eyebrow": "Udhibiti kamili",
+        "headline": "Stoo na baa zinasomana bila pengo",
+        "body": "Operra inatunza kumbukumbu ya pande mbili kila mara vinywaji au bidhaa vinapohama kati ya stoo na baa."
+      }
+    ],
+    "caption": "Unapohamisha vinywaji kutoka stoo kuu kwenda baa ya lodge, ni rahisi chupa chache kupotea njiani bila maelezo. Operra inaweka kumbukumbu ya pande zote mbili kila bidhaa inapohama kati ya stoo, baa, au jikoni. Kila upungufu unaonekana wazi kabla haujawa hasara kubwa. Dhibiti stoo na manunuzi ya hoteli yako kwa usahihi leo.",
+    "hashtags": [
+      "HotelManagement",
+      "TanzaniaHospitality",
+      "MoshiLodges",
+      "HotelOperations"
+    ],
+    "imagePrompt": "A highland lodge service passage in Moshi with dark stone walls and heavy timber beams. Mid-afternoon stock moving between the main storeroom and the fireside bar. In the right foreground sits a stack of plain, untitled dark wood crates filled with unlabelled glass bottles. In the soft focus background, brass keys hang on a wooden hook and woven sisal baskets rest on open shelves. A staff member is seen from behind carrying a tray. Composition: layered depth with sharp right foreground and soft background. Light/tone: late-afternoon golden light raking low through a window, long warm shadows, darker overall. Treatment: 35mm lens at f/2.8, warm natural colour, gentle film texture, cinematic editorial photography. Left half visually quiet over shadowed stone wall.",
+    "imageCalm": "take away the stack of extra wooden crates on the floor",
+    "cta": "Ona Operra inavyosaidia",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Moshi",
+    "feature": "inventory",
+    "angle": "stock moved from the store to the bar and lost on the way",
+    "backgroundPath": "state/bg/operra-2026-12-24-08-client-proof.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-24T05:00:00.000Z",
+    "createdAt": "2026-12-23T18:03:43.475Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2100236686,
+    "calmMissing": true,
+    "slideFiles": [
+      "operra-2026-12-24-08-client-proof-1.png",
+      "operra-2026-12-24-08-client-proof-2.png",
+      "operra-2026-12-24-08-client-proof-3.png"
+    ],
+    "headline": "Vinywaji vimetoka stoo, baa havijafika?"
+  },
+  {
+    "id": "operra-2026-12-24-13-swahili-tip",
+    "eyebrow": "Ramani ya Vyumba",
+    "headline": "Hali ya vyumba vyote kwenye kioo kimoja",
+    "body": "Tazama vyumba vilivyo wazi, vilivyoingiliwa, vinavyofanywa usafi au matengenezo papo hapo bila kupiga simu mapokezi.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Ubao wa mapokezi unachelewa saa moja, sio?\n\nChumba kimeshafanyiwa usafi lakini mapokezi wanadhani bado kina wageni. Matokeo yake, mgeni anasubiri au chumba kinabaki wazi bila sababu.\n\nKwenye hoteli za Dar es Salaam, ramani ya vyumba ya Operra inaonyesha hali 5 za vyumba moja kwa moja: vilivyo wazi, vilivyoingiliwa, usafi, matengenezo, na visivyofanya kazi. Kuhamisha chumba na kuweka block vyote vinafanyika sehemu moja kwa usalama.",
+    "hashtags": [
+      "#HotelOps",
+      "#DarEsSalaam",
+      "#TanzaniaHospitality",
+      "#Operra"
+    ],
+    "imagePrompt": "A corporate hotel reception area along the Kivukoni waterfront in Dar es Salaam, bathed in soft afternoon light from high windows overlooking the harbour. On the right, in sharp focus, sits a plain, untitled dark timber key rack on a polished mahogany side table. Beside it rest three solid brass room keys attached to plain brown leather tags and a small ceramic vessel with tropical foliage. In the soft-focus background, a hotel manager in dark attire stands near the main desk reviewing evening arrival notes. Layered depth keeps the foreground crisp while the background remains softly blurred. Warm late-afternoon sunlight rakes across the stone floor, creating long warm shadows. Shot on 35mm lens at f/2.8 with rich natural color, cinematic texture, and a quiet middle shadow zone.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "room-operations",
+    "angle": "the whiteboard behind reception that is always one hour old",
+    "backgroundPath": "state/bg/operra-2026-12-24-13-swahili-tip.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-24T10:00:00.000Z",
+    "createdAt": "2026-12-23T18:04:32.023Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3404536212
+  },
+  {
+    "id": "operra-2026-12-24-16-industry-note",
+    "eyebrow": "Food & Beverage",
+    "headline": "Double-booked dining tables ruin guest confidence",
+    "body": "When restaurant reservations stay trapped in messaging apps or notebooks, hosts double-seat busy tables. Live floor mapping keeps reserved tables visible instantly.",
+    "cta": "See floor plans",
+    "caption": "Your host just seated guests at a reserved table, right?\n\nDuring peak dinner service in Arusha, double-seating happens when table reservations stay on paper or WhatsApp while hosts work the floor. When reserved tables show live on a floor map, the team sees table status before pulling out a chair. Online booking requests wait for your restaurant to confirm them, so walk-ins and reservations never clash.",
+    "hashtags": [
+      "#HospitalityTanzania",
+      "#ArushaHotels",
+      "#HotelManagement",
+      "#RestaurantOperations"
+    ],
+    "imagePrompt": "A glass-enclosed coffee estate restaurant in Arusha, featuring exposed red brick pillars, high timber ceiling beams, and leafy coffee trees visible through large window panes at dusk. The evening dining room setup is in progress. On a dark wooden serving sideboard to the right of the frame, a plain, untitled dark-leather clipboard lies flat alongside a set of polished brass cutlery wrapped in a cream cloth napkin. In the background, out of focus, two staff members seen from behind adjust dining chairs around a set wooden table. Composition: layered depth with one sharp foreground detail on the right and the dining room unfolding in soft blur behind it. Light/tone: late-afternoon golden light raking low through window panes, long warm shadows, darker overall. Treatment: 35mm lens at f/2.8, warm natural colour, gentle film texture, cinematic editorial photography. Calm zone: the centre band features a soft, muted wall and distant garden shadows.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Arusha",
+    "series": null,
+    "feature": "table-management",
+    "angle": "two parties seated at the same reserved table",
+    "backgroundPath": "state/bg/operra-2026-12-24-16-industry-note.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-24T13:00:00.000Z",
+    "createdAt": "2026-12-23T18:04:57.596Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1049597798
+  },
+  {
+    "id": "operra-2026-12-24-20-feature-spotlight",
+    "eyebrow": "Uhifadhi wa Vyumba",
+    "headline": "Nukuu ya WhatsApp inakuwa booking kwa click moja tu",
+    "body": "Geuza quotation ya mgeni au kundi kuwa reservation ya mara moja bila kuandika upya maelezo wala kurudia kuingiza bei.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Nukuu imebaki kwenye WhatsApp lakini chumba hakijahifadhiwa, sio?\n\nMgeni anapoulizia chumba Zanzibar, mhudumu anatuma nukuu kisha inahaulika. Mgeni anapowasili, chumba tayari kimepewa mtu mwingine au maelezo yamepotea.\n\nOperra inakusaidia kutuma nukuu ya bei kwa PDF na kuibadilisha kuwa booking kamili kwa click moja tu. Maelezo yote ya mgeni na malipo ya deposit yanaingia kwenye kalenda papo hapo. Hakuna kurekodi mara mbili.",
+    "hashtags": [
+      "#Operra",
+      "#HotelierTanzania",
+      "#ZanzibarHotels",
+      "#HotelManagement"
+    ],
+    "imagePrompt": "A quiet reservation office inside a beach resort in Zanzibar, featuring whitewashed coral-stone walls and carved wooden window frames opening toward the ocean. On the right side of a polished mahogany desk sits a plain, untitled dark timber box holding antique brass room keys. Beside it are a pair of lightweight sunglasses, a woven palm coaster, and a tall glass of iced tea with condensation droplets. In the soft-focus background, a hotel staff member in a beige linen shirt walks past an open doorway. Late-afternoon golden light streams through the window, casting long warm shadows across the room. Shot on a 35mm lens at f/2.8, creating layered depth with rich natural tones. The left foreground remains simple and visually quiet over a plain shadowy desk surface.",
+    "screen": "newbooking-mobile#4",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "goldenhour",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "reservations",
+    "angle": "the quote that sat in a WhatsApp chat and never became a booking",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-24T17:00:00.000Z",
+    "createdAt": "2026-12-23T18:06:27.931Z",
+    "status": "pending"
   }
 ]
