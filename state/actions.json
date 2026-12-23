@@ -29,5 +29,16 @@
     "postId": "operra-2026-12-22-13-number-that-lands",
     "fingerprint": "9f892fd1a7abc250888754a7b4cd7237d92f851b",
     "createdAt": "2026-12-22T06:44:39.746Z"
+  },
+  "c76c1221": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-24-08-client-proof",
+      "operra-2026-12-24-13-swahili-tip",
+      "operra-2026-12-24-16-industry-note",
+      "operra-2026-12-24-20-feature-spotlight"
+    ],
+    "fingerprint": "bc881864bee719c28105cb394c7370ab92a995a7",
+    "createdAt": "2026-12-23T18:10:06.548Z"
   }
 }
