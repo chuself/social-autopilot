@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T18:03:12.716Z",
+  "generatedAt": "2026-12-23T22:25:01.473Z",
   "totals": {
     "posts": 91,
-    "reach": 162,
+    "reach": 163,
     "interactions": 97,
     "engagementScore": 99,
     "leads": 3,
-    "interactionRate": 59.88
+    "interactionRate": 59.51
   },
   "lessons": [
     {
@@ -15,7 +15,7 @@
       "n": 16,
       "metric": "reach",
       "mean": 2.13,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.19,
       "confidence": "low",
       "finding": "not enough evidence yet (n=16, needs 8)"
@@ -25,9 +25,9 @@
       "value": "number-that-lands",
       "n": 13,
       "metric": "reach",
-      "mean": 1.54,
-      "field": 1.78,
-      "lift": -0.14,
+      "mean": 1.62,
+      "field": 1.79,
+      "lift": -0.1,
       "confidence": "low",
       "finding": "not enough evidence yet (n=13, needs 8)"
     },
@@ -37,8 +37,8 @@
       "n": 15,
       "metric": "reach",
       "mean": 1.67,
-      "field": 1.78,
-      "lift": -0.06,
+      "field": 1.79,
+      "lift": -0.07,
       "confidence": "low",
       "finding": "not enough evidence yet (n=15, needs 8)"
     },
@@ -48,7 +48,7 @@
       "n": 16,
       "metric": "reach",
       "mean": 1.88,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.05,
       "confidence": "low",
       "finding": "not enough evidence yet (n=16, needs 8)"
@@ -59,7 +59,7 @@
       "n": 17,
       "metric": "reach",
       "mean": 1.82,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.02,
       "confidence": "low",
       "finding": "not enough evidence yet (n=17, needs 8)"
@@ -70,7 +70,7 @@
       "n": 14,
       "metric": "reach",
       "mean": 1.57,
-      "field": 1.78,
+      "field": 1.79,
       "lift": -0.12,
       "confidence": "low",
       "finding": "not enough evidence yet (n=14, needs 8)"
@@ -81,8 +81,8 @@
       "n": 22,
       "metric": "reach",
       "mean": 1.77,
-      "field": 1.78,
-      "lift": 0,
+      "field": 1.79,
+      "lift": -0.01,
       "confidence": "low",
       "finding": "not enough evidence yet (n=22, needs 8)"
     },
@@ -92,8 +92,8 @@
       "n": 49,
       "metric": "reach",
       "mean": 1.65,
-      "field": 1.78,
-      "lift": -0.07,
+      "field": 1.79,
+      "lift": -0.08,
       "confidence": "low",
       "finding": "not enough evidence yet (n=49, needs 8)"
     },
@@ -102,9 +102,9 @@
       "value": "poster",
       "n": 20,
       "metric": "reach",
-      "mean": 2.1,
-      "field": 1.78,
-      "lift": 0.18,
+      "mean": 2.15,
+      "field": 1.79,
+      "lift": 0.2,
       "confidence": "low",
       "finding": "not enough evidence yet (n=20, needs 8)"
     },
@@ -114,7 +114,7 @@
       "n": 61,
       "metric": "reach",
       "mean": 1.82,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.02,
       "confidence": "low",
       "finding": "not enough evidence yet (n=61, needs 8)"
@@ -124,9 +124,9 @@
       "value": "en",
       "n": 30,
       "metric": "reach",
-      "mean": 1.7,
-      "field": 1.78,
-      "lift": -0.05,
+      "mean": 1.73,
+      "field": 1.79,
+      "lift": -0.03,
       "confidence": "low",
       "finding": "not enough evidence yet (n=30, needs 8)"
     },
@@ -136,7 +136,7 @@
       "n": 7,
       "metric": "reach",
       "mean": 1.43,
-      "field": 1.78,
+      "field": 1.79,
       "lift": -0.2,
       "confidence": "low",
       "finding": "not enough evidence yet (n=7, needs 8)"
@@ -147,7 +147,7 @@
       "n": 9,
       "metric": "reach",
       "mean": 2,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.12,
       "confidence": "low",
       "finding": "not enough evidence yet (n=9, needs 8)"
@@ -157,11 +157,11 @@
       "value": "goldenhour",
       "n": 17,
       "metric": "reach",
-      "mean": 0.65,
-      "field": 1.78,
-      "lift": -0.64,
+      "mean": 0.71,
+      "field": 1.79,
+      "lift": -0.61,
       "confidence": "high",
-      "finding": "below average by 64%"
+      "finding": "below average by 61%"
     },
     {
       "dimension": "look",
@@ -169,8 +169,8 @@
       "n": 12,
       "metric": "reach",
       "mean": 1.92,
-      "field": 1.78,
-      "lift": 0.08,
+      "field": 1.79,
+      "lift": 0.07,
       "confidence": "low",
       "finding": "not enough evidence yet (n=12, needs 8)"
     },
@@ -180,8 +180,8 @@
       "n": 12,
       "metric": "reach",
       "mean": 1.42,
-      "field": 1.78,
-      "lift": -0.2,
+      "field": 1.79,
+      "lift": -0.21,
       "confidence": "low",
       "finding": "not enough evidence yet (n=12, needs 8)"
     },
@@ -191,7 +191,7 @@
       "n": 11,
       "metric": "reach",
       "mean": 2,
-      "field": 1.78,
+      "field": 1.79,
       "lift": 0.12,
       "confidence": "low",
       "finding": "not enough evidence yet (n=11, needs 8)"
@@ -202,10 +202,10 @@
       "n": 11,
       "metric": "reach",
       "mean": 2.64,
-      "field": 1.78,
-      "lift": 0.48,
+      "field": 1.79,
+      "lift": 0.47,
       "confidence": "medium",
-      "finding": "above average by 48%"
+      "finding": "above average by 47%"
     },
     {
       "dimension": "look",
@@ -213,10 +213,10 @@
       "n": 12,
       "metric": "reach",
       "mean": 2.67,
-      "field": 1.78,
-      "lift": 0.5,
+      "field": 1.79,
+      "lift": 0.49,
       "confidence": "medium",
-      "finding": "above average by 50%"
+      "finding": "above average by 49%"
     },
     {
       "dimension": "screens",
@@ -224,8 +224,8 @@
       "n": 85,
       "metric": "reach",
       "mean": 1.74,
-      "field": 1.78,
-      "lift": -0.02,
+      "field": 1.79,
+      "lift": -0.03,
       "confidence": "low",
       "finding": "not enough evidence yet (n=85, needs 8)"
     },
@@ -234,9 +234,9 @@
       "value": "real",
       "n": 6,
       "metric": "reach",
-      "mean": 2.33,
-      "field": 1.78,
-      "lift": 0.31,
+      "mean": 2.5,
+      "field": 1.79,
+      "lift": 0.4,
       "confidence": "low",
       "finding": "not enough evidence yet (n=6, needs 8)"
     }
