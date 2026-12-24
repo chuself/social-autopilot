@@ -19585,7 +19585,30 @@
     "createdAt": "2026-12-24T18:03:34.308Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 4233522284
+    "bgSeed": 4233522284,
+    "reel": {
+      "file": "operra-2026-12-25-13-number-that-lands.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-25-13-number-that-lands.mp4",
+      "beats": [
+        "Packed bar tonight, right?",
+        "Tap again to add one more",
+        "Paid, recorded, ready for the next customer",
+        "Every order settled to the ledger"
+      ],
+      "narration": "Your lodge bar gets packed on peak nights, right? Unposted drink slips end up missing before morning checkout. Operra keeps every order attached to the main ledger in real time, letting staff take payments or post directly to room folios.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "app:counter-mobile#0-1",
+        "app:counter-mobile#2-3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-24T19:31:29.092Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-25-16-client-proof",
