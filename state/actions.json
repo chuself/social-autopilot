@@ -40,5 +40,16 @@
     ],
     "fingerprint": "bc881864bee719c28105cb394c7370ab92a995a7",
     "createdAt": "2026-12-23T18:10:06.548Z"
+  },
+  "eed263f5": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-25-08-pain-point",
+      "operra-2026-12-25-13-number-that-lands",
+      "operra-2026-12-25-16-client-proof",
+      "operra-2026-12-25-20-swahili-tip"
+    ],
+    "fingerprint": "779a833d9d7752c2cc18ddaa7b4134bb6dab5d6c",
+    "createdAt": "2026-12-24T18:06:13.419Z"
   }
 }
