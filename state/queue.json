@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T16:05:56.130Z",
+    "lastAttempt": "2026-12-24T17:06:34.505Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T16:05:56.130Z",
+    "lastAttempt": "2026-12-24T17:06:34.505Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T16:05:56.130Z",
+    "lastAttempt": "2026-12-24T17:06:34.505Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-24T16:05:56.060Z"
+    "missedAt": "2026-12-24T17:06:08.090Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18923,9 +18923,9 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T16:05:56.130Z",
+    "lastAttempt": "2026-12-24T17:06:34.505Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-24T16:05:56.061Z"
+    "missedAt": "2026-12-24T17:06:08.091Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19484,6 +19484,12 @@
     ],
     "scheduledFor": "2026-12-24T17:00:00.000Z",
     "createdAt": "2026-12-23T18:06:27.931Z",
-    "status": "pending"
+    "status": "posted",
+    "lastAttempt": "2026-12-24T17:06:34.449Z",
+    "postedAt": "2026-12-24T17:06:34.449Z",
+    "postIds": [
+      "facebook:1049514968255534_122200596417351110",
+      "instagram:18407615392202784"
+    ]
   }
 ]
