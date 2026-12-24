@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-24T09:50:39.648Z"
+    "missedAt": "2026-12-24T10:51:12.228Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2026-12-24T09:50:39.708Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-24T09:50:39.648Z"
+    "missedAt": "2026-12-24T10:51:12.228Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19354,7 +19354,7 @@
     ],
     "scheduledFor": "2026-12-24T10:00:00.000Z",
     "createdAt": "2026-12-23T18:04:32.023Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 3404536212,
     "reel": {
@@ -19378,10 +19378,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-23T19:35:47.324Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-24T10:52:15.531Z",
+      "postIds": [
+        "instagram:17880145137639475",
+        "facebook:1719804466413889"
+      ]
     },
-    "lastAttempt": "2026-12-24T09:50:39.708Z",
-    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
+    "lastAttempt": "2026-12-24T10:52:15.531Z"
   },
   {
     "id": "operra-2026-12-24-16-industry-note",
