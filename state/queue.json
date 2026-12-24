@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T11:51:29.261Z",
+    "lastAttempt": "2026-12-24T12:52:06.020Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T11:51:29.261Z",
+    "lastAttempt": "2026-12-24T12:52:06.020Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T11:51:29.261Z",
+    "lastAttempt": "2026-12-24T12:52:06.020Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-24T11:51:29.195Z"
+    "missedAt": "2026-12-24T12:52:05.937Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18923,9 +18923,9 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T11:51:29.261Z",
+    "lastAttempt": "2026-12-24T12:52:06.020Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-24T11:51:29.196Z"
+    "missedAt": "2026-12-24T12:52:05.938Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19445,7 +19445,7 @@
       "builtAt": "2026-12-24T10:04:24.631Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-24T11:51:29.261Z",
+    "lastAttempt": "2026-12-24T12:52:06.020Z",
     "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
   },
   {
