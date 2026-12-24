@@ -19417,7 +19417,30 @@
     "createdAt": "2026-12-23T18:04:57.596Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1049597798
+    "bgSeed": 1049597798,
+    "reel": {
+      "file": "operra-2026-12-24-16-industry-note.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-24-16-industry-note.mp4",
+      "beats": [
+        "Double seated tables ruin your dining service, right?",
+        "Guests request table bookings through your shared link",
+        "Reserved tables show live on the floor map",
+        "Hosts seat every party with total confidence"
+      ],
+      "narration": "Double seated tables ruin guest confidence during busy dinner service, right? When reservations stay on paper, hosts seat walk-ins at taken tables. Operra lets guests request bookings through a public link, while your live floor map keeps reserved tables clearly visible to the team.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:booking",
+        "ui-screen:tables",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-24T10:04:24.631Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-24-20-feature-spotlight",
