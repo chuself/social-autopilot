@@ -19491,5 +19491,171 @@
       "facebook:1049514968255534_122200596417351110",
       "instagram:18407615392202784"
     ]
+  },
+  {
+    "id": "operra-2026-12-25-08-pain-point",
+    "slides": [
+      {
+        "eyebrow": "Hela haionekani",
+        "headline": "Droo inalingana lakini hesabu hazipandi?",
+        "body": "Risiti ziko sawa na fedha zimo, lakini ripoti ya mwisho wa siku haieleweki, sio?"
+      },
+      {
+        "eyebrow": "Mabadiliko ya siri",
+        "headline": "Bili ilibadilishwa baada ya malipo?",
+        "body": "Punguzo likiwekwa au bei ikibadilishwa kimya kimya, pesa inapotea bila kuacha alama kwenye daftari."
+      },
+      {
+        "eyebrow": "Historia kamili",
+        "headline": "Kila kitendo kina jina na muda",
+        "body": "Operra inahifadhi kumbukumbu ya kila badiliko. Hakuna marekebisho ya siri yanayoweza kujificha."
+      },
+      {
+        "eyebrow": "Uwazi wa fedha",
+        "headline": "Kagua kila idara bila shaka",
+        "body": "Pata muonekano wa kifedha, mapokezi na migahawa. Dhibiti mapato ya hoteli yako kwa uhakika."
+      }
+    ],
+    "caption": "Droo ya fedha ikilingana na risiti za karatasi lakini ripoti ya mfumo ikionyesha tofauti, kuna mabadiliko yamefanyika kimya kimya. Kwenye uendeshaji wa hoteli, kufuta bili au kubadili bei baada ya malipo kunaweza kupoteza mapato bila kugundulika. Operra inakupa kumbukumbu ya kila badiliko (audit trail). Kila kitendo kinafungwa na jina la mtumiaji, wadhifa na muda halisi. Hakuna mabadiliko ya siri yanayopita. Dhibiti fedha na uendeshaji wa hoteli yako kwa uwazi zaidi.",
+    "hashtags": [
+      "#HotelManagement",
+      "#MwanzaHotels",
+      "#TanzaniaHospitality",
+      "#OperraTech"
+    ],
+    "imagePrompt": "A lakeside hotel accounts office in Mwanza overlooking the waters of Lake Victoria. Composition: overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. On a dark teak desk surface, right of centre, sits a plain, untitled brass-bound wooden cash box, resting half open. Beside it are a retro desktop calculator, a heavy brass key fob, reading glasses, a plain stoneware mug, and stacked coins. Light/tone: even soft daylight from a nearby window, mid-tone, true colours. Treatment: crisp editorial still-life photography, soft natural shadows, tactile materials. The left half remains clear and uncluttered for a calm background.",
+    "cta": "Ona Operra sasa",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Mwanza",
+    "feature": "audit-center",
+    "angle": "the cash drawer matches paper but the books do not",
+    "backgroundPath": "state/bg/operra-2026-12-25-08-pain-point.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-25T05:00:00.000Z",
+    "createdAt": "2026-12-24T18:03:11.875Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3985950037,
+    "slideFiles": [
+      "operra-2026-12-25-08-pain-point-1.png",
+      "operra-2026-12-25-08-pain-point-2.png",
+      "operra-2026-12-25-08-pain-point-3.png",
+      "operra-2026-12-25-08-pain-point-4.png"
+    ],
+    "headline": "Droo inalingana lakini hesabu hazipandi?"
+  },
+  {
+    "id": "operra-2026-12-25-13-number-that-lands",
+    "eyebrow": "Restaurant POS",
+    "headline": "Three taps to settled in Rush Mode",
+    "body": "Keep your restaurant receipts and room folios in sync without slowing down peak bar service.",
+    "cta": "See it work",
+    "caption": "Your lodge bar in Moshi is packed tonight, right? \n\nWhen food and drink orders sit on separate slips, room charges get lost before checkout. Operra keeps your dining operations attached to the main ledger. In Rush Mode, it takes two taps to seat and three to settle. Post straight to cash, card, mobile money, or the room folio, with 18% VAT applied after discount on every receipt.",
+    "hashtags": [
+      "#HotelOps",
+      "#MoshiHotels",
+      "#HospitalityTech",
+      "#Operra"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a dark timber restaurant service counter in a highland lodge in Moshi, where six to nine objects are arranged with intent. The layout features a set of polished brass cutlery wrapped in a crisp linen napkin, a heavy copper cocktail shaker, two clear glass tumblers filled with ice, a slate coaster, a small hand-carved wooden bowl, and a stack of plain, untitled dark slate drink coasters. To the right of centre, a plain untitled ceramic bill tray rests beside a brass pen. Soft daylight streams across tactile wood grains. The centre band remains visually clean on plain dark wood. Crisp editorial still-life photography with soft natural shadows and true colours.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Moshi",
+    "series": null,
+    "feature": "restaurant-pos",
+    "angle": "a restaurant that runs separately from the hotel's books",
+    "backgroundPath": "state/bg/operra-2026-12-25-13-number-that-lands.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-25T10:00:00.000Z",
+    "createdAt": "2026-12-24T18:03:34.308Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 4233522284
+  },
+  {
+    "id": "operra-2026-12-25-16-client-proof",
+    "eyebrow": "Mapokezi",
+    "headline": "Mapokezi haitegemei tena kumbukumbu ya mhudumu",
+    "body": "Mhudumu wa mapokezi akiondoka, historia ya mgeni haipotei. Kila ziara, majina ya kampuni, na vitambulisho vinabaki kwenye mfumo mmoja.",
+    "cta": "Tazama mfumo",
+    "caption": "Mhudumu wa mapokezi akijiuzulu, anaondoka na wageni wako, sio?\n\nHotelini Dar es Salaam, ukarimu wa mgeni mzoefu haupaswi kubaki kichwani mwa mfanyakazi mmoja. Mhudumu mpya anapoingia zamu, Operra inamwonyesha mara moja kama mgeni ana flag ya VIP au corporate, pamoja na vitambulisho vya NIDA au paspoti kwenye fomu moja. Historia yote ya ukaazi inabaki hotelini, na kila aliyeangalia jalada inarekodiwa.",
+    "hashtags": [
+      "#HotelManagement",
+      "#DarEsSalaamHotels",
+      "#TanzaniaHospitality",
+      "#OperraTech"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a polished teak desk surface in a corporate hotel administration office along the Kivukoni waterfront in Dar es Salaam, illuminated by soft daylight from a nearby window. Right of centre lies a plain, untitled dark navy leatherbound binder. Arranged neatly around it are seven tactile operational objects: a heavy brass room key with a leather fob, a polished metal pen, silver reading glasses, a plain ceramic mug, a small traditional desk bell, a folded linen cloth, and a plain brass clip with blank index cards. Mid-tone true colours with soft daylight shadows and crisp editorial textures. The centre area remains clean and visually quiet.",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "guest-crm",
+    "angle": "the receptionist who left took the guest relationships with her",
+    "backgroundPath": "state/bg/operra-2026-12-25-16-client-proof.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-25T13:00:00.000Z",
+    "createdAt": "2026-12-24T18:04:04.412Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1592184822
+  },
+  {
+    "id": "operra-2026-12-25-20-swahili-tip",
+    "eyebrow": "Event Operations",
+    "headline": "Stop retyping WhatsApp quotes into Word",
+    "body": "Build event menus directly from your hotel menu into one branded dossier that guests sign and auditors accept without manual copying.",
+    "cta": "See how it works",
+    "caption": "Retyping WhatsApp wedding quotes into Word takes time, right? When an event enquiry arrives at your Arusha property, copy-pasting menus and prices into manual documents leads to errors and missing records. Instead, build the event menu directly from your existing F&B items. Operra connects venue calendars, menu selections, and payments into one branded dossier that clients sign and auditors accept. Deposits settled via M-Pesa or card update the folio live.",
+    "hashtags": [
+      "#HotelManagement",
+      "#ArushaHotels",
+      "#HospitalityOps",
+      "#EventBanqueting"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent on a smooth grey granite tabletop on a shaded veranda in Arusha. Right of centre sits a plain, untitled dark green linen binder. Surrounding it are a heavy brass ballpoint pen, a grey ceramic coffee mug, three silk ribbon swatches, a compact solar calculator, and a small brass handbell. The left half of the frame remains visually quiet with plain dark granite and soft shadows for text placement. Crisp editorial still-life photography with even soft daylight from a nearby window, mid-tone, true colours, and soft natural shadows highlighting tactile materials.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Arusha",
+    "series": null,
+    "feature": "events",
+    "angle": "the wedding quote retyped from WhatsApp into Word",
+    "backgroundPath": "state/bg/operra-2026-12-25-20-swahili-tip.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-25T17:00:00.000Z",
+    "createdAt": "2026-12-24T18:04:47.782Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 4293377179
   }
 ]
