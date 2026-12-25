@@ -19652,7 +19652,30 @@
     "createdAt": "2026-12-24T18:04:04.412Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1592184822
+    "bgSeed": 1592184822,
+    "reel": {
+      "file": "operra-2026-12-25-16-client-proof.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-25-16-client-proof.mp4",
+      "beats": [
+        "Mhudumu akiacha kazi anaondoka na wageni?",
+        "Historia ya mgeni inabaki kwenye mfumo",
+        "Taarifa zote za ukaazi sehemu moja",
+        "Ukarimu wa hotelini unabaki na amani"
+      ],
+      "narration": "Mhudumu wako wa mapokezi akiondoka leo, anaondoka na kumbukumbu za wageni wako, sio? Ukiwa na Operra, historia yote ya kila mgeni, vitambulisho vya NIDA au paspoti, na hali ya VIP zinabaki hotelini kwako mara moja.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:frontdesk",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-25T10:04:24.697Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-25-20-swahili-tip",
