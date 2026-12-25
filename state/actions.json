@@ -51,5 +51,16 @@
     ],
     "fingerprint": "779a833d9d7752c2cc18ddaa7b4134bb6dab5d6c",
     "createdAt": "2026-12-24T18:06:13.419Z"
+  },
+  "1bd4be71": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-26-08-industry-note",
+      "operra-2026-12-26-13-feature-spotlight",
+      "operra-2026-12-26-16-pain-point",
+      "operra-2026-12-26-20-number-that-lands"
+    ],
+    "fingerprint": "6aaf55c469eac4cdd5f00ae213d8200ab6554ed0",
+    "createdAt": "2026-12-25T18:09:25.546Z"
   }
 }
