@@ -19727,5 +19727,177 @@
       "facebook:1049514968255534_122200988661351110",
       "instagram:18014385854780917"
     ]
+  },
+  {
+    "id": "operra-2026-12-26-08-industry-note",
+    "slides": [
+      {
+        "eyebrow": "Guest Safety",
+        "headline": "Dietary notes get lost in paper chits.",
+        "body": "Zanzibar guests expect precise catering. But paper kitchen notes routinely drop allergen alerts during evening service, right?"
+      },
+      {
+        "eyebrow": "Direct Station",
+        "headline": "Orders arrive as tickets, with waiting time",
+        "body": "New orders arrive here as tickets, with how long each has waited.",
+        "screen": "kds-mobile#0"
+      },
+      {
+        "eyebrow": "Pacing & Alerts",
+        "headline": "Ready, and the waiter is told",
+        "body": "Tap it again when it is ready. The waiter is told to collect it.",
+        "screen": "kds-mobile#2"
+      },
+      {
+        "eyebrow": "Kitchen Relief",
+        "headline": "Protect your kitchen and your guests.",
+        "body": "Operra connects your front-of-house POS to kitchen displays with course pacing and automatic recipe stock deduction."
+      }
+    ],
+    "caption": "High-end East African hospitality relies on flawless guest experiences. As boutique travel grows across Zanzibar, dietary requirements and allergen requests have become standard expectations. Relying on handwritten slips or shouted notes leaves your kitchen exposed. Operra's Kitchen Display System sends POS orders straight to kitchen screens with clear modifiers, course pacing, and automatic stock deduction.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HospitalityTech",
+      "#HotelOperations",
+      "#EastAfricaTourism"
+    ],
+    "imagePrompt": "Overhead view looking straight down onto a dark polished spice-wood kitchen pass in a boutique restaurant in Stone Town, Zanzibar. The surface holds a plain, untitled brass tray positioned right of centre, a small copper sauce vessel, two white ceramic tasting spoons, a small pinch bowl of coarse sea salt, a folded cream linen towel, and a small stack of plain, untitled parchment order slips. Soft-focus hands of a cook appear at the top edge garnishing a dish. Composition: overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. Light and tone: even soft daylight from a nearby window, mid-tone, true colours. Treatment: crisp editorial still-life photography, soft natural shadows, tactile materials. Calm zone: plain dark timber surface across the lower left area.",
+    "imageCalm": "take away the small stack of plain untitled parchment order slips",
+    "cta": "Explore Operra KDS",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Zanzibar",
+    "feature": "kitchen-display",
+    "angle": "the allergy note that never reached the chef",
+    "backgroundPath": "state/bg/operra-2026-12-26-08-industry-note.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-26T05:00:00.000Z",
+    "createdAt": "2026-12-25T18:05:01.798Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3057962185,
+    "calmPath": "state/bg/operra-2026-12-26-08-industry-note-calm.png",
+    "slideFiles": [
+      "operra-2026-12-26-08-industry-note-1.png",
+      "operra-2026-12-26-08-industry-note-2.png",
+      "operra-2026-12-26-08-industry-note-3.png",
+      "operra-2026-12-26-08-industry-note-4.png"
+    ],
+    "headline": "Dietary notes get lost in paper chits."
+  },
+  {
+    "id": "operra-2026-12-26-13-feature-spotlight",
+    "eyebrow": "Reports Hub",
+    "headline": "Instant executive reporting from one live ledger",
+    "body": "Generate 30+ branded PDF reports across 7 categories in seconds without compiling spreadsheets.",
+    "cta": "See live reports",
+    "caption": "Every Monday morning starts with chasing report numbers, right?\n\nYou need occupancy, ADR, and revenue per room type for your executive update in Mwanza, but front desk and restaurant figures live in separate logbooks. By noon, someone is still manually copying numbers into spreadsheets.\n\nOperra links your entire property to one single ledger. Pull 30+ live reports across 7 categories in seconds. Every export turns into a clean, branded PDF covering revenue leak detection, waiter leaderboards, and daily performance automatically.",
+    "hashtags": [
+      "#HotelManagement",
+      "#TanzaniaHospitality",
+      "#MwanzaHotels",
+      "#HotelReporting",
+      "#Operra"
+    ],
+    "imagePrompt": "A lakeside hotel office in Mwanza overlooking Lake Victoria. Composition: overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. Right of centre lies a stack of plain, untitled dark teal clothbound folders. Surrounding story props include a solid brass pen, a ceramic mug of tea, a compact metal calculator, a wooden ruler, and reading glasses. Hands of a hotel manager work softly near the frame edge. Light/tone: even soft daylight from a nearby window, mid-tone, true colours. Treatment: crisp editorial still-life photography, soft natural shadows, tactile materials. The centre band of the light timber desktop remains visually quiet and uncluttered. All papers and surfaces are completely blank.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "reports",
+    "angle": "'can someone pull me a report?' every Monday",
+    "backgroundPath": "state/bg/operra-2026-12-26-13-feature-spotlight.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-26T10:00:00.000Z",
+    "createdAt": "2026-12-25T18:05:34.075Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 24506656
+  },
+  {
+    "id": "operra-2026-12-26-16-pain-point",
+    "eyebrow": "Front Desk",
+    "headline": "Still running shift handovers over WhatsApp?",
+    "body": "Morning handovers shouldn't mean scrolling through text messages. See live arrivals, outstanding balances, and collected revenue on one screen.",
+    "cta": "See the dashboard",
+    "caption": "Still reading WhatsApp recaps to know who checked out, right?\n\nWhen your morning shift in Moshi relies on forwarded chat messages, unposted balances and missed room status updates fall through the cracks.\n\nOperra turns shift handover into a ready front desk dashboard. Track today's arrivals, room status, outstanding balances, and collected revenue recalculated live. No recaps needed.",
+    "hashtags": [
+      "#HotelManagement",
+      "#HospitalityTech",
+      "#MoshiHotels",
+      "#FrontOffice",
+      "#EastAfricaHospitality"
+    ],
+    "imagePrompt": "Overhead view looking straight down onto a coarse volcanic stone work surface inside a safari lodge office in Moshi, with a soft view of banana plants through a side window. Laid out across the counter are six to nine related objects arranged with intent: to the right of centre sits a plain, untitled dark cedar box holding brass room keys. Beside it rest a steaming mug of black coffee, a pair of leather trekking boots tucked near the edge, a plain wooden ballpoint pen, a small brass tally counter, and a folded cotton hand towel. In the far background, a staff member's hands in soft focus prepare morning guest tags. Even soft daylight from the window lights the scene in true colors with crisp editorial still-life texture. The middle band remains clean and visually quiet.",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Moshi",
+    "series": null,
+    "feature": "front-desk",
+    "angle": "the morning shift hand-over that starts with a WhatsApp recap",
+    "backgroundPath": "state/bg/operra-2026-12-26-16-pain-point.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-26T13:00:00.000Z",
+    "createdAt": "2026-12-25T18:06:14.184Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1020218382
+  },
+  {
+    "id": "operra-2026-12-26-20-number-that-lands",
+    "eyebrow": "Front Desk",
+    "headline": "30 days of full operation without internet",
+    "body": "Front desk, POS, and kitchen keep running during outages and sync automatically when connection returns.",
+    "cta": "See how it works",
+    "caption": "Internet dropped during a busy check-in, right?\n\nScrambling for paper receipts during connection cuts in Dar es Salaam leaves your front desk vulnerable to lost room charges.\n\nOperra provides 30 continuous days of operation without internet. Your front office, restaurant POS, kitchen display, and folios stay fully functional offline, automatically reconciling queued actions in order the instant you reconnect.",
+    "hashtags": [
+      "#TanzaniaHospitality",
+      "#HotelManagement",
+      "#DarEsSalaam",
+      "#HotelOperations"
+    ],
+    "imagePrompt": "A quiet back office in a waterfront hotel in Dar es Salaam, filled with soft morning light from the harbor. Overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. On the right side, a plain brass table clock, a pair of reading glasses, a plain untitled dark-green clothbound ledger, and a simple ceramic mug of tea. The top edge shows a manager's hands resting quietly. The lower left half of the frame remains a plain, uncluttered surface of polished dark teakwood, creating a calm quiet zone. Crisp editorial still-life photography, soft natural shadows, tactile materials, even soft daylight from a nearby window, mid-tone, true colours.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "offline",
+    "angle": "a paper folio written during a power cut",
+    "backgroundPath": "state/bg/operra-2026-12-26-20-number-that-lands.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-26T17:00:00.000Z",
+    "createdAt": "2026-12-25T18:06:38.021Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3782300642
   }
 ]
