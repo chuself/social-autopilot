@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-25T04:07:52.014Z",
+    "lastAttempt": "2026-12-25T05:09:15.575Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-25T04:07:52.014Z",
+    "lastAttempt": "2026-12-25T05:09:15.576Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-25T04:07:52.014Z",
+    "lastAttempt": "2026-12-25T05:09:15.576Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-25T04:07:51.939Z"
+    "missedAt": "2026-12-25T05:08:35.361Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18923,9 +18923,9 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-25T04:07:52.014Z",
+    "lastAttempt": "2026-12-25T05:09:15.576Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-25T04:07:51.940Z"
+    "missedAt": "2026-12-25T05:08:35.362Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -19541,7 +19541,7 @@
     ],
     "scheduledFor": "2026-12-25T05:00:00.000Z",
     "createdAt": "2026-12-24T18:03:11.875Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 3985950037,
     "slideFiles": [
@@ -19550,7 +19550,13 @@
       "operra-2026-12-25-08-pain-point-3.png",
       "operra-2026-12-25-08-pain-point-4.png"
     ],
-    "headline": "Droo inalingana lakini hesabu hazipandi?"
+    "headline": "Droo inalingana lakini hesabu hazipandi?",
+    "lastAttempt": "2026-12-25T05:09:15.496Z",
+    "postedAt": "2026-12-25T05:09:15.496Z",
+    "postIds": [
+      "facebook:1049514968255534_122200821435351110",
+      "instagram:18158338291530252"
+    ]
   },
   {
     "id": "operra-2026-12-25-13-number-that-lands",
@@ -19609,7 +19615,7 @@
       "builtAt": "2026-12-24T19:31:29.092Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-25T04:07:52.014Z",
+    "lastAttempt": "2026-12-25T05:09:15.576Z",
     "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
   },
   {
