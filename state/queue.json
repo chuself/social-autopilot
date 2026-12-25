@@ -19826,7 +19826,30 @@
     "createdAt": "2026-12-25T18:05:34.075Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 24506656
+    "bgSeed": 24506656,
+    "reel": {
+      "file": "operra-2026-12-26-13-feature-spotlight.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-26-13-feature-spotlight.mp4",
+      "beats": [
+        "Kila Jumatatu asubuhi ni kukimbizana na namba, sio?",
+        "Siku zilizo wazi, wageni wasiofika, vibali",
+        "Pesa zilizoingia: taslimu, simu, kadi, benki",
+        "Ripoti zote za biashara mahali pamoja mara moja"
+      ],
+      "narration": "Jumatatu asubuhi inaanza kwa kuhangaika kutafuta takwimu kutoka vitabu mbalimbali, sio? Operra inakusanya mapato na ripoti zote za idara kwenye daftari moja la kielektroniki. Unapata picha halisi ya biashara yako papo hapo bila kuchelewa.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "app:overview-mobile#0-1",
+        "app:overview-mobile#2-3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-25T19:20:11.552Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-26-16-pain-point",
