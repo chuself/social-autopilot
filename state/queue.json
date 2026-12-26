@@ -19969,5 +19969,171 @@
       "facebook:1049514968255534_122201446281351110",
       "instagram:18031333685972889"
     ]
+  },
+  {
+    "id": "operra-2026-12-27-08-client-proof",
+    "slides": [
+      {
+        "eyebrow": "Oda batili",
+        "headline": "Oda ya whisky chumba kisicho chake, sio?",
+        "body": "Mgeni akifanya mzaha kwenye namba ya chumba, jiko linaandaa kabla mwenye chumba hajagundua chochote."
+      },
+      {
+        "eyebrow": "Uzoefu Arusha",
+        "headline": "Lodge ya Arusha ilikomesha oda za mzaha.",
+        "body": "Kila oda ya QR sasa inahitaji PIN ya chumba. Hakuna mtu anayeweza kuagiza kwa namba ya mwingine."
+      },
+      {
+        "eyebrow": "Udhibiti kamili",
+        "headline": "Mapokezi inaidhinisha kabla jiko halijapika chochote.",
+        "body": "Oda ikipitishwa mapokezi, inasomeka kwenye folio papo hapo. Bei zinaonekana kwa TZS au USD."
+      },
+      {
+        "eyebrow": "Matokeo",
+        "headline": "Huduma ya chumbani bila migogoro ya bili.",
+        "body": "Wageni wanaagiza chakula na vinywaji chumbani kwa uhakika, mapato yanabaki salama bila makosa."
+      }
+    ],
+    "caption": "Mgeni anafungua QR code, anachagua whisky ghali, kisha anaweka chumba cha jirani—kumbe ni mzaha tu. Bili ikifika wakati wa check-out, mgogoro unaanza mapokezi.\n\nKwenye lodge moja Arusha, mfumo wa Operra umefuta changamoto hii kabisa. Mgeni akiagiza chumbani, anathibitisha kwa stay PIN yake binafsi. Mapokezi inaidhinisha oda kabla haijafika jikoni, na gharama inatua moja kwa moja kwenye folio. Hakuna oda inayopotea wala kubambikwa.",
+    "hashtags": [
+      "#HoteliTanzania",
+      "#ArushaHotels",
+      "#UsimamiziWaHoteli",
+      "#OperraPMS"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a dark aged timber table on an Arusha coffee lodge veranda, with soft natural daylight spilling across the textured surface. Right of centre sits a neat room-service arrangement: a small plain wooden block holding a blank matte white square card, a heavy glass tumbler filled with an amber drink and clear ice, a small stoneware dish of roasted cashew nuts, an oatmeal linen napkin folded flat, and a single sprig of coffee leaves with ripe red cherries. The left half of the timber surface remains completely clear, bathed in gentle natural window light and subtle wood-grain shadows, creating a tranquil negative space.",
+    "cta": "Tazama Operra",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Arusha",
+    "feature": "digital-menu",
+    "angle": "a prank order of whisky against someone else's room",
+    "backgroundPath": "state/bg/operra-2026-12-27-08-client-proof.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-27T05:00:00.000Z",
+    "createdAt": "2026-12-26T18:05:39.375Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3411019713,
+    "slideFiles": [
+      "operra-2026-12-27-08-client-proof-1.png",
+      "operra-2026-12-27-08-client-proof-2.png",
+      "operra-2026-12-27-08-client-proof-3.png",
+      "operra-2026-12-27-08-client-proof-4.png"
+    ],
+    "headline": "Oda ya whisky chumba kisicho chake, sio?"
+  },
+  {
+    "id": "operra-2026-12-27-13-swahili-tip",
+    "eyebrow": "Ukaguzi wa Usiku",
+    "headline": "Usipoteze masaa kufunga siku droo isipolingana",
+    "body": "Ukaguzi mzuri wa usiku unatambua tofauti za droo na folios zilizowazi kiatomati kabla ya kufunga hesabu za siku.",
+    "cta": "Tazama mfumo",
+    "caption": "Droo ya fedha hailingani na risiti, sio? Kule Zanzibar, kuchelewa kufunga siku kwa sababu ya kutafuta tofauti ndogo ya hesabu ni kero inayochosha wafanyakazi.\n\nUkaguzi wa usiku unapaswa kukagua folios zilizowazi, mismatches za droo na over-limit accounts kiatomati. Mfumo wa hatua sita unafunga siku kikamilifu bila kuacha siku ikiwa nusu. Asubuhi na mapema, ripoti za occupancy, ADR na RevPAR zinakufikia kwenye barua pepe.",
+    "hashtags": [
+      "#HotelManagement",
+      "#ZanzibarHotels",
+      "#NightAudit",
+      "#HospitalityTanzania"
+    ],
+    "imagePrompt": "A quiet hotel manager's office in Stone Town, Zanzibar, with exposed coral-stone wall textures visible along the top edge and a dark polished ebony desk surface. Composition : overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. The hero item right of centre is a plain, untitled dark olive-green clothbound logbook lying flat. Surrounding it are a vintage brass mechanical calculator, a small brass tray holding folded paper notes, a pair of metal-framed reading glasses, a plain cream ceramic cup, a polished brass room key tag, and a wooden hand stamp. Light/tone : even soft daylight from a nearby window, mid-tone, true colours. Treatment : crisp editorial still-life photography, soft natural shadows, tactile materials. The central area of the dark ebony tabletop remains clear, visually quiet, and free of clutter.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "night-audit",
+    "angle": "a day closed with a drawer that does not match",
+    "backgroundPath": "state/bg/operra-2026-12-27-13-swahili-tip.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-27T10:00:00.000Z",
+    "createdAt": "2026-12-26T18:06:13.498Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 400766693
+  },
+  {
+    "id": "operra-2026-12-27-16-industry-note",
+    "eyebrow": "Housekeeping Board",
+    "headline": "One missed room refresh can cost you a five star review",
+    "body": "High guest turnover in Mwanza demands real-time visibility between housekeeping and the front desk before minor inspection slips become public complaints.",
+    "cta": "See it work",
+    "caption": "One missed room refresh ruins a guest stay, right? In busy Mwanza properties, front desks often mark rooms ready based on verbal updates while housekeepers are still finishing inspections. When water or slippers are missing, bad reviews follow quickly. Operra automatically assigns rooms to housekeepers by floor and capacity. Every per-item amenity check is logged instantly, and the board updates the front desk the moment a supervisor approves the room.",
+    "hashtags": [
+      "#HospitalityEA",
+      "#MwanzaHotels",
+      "#HotelManagement",
+      "#HousekeepingOps"
+    ],
+    "imagePrompt": "A housekeeping supervisor's workstation in a hotel along the Mwanza shoreline. Composition: overhead view looking straight down onto a work surface where the story is laid out: six to nine related objects arranged with intent. Positioned right of centre is a plain, untitled slate-grey clipboard. Surrounding it are a neatly folded white cotton hand towel, a small sealed glass water bottle, a pair of pristine white slippers, a heavy brass key tag, a wooden fabric brush, and a metal pen. Light/tone: even soft daylight from a nearby window, mid-tone, true colours. Treatment: crisp editorial still-life photography, soft natural shadows, tactile materials. The centre area remains uncluttered for visual balance, with all papers remaining blank and unreadable.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "housekeeping",
+    "angle": "a room missed in the daily refresh and a bad review",
+    "backgroundPath": "state/bg/operra-2026-12-27-16-industry-note.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-27T13:00:00.000Z",
+    "createdAt": "2026-12-26T18:09:18.349Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2310043434
+  },
+  {
+    "id": "operra-2026-12-27-20-feature-spotlight",
+    "eyebrow": "Usimamizi wa Group",
+    "headline": "Hoteli kadhaa, kioo kimoja tu cha mmiliki",
+    "body": "Kila lodge inatunza nembo na templeti zake, lakini mmiliki anaona ripoti zote pamoja. Wafanyakazi wa lodge moja hawaoni folios za nyingine.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Una lodge tatu Moshi, ila kila moja inatumia mfumo wake?\n\nUkihitaji kujua mapato ya jumla, inabidi uunganishe lahajedwali tatu tofauti usiku. Operra inakupa kioo kimoja cha mmiliki. Group reports zinajikusanya moja kwa moja kutoka kila property, huku kila lodge ikibaki na logo na templeti zake za PDF. Pia, wafanyakazi wa lodge moja hawaoni folios za lodge nyingine, na unaweza kuweka credit limit moja ya kampuni kwenye properties zote.",
+    "hashtags": [
+      "#HotelManagement",
+      "#TanzaniaHospitality",
+      "#MoshiLodges",
+      "#Operra"
+    ],
+    "imagePrompt": "An overhead view looking straight down onto a dark polished timber desk in a highland safari lodge office near Moshi. Soft, even natural daylight streams in from a side window, illuminating six neatly arranged objects. Right of centre lies the hero detail: a stack of three plain, untitled olive-green clothbound folders. Surrounding the stack are story props: a vintage brass-rimmed pocket compass, a pair of worn brown leather trekking glove straps, a simple copper key tag with a stamped number, and a small ceramic bowl filled with dark roasted coffee beans. The left half of the frame remains clear and uncluttered with a smooth, dark wooden surface in gentle shadow. Crisp editorial still-life photography with soft natural shadows.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "flatlay",
+    "city": "Moshi",
+    "series": null,
+    "feature": "multi-property",
+    "angle": "three lodges, three systems, three spreadsheets",
+    "backgroundPath": "state/bg/operra-2026-12-27-20-feature-spotlight.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-27T17:00:00.000Z",
+    "createdAt": "2026-12-26T18:10:14.656Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1967064208
   }
 ]
