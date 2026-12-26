@@ -19894,7 +19894,30 @@
     "createdAt": "2026-12-25T18:06:14.184Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1020218382
+    "bgSeed": 1020218382,
+    "reel": {
+      "file": "operra-2026-12-26-16-pain-point.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-26-16-pain-point.mp4",
+      "beats": [
+        "Bado unasoma jumbe za shift asubuhi?",
+        "Booking za leo, kila moja na chumba chake",
+        "Kila mgeni anayekaa kwako",
+        "Mapokezi yako sasa yanajieleza yenyewe vizuri"
+      ],
+      "narration": "Bado unasoma jumbe ndefu za maongezi ili kujua hali ya mapokezi asubuhi, sio? Operra inakusanya wanaowasili, waliopo, na vyumba vyote vilivyo wazi kwenye dashibodi moja ya mapokezi. Hakuna haja ya kupoteza muda ukiulizia taarifa. Kila kitu kinajieleza wazi.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:today-mobile#0-1",
+        "app:today-mobile#2-3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-26T10:07:51.404Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-26-20-number-that-lands",

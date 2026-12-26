@@ -1,0 +1,3 @@
+{"t":"2026-12-26T10:02:29.754Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-26-16-pain-point","in":3629,"out":309,"think":2512,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-26T10:04:23.306Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-26-16-pain-point","in":3848,"out":304,"think":1683,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-26T10:04:38.592Z","provider":"gemini","model":"gemini-2.5-flash-preview-tts","feature":"tts","post":"voice","in":100,"out":505,"think":0,"outAudio":505,"inImage":0,"ok":true,"wf":"reel"}
