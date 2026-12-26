@@ -1,20 +1,5 @@
 [
   {
-    "platform": "tiktok",
-    "postId": "https://app.metricool.com/planner/calendar?blogId=6307384&openWithPostUuid=-3741794186980143165",
-    "scheduledFor": "2026-11-01T13:07:43+03:00",
-    "id": "operra-2026-11-01-13-swahili-tip",
-    "format": "reel",
-    "postedAt": "2026-11-01T10:01:45.933Z"
-  },
-  {
-    "platform": "instagram",
-    "postId": "17966761014199774",
-    "id": "operra-2026-11-01-16-industry-note",
-    "format": "reel",
-    "postedAt": "2026-11-01T13:02:50.197Z"
-  },
-  {
     "platform": "facebook",
     "postId": "1049514968255534_122180255337351110",
     "url": "https://facebook.com/1049514968255534_122180255337351110",
@@ -1423,5 +1408,19 @@
     "url": null,
     "id": "operra-2026-12-25-20-swahili-tip",
     "postedAt": "2026-12-25T17:00:44.208Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "1049514968255534_122201243049351110",
+    "slides": 4,
+    "id": "operra-2026-12-26-08-industry-note",
+    "postedAt": "2026-12-26T05:07:13.135Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18142656922654401",
+    "slides": 4,
+    "id": "operra-2026-12-26-08-industry-note",
+    "postedAt": "2026-12-26T05:07:42.983Z"
   }
 ]
