@@ -62,5 +62,16 @@
     ],
     "fingerprint": "6aaf55c469eac4cdd5f00ae213d8200ab6554ed0",
     "createdAt": "2026-12-25T18:09:25.546Z"
+  },
+  "b78e295e": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-27-08-client-proof",
+      "operra-2026-12-27-13-swahili-tip",
+      "operra-2026-12-27-16-industry-note",
+      "operra-2026-12-27-20-feature-spotlight"
+    ],
+    "fingerprint": "8100e562d9de2a8d8f316b71491ec97e16b0fa68",
+    "createdAt": "2026-12-26T18:11:55.246Z"
   }
 }
