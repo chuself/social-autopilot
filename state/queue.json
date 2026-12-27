@@ -20130,7 +20130,30 @@
     "createdAt": "2026-12-26T18:09:18.349Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 2310043434
+    "bgSeed": 2310043434,
+    "reel": {
+      "file": "operra-2026-12-27-16-industry-note.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-27-16-industry-note.mp4",
+      "beats": [
+        "Missed room details ruin guest stays, right?",
+        "Note the towels or minibar items used",
+        "Only the rooms ready for guests",
+        "Every room is checked and ready for arrivals."
+      ],
+      "narration": "Missed room details ruin guest stays, right? Verbal updates leave front desks guessing while housekeepers finish inspections. Operra assigns rooms by floor and logs every amenity check instantly, so reception always knows when a room is truly ready.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:hk-mobile#2-3",
+        "app:rooms-mobile#0-2",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-27T10:05:13.068Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-27-20-feature-spotlight",

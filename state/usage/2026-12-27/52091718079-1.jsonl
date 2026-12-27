@@ -1,0 +1,3 @@
+{"t":"2026-12-27T10:01:38.247Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-27-16-industry-note","in":3158,"out":265,"think":2355,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-27T10:02:18.147Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-27-16-industry-note","in":3377,"out":263,"think":2939,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-27T10:03:23.591Z","provider":"gemini","model":"gemini-2.5-flash-preview-tts","feature":"tts","post":"voice","in":52,"out":407,"think":0,"outAudio":407,"inImage":0,"ok":true,"wf":"reel"}
