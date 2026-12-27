@@ -20304,7 +20304,30 @@
       "90,"
     ],
     "bgProvider": "moss-fast",
-    "bgSeed": 1161452453
+    "bgSeed": 1161452453,
+    "reel": {
+      "file": "operra-2026-12-28-13-number-that-lands.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-28-13-number-that-lands.mp4",
+      "beats": [
+        "Still copying corporate rows at month end?",
+        "Track revenue and month end reports easily",
+        "Control company balances and credit",
+        "Clear statements and protected credit"
+      ],
+      "narration": "Still copying corporate balance rows manually at month end? Unapproved charges quietly slip into old unpaid balances before anyone notices. Operra automatically categorises balances into clear ageing buckets. Per company credit limits block over limit charges.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "ui-screen:reports",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 3,
+      "warnings": [],
+      "builtAt": "2026-12-27T18:34:10.864Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-28-16-client-proof",
