@@ -20069,7 +20069,30 @@
     "createdAt": "2026-12-26T18:06:13.498Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 400766693
+    "bgSeed": 400766693,
+    "reel": {
+      "file": "operra-2026-12-27-13-swahili-tip.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-27-13-swahili-tip.mp4",
+      "beats": [
+        "Umechoshwa na droo isiyolingana na risiti usiku?",
+        "Ukaguzi wa usiku unagundua tofauti za droo kiatomati",
+        "Hatua sita zinazofunga siku bila kuacha nusu",
+        "Siku inafungwa kikamilifu na ripoti kutumwa asubuhi"
+      ],
+      "narration": "Kutafuta tofauti za hesabu za droo usiku wa manane ni kero inayochosha sana. Operra inafanya ukaguzi wa usiku kiatomati kwa hatua sita ili kubaini folios zilizowazi na mismatch za droo. Siku inafungwa kikamilifu na ripoti zote zinatumwa asubuhi.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "ui-screen:reports",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-27T07:11:54.083Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-27-16-industry-note",
