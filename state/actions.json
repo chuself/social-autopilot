@@ -73,5 +73,33 @@
     ],
     "fingerprint": "8100e562d9de2a8d8f316b71491ec97e16b0fa68",
     "createdAt": "2026-12-26T18:11:55.246Z"
+  },
+  "7ddb4355": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-28-08-pain-point",
+      "operra-2026-12-28-16-client-proof",
+      "operra-2026-12-28-20-swahili-tip"
+    ],
+    "fingerprint": "5f7cb05cad26159271ca3ed2c514b56a296723bf",
+    "createdAt": "2026-12-27T18:10:02.645Z"
+  },
+  "c5a4be36": {
+    "verb": "approve",
+    "postId": "operra-2026-12-28-13-number-that-lands",
+    "fingerprint": "1af72faa3891a57910afe75208ed2cd169dc2c5d",
+    "createdAt": "2026-12-27T18:10:03.688Z"
+  },
+  "9598ed2a": {
+    "verb": "reject",
+    "postId": "operra-2026-12-28-13-number-that-lands",
+    "fingerprint": "fe8b177dca752b8c56178f2048517fd82c8a7fa6",
+    "createdAt": "2026-12-27T18:10:03.689Z"
+  },
+  "aafc9153": {
+    "verb": "rewrite",
+    "postId": "operra-2026-12-28-13-number-that-lands",
+    "fingerprint": "4f911947afae1f46f6994fab889d3007efb88b39",
+    "createdAt": "2026-12-27T18:10:03.690Z"
   }
 }
