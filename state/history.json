@@ -1,20 +1,6 @@
 [
   {
     "platform": "facebook",
-    "postId": "1049514968255534_122181259383351110",
-    "url": "https://facebook.com/1049514968255534_122181259383351110",
-    "id": "operra-2026-11-03-20-number-that-lands",
-    "postedAt": "2026-11-03T17:48:18.877Z"
-  },
-  {
-    "platform": "instagram",
-    "postId": "18137151751639940",
-    "url": null,
-    "id": "operra-2026-11-03-20-number-that-lands",
-    "postedAt": "2026-11-03T17:48:41.257Z"
-  },
-  {
-    "platform": "facebook",
     "postId": "1049514968255534_122181554463351110",
     "slides": 3,
     "id": "operra-2026-11-04-08-client-proof",
@@ -1422,5 +1408,19 @@
     "id": "operra-2026-12-27-16-industry-note",
     "format": "reel",
     "postedAt": "2026-12-27T13:36:38.626Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "1049514968255534_122201858211351110",
+    "url": "https://facebook.com/1049514968255534_122201858211351110",
+    "id": "operra-2026-12-27-20-feature-spotlight",
+    "postedAt": "2026-12-27T17:37:20.562Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18126165668007254",
+    "url": null,
+    "id": "operra-2026-12-27-20-feature-spotlight",
+    "postedAt": "2026-12-27T17:37:41.239Z"
   }
 ]
