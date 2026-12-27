@@ -20205,5 +20205,175 @@
       "facebook:1049514968255534_122201858211351110",
       "instagram:18126165668007254"
     ]
+  },
+  {
+    "id": "operra-2026-12-28-08-pain-point",
+    "slides": [
+      {
+        "eyebrow": "Kosa la malipo",
+        "headline": "Mteja akilipa mara mbili kimakosa, bili inasomaje?",
+        "body": "Kadi ikigoma kisha ikakubali, bili inaonyesha malipo mara mbili au mfumo wako unazuia marudio?"
+      },
+      {
+        "eyebrow": "Pokea malipo",
+        "headline": "Pokea malipo kwa njia anayolipa mgeni",
+        "screen": "stay-mobile#3",
+        "body": "Gusa Pokea malipo, chagua anavyolipa mgeni na pokea."
+      },
+      {
+        "eyebrow": "Bili ya mgeni",
+        "headline": "Kila usiku, gharama na malipo, bili moja",
+        "screen": "stay-mobile#0",
+        "body": "Fungua mgeni kutoka Waliopo. Bili yake inaonyesha kila usiku, gharama na malipo."
+      },
+      {
+        "eyebrow": "Leja sahihi",
+        "headline": "Malipo yanaingia mara moja tu bila makosa",
+        "body": "Operra inazuia malipo kujirudia. VAT ya 18% inakatwa baada ya punguzo na ripoti za P&L zinasasishwa papo hapo."
+      }
+    ],
+    "caption": "Mhudumu anapojaribu tena mashine ya kadi baada ya muamala wa kwanza kuonekana kufeli, bili ya mgeni inaweza kusoma malipo mara mbili bila wewe kujua. Operra inahakikisha gharama au malipo yanaingia mara moja tu—ama sivyo hayaingii kabisa. Pamoja na hesabu za VAT ya 18% baada ya punguzo, leja yako na P&L vinakaa sahihi kila sekunde.",
+    "hashtags": [
+      "#HotelierTanzania",
+      "#OperraTech",
+      "#HotelManagement",
+      "#DarEsSalaamHotels"
+    ],
+    "imagePrompt": "A sunlit hotel accounts office along the Kivukoni waterfront in Dar es Salaam, with harbour light reflecting softly off clean glass windows. The focus is on a quiet morning audit space right after morning check-outs. On the right side of a polished dark timber desk sits a plain, untitled brass receipt tray containing a single paper slip alongside a sleek metallic pen. Nearby sits a wireless payment terminal turned sideways and a clear glass tumbler. In the soft-focus background, an accountant works at a secondary desk seen from behind. Composition: a close detail filling the right half of the frame, with the wider room still readable in the background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, polished metal, crisp paper fibre. Calm zone: the left half remains clear and softly blurred for visual quiet.",
+    "cta": "Jaribu Operra leo",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Dar es Salaam",
+    "feature": "finance",
+    "angle": "a payment posted twice after a retry",
+    "backgroundPath": "state/bg/operra-2026-12-28-08-pain-point.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-28T05:00:00.000Z",
+    "createdAt": "2026-12-27T18:04:19.639Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3254331575,
+    "slideFiles": [
+      "operra-2026-12-28-08-pain-point-1.png",
+      "operra-2026-12-28-08-pain-point-2.png",
+      "operra-2026-12-28-08-pain-point-3.png",
+      "operra-2026-12-28-08-pain-point-4.png"
+    ],
+    "headline": "Mteja akilipa mara mbili kimakosa, bili inasomaje?"
+  },
+  {
+    "id": "operra-2026-12-28-13-number-that-lands",
+    "eyebrow": "Finance & Credit",
+    "headline": "Track corporate debt across 4 clear ageing buckets",
+    "body": "Automatically categorise outstanding balances into 0-30, 31-60, 61-90, and 90+ days. Stop over-limit charges before debts age out of reach.",
+    "cta": "See how it works",
+    "caption": "Still copying corporate Excel rows at month-end, right?\n\nBuilding statements manually takes hours and invites quiet billing errors. Unapproved charges slip past until unpaid balances sit deep in the 90+ day bucket.\n\nIn Arusha, corporate clients expect precise invoices on time. Operra sets per-company credit limits and blocks over-limit charges automatically. Monthly statements organize into four clear ageing buckets—0-30, 31-60, 61-90, and 90+ days—ready for WhatsApp or print.",
+    "hashtags": [
+      "#ArushaHotels",
+      "#HotelFinance",
+      "#EastAfricaHospitality",
+      "#HotelManagement"
+    ],
+    "imagePrompt": "A bright back office inside a safari lodge near Arusha, with the soft silhouette of Mount Meru visible through tall glass doors in the quiet background. High-key natural light fills the space, highlighting timber beams and smooth local granite. On the right side of the frame, a clean untitled brass paperweight sits on a dark leather desk blotter beside a plain silver pen. Nearby rest a ceramic coffee mug, a simple silver desk clock, and a neat stack of blank, unprinted cream cardstock. A soft-focus figure works in the background, turned away from the camera. Composition: a close detail filling the right half of the frame, with the wider room still readable in the soft background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, linen, paper fibre. The centre band is visual soft focus and plain wall.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Arusha",
+    "series": null,
+    "feature": "credit-accounts",
+    "angle": "month-end statements built from Excel rows",
+    "backgroundPath": "state/bg/operra-2026-12-28-13-number-that-lands.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-28T10:00:00.000Z",
+    "createdAt": "2026-12-27T18:05:38.943Z",
+    "status": "needs-review",
+    "heldFigures": [
+      "90,"
+    ],
+    "bgProvider": "moss-fast",
+    "bgSeed": 1161452453
+  },
+  {
+    "id": "operra-2026-12-28-16-client-proof",
+    "eyebrow": "Mgahawa",
+    "headline": "Meza bora haipotei tena kwa mgeni asiyefika",
+    "body": "Hoteli moja Zanzibar sasa inahakiki kila uhifadhi wa meza kabla ya kutenga nafasi. Hakuna tena meza inayosalia wazi usiku kucha.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mgeni hajaja lakini meza nzuri imefungwa, sio?\n\nHotelini Zanzibar, meza kuu ya chakula cha jioni ilikuwa inakaa wazi masaa mawili ikimsubiri mgeni aliyesahau kufika.\n\nSasa wanatumia link moja ya uhifadhi kwenye Instagram na WhatsApp. Kila ombi linaingia mapokezi ya mgahawa na kuthibitishwa na mhudumu. Hakuna meza inayofungwa bure—kila meza kwenye kioo inaonekana vizuri.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HotelOperations",
+      "#OperraPOS",
+      "#HospitalityEA"
+    ],
+    "imagePrompt": "An open-air hotel dining terrace in Stone Town, Zanzibar, surrounded by historic coral-stone walls and carved timber posts. It is early evening before dinner service. On the right side of the frame, the focus settles on a plain, untitled dark teak dining table featuring a crisp folded white linen napkin and a small polished brass lantern. A hand-woven palm placemat and a plain unglazed ceramic vase sit neatly beside it. In the soft-focus background, a hotel waiter in a light linen shirt walks past distant tables. Composition: a close detail filling the right half of the frame, with the wider room still readable in the soft background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, linen.",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "table-management",
+    "angle": "a no-show holds the best table all night",
+    "backgroundPath": "state/bg/operra-2026-12-28-16-client-proof.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-28T13:00:00.000Z",
+    "createdAt": "2026-12-27T18:06:18.122Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2070018421
+  },
+  {
+    "id": "operra-2026-12-28-20-swahili-tip",
+    "eyebrow": "Malipo ya Simu",
+    "headline": "Andika namba ya muamala mgeni anapolipa",
+    "body": "Weka kumbukumbu ya M-Pesa au Tigo Pesa kwenye bili ya mgeni mara moja ili kurahisisha ukaguzi wa hesabu jioni.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Pesa imeingia M-Pesa ila hujui ni ya nani, sio?\n\nKwenye hoteli za Mwanza, amana za simu zisipowekewa namba ya muamala kwenye bili ya mgeni, kufunga hesabu jioni inakuwa mtihani.\n\nWafundishe mapokezi kuandika kumbukumbu ya M-Pesa, Tigo Pesa au Airtel Money mara tu malipo yanapofanyika. Bili na muamala vinabaki pamoja, na ukaguzi unakamilika kwa sekunde chache badala ya masaa.",
+    "hashtags": [
+      "#HotelOps",
+      "#MwanzaHotels",
+      "#HospitalityTanzania",
+      "#HotelManagement"
+    ],
+    "imagePrompt": "A bright manager office inside a hotel in Mwanza, with Lake Victoria and massive granite boulders visible through a window. On a smooth mahogany desk on the right, a plain, untitled beige paper pad lies beside a polished brass pen and a dark ceramic cup. In the blurred background, a teak key cabinet hangs against a white plaster wall. Hands of a hotelier appear in soft focus. Composition: a close detail filling the right half of the frame, with the wider room still readable in the soft background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, linen, paper fibre. The lower left is visually quiet.",
+    "screen": "checkin-mobile#3",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "mobile-money",
+    "angle": "a deposit paid by phone that nobody can match",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-28T17:00:00.000Z",
+    "createdAt": "2026-12-27T18:08:31.908Z",
+    "status": "pending"
   }
 ]
