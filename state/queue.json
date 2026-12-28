@@ -20371,7 +20371,30 @@
     "createdAt": "2026-12-27T18:06:18.122Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 2070018421
+    "bgSeed": 2070018421,
+    "reel": {
+      "file": "operra-2026-12-28-16-client-proof.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-28-16-client-proof.mp4",
+      "beats": [
+        "Meza bora inakaa wazi usiku kucha?",
+        "Mgeni anaomba meza kupitia link ya uhifadhi",
+        "Mgahawa unathibitisha na kutenga meza",
+        "Kila meza inahudumia wageni bila kupoteza nafasi"
+      ],
+      "narration": "Meza nzuri ya chakula cha jioni inakaa wazi ikimsubiri mgeni asiyefika, sio? Sasa wageni wanaomba uhifadhi kupitia link kwenye mitandao ya kijamii. Mgahawa unathibitisha kila ombi kwenye Operra kabla ya kutenga meza, na kuhakikisha hakuna nafasi inayopotea bure.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:booking",
+        "ui-screen:tables",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-28T10:06:06.398Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-28-20-swahili-tip",
