@@ -20441,5 +20441,174 @@
       "facebook:1049514968255534_122202174675351110",
       "instagram:17910380142674183"
     ]
+  },
+  {
+    "id": "operra-2026-12-29-08-industry-note",
+    "slides": [
+      {
+        "eyebrow": "Stay extensions",
+        "headline": "Guest extends, so you rebuild the bill?",
+        "body": "Recalculating extra nights, meal charges, and 18% VAT line-by-line creates mistakes at check-out."
+      },
+      {
+        "eyebrow": "Live folio",
+        "headline": "Every night, charge and payment, one bill",
+        "body": "Open a guest from In house. Their bill shows every night, charge and payment.",
+        "screen": "stay-mobile#0"
+      },
+      {
+        "eyebrow": "Payments",
+        "headline": "Take payment the way the guest pays",
+        "body": "Tap Take payment, choose how the guest pays and take it.",
+        "screen": "stay-mobile#3"
+      },
+      {
+        "eyebrow": "Operra folios",
+        "headline": "Three taps to post any charge",
+        "body": "18% VAT applies after discount on every line. Accept cash, card, or mobile money on one bill."
+      }
+    ],
+    "caption": "Highland lodges in Moshi often handle last-minute stay extensions when mountain weather shifts. Rebuilding guest bills line-by-line by hand opens the door to missed charges and VAT calculation errors. Operra keeps guest folios updated in real time. Any charge posts to the folio in three taps, with 18% VAT calculated after discounts. Accept cash, card, or mobile money on a single bill without rewriting receipts.",
+    "hashtags": [
+      "#EastAfricaHospitality",
+      "#HotelManagement",
+      "#MoshiLodges",
+      "#OperraPMS"
+    ],
+    "imagePrompt": "A highland safari lodge reception in Moshi with a view of Mount Kilimanjaro through a wide glass window, surrounded by volcanic stone walls and warm cedar timber. Morning administrative work at a timber front counter during guest check-outs. On the right side of the desk sits a plain, untitled cream paper sheet filled with scrawled pencil figures next to a small wooden tray. Nearby story props include a brass compass, leather trekking boots on the floorboards, and a steaming copper coffee pot. A receptionist works in soft focus in the background, turned away from the camera. Composition: close detail filling the right half of the frame, wider room readable in the soft background. Light and tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail of wood grain and paper fibre. Calm zone: left half of the frame remains clear and uncluttered.",
+    "cta": "Simplify your folios",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Moshi",
+    "feature": "guest-stay",
+    "angle": "a guest extends by two nights and the bill is rebuilt by hand",
+    "backgroundPath": "state/bg/operra-2026-12-29-08-industry-note.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-29T05:00:00.000Z",
+    "createdAt": "2026-12-28T18:04:32.392Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3065045626,
+    "calmMissing": true,
+    "slideFiles": [
+      "operra-2026-12-29-08-industry-note-1.png",
+      "operra-2026-12-29-08-industry-note-2.png",
+      "operra-2026-12-29-08-industry-note-3.png",
+      "operra-2026-12-29-08-industry-note-4.png"
+    ],
+    "headline": "Guest extends, so you rebuild the bill?"
+  },
+  {
+    "id": "operra-2026-12-29-13-feature-spotlight",
+    "eyebrow": "Stock & Purchasing",
+    "headline": "Where did that bottle go on Monday morning?",
+    "body": "Selling a cocktail deducts ingredients instantly. Track every transfer between bar, kitchen, and storeroom with a clear two-sided audit trail.",
+    "cta": "See stock control",
+    "caption": "It's Monday morning, and three gin bottles vanished, right?\n\nYou ask the weekend shift in Dar es Salaam, and everyone points to the main bar. But without a real-time trail between your storeroom, kitchen, and counters, stock leaks quietly.\n\nOperra deducts ingredients the moment a cocktail ticket fires. Transfers between bar, kitchen, and minibar keep a clear two-sided trail, while blind stock counts flag variances before items run out.",
+    "hashtags": [
+      "#HotelOperations",
+      "#EastAfricaHospitality",
+      "#HotelManagement",
+      "#InventoryControl"
+    ],
+    "imagePrompt": "A sunlit beverage inventory office inside a hotel along the Kivukoni waterfront in Dar es Salaam, with morning coastal light streaming past high windows. On the right, a plain, untitled dark-wood clipboard holding a blank sheet of heavy cream paper fills the foreground. On polished timber shelving behind it sit neat rows of sealed glass bottles, a heavy brass keyring, and a stainless steel spirit measure. In the soft-focus background, an inventory supervisor's hands rest near a plain wooden pencil. Composition: a close detail filling the right half of the frame, with the wider room readable in the soft background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, paper fibre. Centre band is a plain neutral plaster wall.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "inventory",
+    "angle": "'where did the bottle go?' on Monday morning",
+    "backgroundPath": "state/bg/operra-2026-12-29-13-feature-spotlight.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-29T10:00:00.000Z",
+    "createdAt": "2026-12-28T18:05:04.275Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 4027503967
+  },
+  {
+    "id": "operra-2026-12-29-16-pain-point",
+    "eyebrow": "POS Ya Mkahawa",
+    "headline": "Acha skrini ya POS icheleweshe oda za wateja",
+    "body": "Wakati wa kazi nyingi, miguso kumi kwenye skrini inarundika oda. Rush Mode inamaliza bili kwa miguso mitatu tu.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mkahawa umejaa jioni, ila POS inataka miguso kumi, sio?\n\nWakati wa rush hour mjini Arusha, kila sekunde ya mhudumu ni muhimu. Bili inapochelewa jikoni au bar, oda zinarundikana na wateja wanasubiri.\n\nRush Mode kwenye Operra inarahisisha kila kitu. Miguso miwili tu kupanga meza, na miguso tatu kufunga bili. Mhudumu anaweza kulipisha kwa taslimu, kadi, simu, au kuhamishia bili kwenye folio ya chumba. Hakuna ucheleweshaji.",
+    "hashtags": [
+      "#Operra",
+      "#HotelManagement",
+      "#ArushaHotels",
+      "#HospitalityPOS",
+      "#TanzaniaHospitality"
+    ],
+    "imagePrompt": "An open-air garden restaurant veranda at a lodge in Arusha, with green foliage under soft natural daylight. In the foreground on the right, a plain untitled dark ceramic plate holds a freshly plated meal beside a folded white linen napkin and polished brass cutlery resting on a light oak timber table. In the background, soft-focus dining tables and blurred figures of guests enjoying dinner are visible. Composition is a close detail filling the right half of the frame, with the wider dining room readable in the soft background. Light, high-key, clean and airy tone. 100mm macro lens at f/4 capturing fine texture detail of wood grain, linen weave, and ceramic surface. The centre band remains visually quiet and uncluttered.",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Arusha",
+    "series": null,
+    "feature": "restaurant-pos",
+    "angle": "a full dining room and a POS that needs ten taps",
+    "backgroundPath": "state/bg/operra-2026-12-29-16-pain-point.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-29T13:00:00.000Z",
+    "createdAt": "2026-12-28T18:05:45.256Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3949457929
+  },
+  {
+    "id": "operra-2026-12-29-20-number-that-lands",
+    "eyebrow": "Reports Hub",
+    "headline": "30 live reports ready in seconds",
+    "body": "Generate branded PDF reports across 7 categories straight from your single hotel ledger.",
+    "cta": "See live reports",
+    "caption": "The bank asked for your occupancy history today, right?\n\nGathering Occupancy, ADR, and RevPAR records for a loan application in Zanzibar shouldn't take three days of retyping spreadsheets. With Operra, every front desk and restaurant transaction feeds into one live ledger, letting you export 30+ reports across 7 categories into branded PDFs instantly.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HotelManagement",
+      "#HospitalityTech",
+      "#Operra"
+    ],
+    "imagePrompt": "A quiet resort manager's office in Stone Town, Zanzibar, featuring white coral-stone walls and high carved wooden double doors opening toward a balcony with turquoise ocean light. A close detail filling the right half of the frame showcases a plain, untitled vintage brass desk lamp beside a white ceramic cup of spiced tea resting on a dark polished teak desk. Story props include a silver pen resting in a wooden tray, folded linen napkins, and soft sunlight filtering through timber shutters. In the soft-focus background, a hotel manager sits at the desk turned away from the camera. Composition: a close detail filling the right half of the frame, with the wider room still readable in the soft background. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, linen, paper fibre. Calm zone on the left half.",
+    "screen": "overview-mobile#2",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "reports",
+    "angle": "the bank asks for occupancy history before a loan",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-29T17:00:00.000Z",
+    "createdAt": "2026-12-28T18:06:07.038Z",
+    "status": "pending"
   }
 ]

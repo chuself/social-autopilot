@@ -1,14 +1,47 @@
 {
-  "generatedAt": "2026-12-27T21:41:17.102Z",
+  "generatedAt": "2026-12-28T18:03:55.365Z",
   "totals": {
     "posts": 91,
     "reach": 143,
-    "interactions": 90,
-    "engagementScore": 92,
+    "interactions": 88,
+    "engagementScore": 90,
     "leads": 3,
-    "interactionRate": 62.94
+    "interactionRate": 61.54
   },
   "lessons": [
+    {
+      "dimension": "pillar",
+      "value": "feature-spotlight",
+      "n": 15,
+      "metric": "reach",
+      "mean": 1.47,
+      "field": 1.57,
+      "lift": -0.07,
+      "confidence": "low",
+      "finding": "not enough evidence yet (n=15, needs 8)"
+    },
+    {
+      "dimension": "pillar",
+      "value": "pain-point",
+      "n": 15,
+      "metric": "reach",
+      "mean": 1.8,
+      "field": 1.57,
+      "lift": 0.15,
+      "confidence": "low",
+      "finding": "not enough evidence yet (n=15, needs 8)"
+    },
+    {
+      "dimension": "pillar",
+      "value": "number-that-lands",
+      "n": 12,
+      "metric": "reach",
+      "mean": 1.5,
+      "field": 1.57,
+      "lift": -0.05,
+      "confidence": "low",
+      "finding": "not enough evidence yet (n=12, needs 8)"
+    },
     {
       "dimension": "pillar",
       "value": "client-proof",
@@ -34,134 +67,101 @@
     {
       "dimension": "pillar",
       "value": "industry-note",
-      "n": 17,
+      "n": 16,
       "metric": "reach",
-      "mean": 1.59,
+      "mean": 1.69,
       "field": 1.57,
-      "lift": 0.01,
+      "lift": 0.07,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=17, needs 8)"
+      "finding": "not enough evidence yet (n=16, needs 8)"
     },
     {
-      "dimension": "pillar",
-      "value": "feature-spotlight",
-      "n": 15,
+      "dimension": "format",
+      "value": "poster",
+      "n": 22,
       "metric": "reach",
-      "mean": 1.47,
+      "mean": 1.82,
       "field": 1.57,
-      "lift": -0.07,
+      "lift": 0.16,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=15, needs 8)"
-    },
-    {
-      "dimension": "pillar",
-      "value": "pain-point",
-      "n": 14,
-      "metric": "reach",
-      "mean": 1.93,
-      "field": 1.57,
-      "lift": 0.23,
-      "confidence": "low",
-      "finding": "not enough evidence yet (n=14, needs 8)"
-    },
-    {
-      "dimension": "pillar",
-      "value": "number-that-lands",
-      "n": 12,
-      "metric": "reach",
-      "mean": 1.5,
-      "field": 1.57,
-      "lift": -0.05,
-      "confidence": "low",
-      "finding": "not enough evidence yet (n=12, needs 8)"
+      "finding": "not enough evidence yet (n=22, needs 8)"
     },
     {
       "dimension": "format",
       "value": "carousel",
       "n": 22,
       "metric": "reach",
-      "mean": 1.55,
+      "mean": 1.5,
       "field": 1.57,
-      "lift": -0.02,
+      "lift": -0.05,
       "confidence": "low",
       "finding": "not enough evidence yet (n=22, needs 8)"
     },
     {
       "dimension": "format",
       "value": "reel",
-      "n": 48,
+      "n": 47,
       "metric": "reach",
-      "mean": 1.44,
+      "mean": 1.49,
       "field": 1.57,
-      "lift": -0.09,
+      "lift": -0.05,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=48, needs 8)"
-    },
-    {
-      "dimension": "format",
-      "value": "poster",
-      "n": 21,
-      "metric": "reach",
-      "mean": 1.9,
-      "field": 1.57,
-      "lift": 0.21,
-      "confidence": "low",
-      "finding": "not enough evidence yet (n=21, needs 8)"
+      "finding": "not enough evidence yet (n=47, needs 8)"
     },
     {
       "dimension": "language",
       "value": "sw",
-      "n": 62,
+      "n": 63,
       "metric": "reach",
-      "mean": 1.58,
+      "mean": 1.56,
       "field": 1.57,
-      "lift": 0.01,
+      "lift": -0.01,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=62, needs 8)"
+      "finding": "not enough evidence yet (n=63, needs 8)"
     },
     {
       "dimension": "language",
       "value": "en",
-      "n": 29,
+      "n": 28,
       "metric": "reach",
-      "mean": 1.55,
+      "mean": 1.61,
       "field": 1.57,
-      "lift": -0.01,
+      "lift": 0.02,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=29, needs 8)"
+      "finding": "not enough evidence yet (n=28, needs 8)"
     },
     {
       "dimension": "look",
       "value": "goldenhour",
-      "n": 21,
+      "n": 18,
       "metric": "reach",
-      "mean": 0.62,
+      "mean": 0.56,
       "field": 1.57,
-      "lift": -0.61,
+      "lift": -0.65,
       "confidence": "high",
-      "finding": "below average by 61%"
+      "finding": "below average by 65%"
     },
     {
       "dimension": "look",
       "value": "flatlay",
       "n": 24,
       "metric": "reach",
-      "mean": 1.25,
+      "mean": 1.33,
       "field": 1.57,
-      "lift": -0.2,
+      "lift": -0.15,
       "confidence": "low",
       "finding": "not enough evidence yet (n=24, needs 8)"
     },
     {
       "dimension": "look",
       "value": "macro",
-      "n": 12,
+      "n": 15,
       "metric": "reach",
-      "mean": 1.42,
+      "mean": 1.2,
       "field": 1.57,
-      "lift": -0.1,
+      "lift": -0.24,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=12, needs 8)"
+      "finding": "not enough evidence yet (n=15, needs 8)"
     },
     {
       "dimension": "look",
@@ -199,24 +199,24 @@
     {
       "dimension": "screens",
       "value": "drawn",
-      "n": 78,
+      "n": 76,
       "metric": "reach",
-      "mean": 1.59,
+      "mean": 1.62,
       "field": 1.57,
-      "lift": 0.01,
+      "lift": 0.03,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=78, needs 8)"
+      "finding": "not enough evidence yet (n=76, needs 8)"
     },
     {
       "dimension": "screens",
       "value": "real",
-      "n": 13,
+      "n": 15,
       "metric": "reach",
-      "mean": 1.46,
+      "mean": 1.33,
       "field": 1.57,
-      "lift": -0.07,
+      "lift": -0.15,
       "confidence": "low",
-      "finding": "not enough evidence yet (n=13, needs 8)"
+      "finding": "not enough evidence yet (n=15, needs 8)"
     },
     {
       "dimension": "place",
