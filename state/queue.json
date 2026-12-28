@@ -20538,7 +20538,30 @@
     "createdAt": "2026-12-28T18:05:04.275Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 4027503967
+    "bgSeed": 4027503967,
+    "reel": {
+      "file": "operra-2026-12-29-13-feature-spotlight.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-29-13-feature-spotlight.mp4",
+      "beats": [
+        "Jumatatu asubuhi, mzigo umepotea wapi tena?",
+        "Kila kinywaji kinapunguza stoo papo hapo",
+        "Ufuatiliaji thabiti bila mabishano ya zamu",
+        "Stoo inafungwa bila upotevu wala mashaka"
+      ],
+      "narration": "Kila Jumatatu asubuhi, mzigo unadaiwa kuisha kaunta lakini mapato hayaonekani, sio? Bila ufuatiliaji wa moja kwa moja, stoo inavuja kimya kimya. Operra inakata viungo vya vinywaji papo hapo wakati wa mauzo na kufuatilia uhamisho wote wa ndani. Unaona kila tone lilipoanzia na lilipokwenda.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "pos-charge",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-28T23:22:46.009Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-29-16-pain-point",
