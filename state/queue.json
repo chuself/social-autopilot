@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-28T12:19:47.822Z"
+    "missedAt": "2026-12-28T13:20:20.560Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2026-12-28T12:19:47.909Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-28T12:19:47.823Z"
+    "missedAt": "2026-12-28T13:20:20.561Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -20369,7 +20369,7 @@
     ],
     "scheduledFor": "2026-12-28T13:00:00.000Z",
     "createdAt": "2026-12-27T18:06:18.122Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 2070018421,
     "reel": {
@@ -20393,10 +20393,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-28T10:06:06.398Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-28T13:21:29.183Z",
+      "postIds": [
+        "instagram:18355404007284386",
+        "facebook:2401078630636762"
+      ]
     },
-    "lastAttempt": "2026-12-28T12:19:47.909Z",
-    "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
+    "lastAttempt": "2026-12-28T13:21:29.183Z"
   },
   {
     "id": "operra-2026-12-28-20-swahili-tip",
