@@ -20776,7 +20776,30 @@
     "createdAt": "2026-12-29T18:08:20.203Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 2058591064
+    "bgSeed": 2058591064,
+    "reel": {
+      "file": "operra-2026-12-30-13-swahili-tip.mp4",
+      "url": "https://alice-media-537528034831.s3.eu-west-1.amazonaws.com/reels/operra-2026-12-30-13-swahili-tip.mp4",
+      "beats": [
+        "Mteja amefika lakini amana haionekani, sio?",
+        "Amana na dossier ya tukio viko pamoja",
+        "Usimamizi kamili wa matukio na mikutano",
+        "Mkutano unaanza bila msukosuko wowote mapokezi"
+      ],
+      "narration": "Mteja wa mkutano amefika lakini amana haionekani mapokezi, sio? Hapo ndipo msukosuko unapoanzia. Operra inaunganisha malipo ya M-Pesa na dossier ya tukio moja kwa moja. Kila risiti na ratiba vinakaa pamoja bila kupoteza malipo siku ya kazi.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "ui-screen:events",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-29T20:47:32.702Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-30-16-industry-note",
