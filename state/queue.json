@@ -20680,5 +20680,176 @@
       "facebook:1049514968255534_122202492849351110",
       "instagram:18135391589476242"
     ]
+  },
+  {
+    "id": "operra-2026-12-30-08-client-proof",
+    "slides": [
+      {
+        "eyebrow": "Pesa za advance",
+        "headline": "Mgeni amelipa M-Pesa, ila booking haionekani, sio?",
+        "body": "Pesa imeingia kwenye simu lakini mapokezi hawajui ni ya chumba gani au mgeni yupi."
+      },
+      {
+        "eyebrow": "Tafuta haraka",
+        "headline": "Tafuta booking yoyote kwa jina au simu",
+        "body": "Tafuta booking yoyote kwa jina, namba ya booking au simu.",
+        "screen": "reservations-mobile#2"
+      },
+      {
+        "eyebrow": "Kalenda moja",
+        "headline": "Imehifadhiwa, iko kwenye kalenda papo hapo",
+        "body": "Hifadhi booking. Inaonekana kwenye kalenda hapo hapo.",
+        "screen": "newbooking-mobile#4"
+      },
+      {
+        "eyebrow": "Matokeo halisi",
+        "headline": "Malipo na booking vimeunganishwa kikamilifu papo hapo",
+        "body": "Malipo ya M-Pesa yanasajiliwa kwenye folio ya mgeni pamoja na namba yake ya kumbukumbu."
+      }
+    ],
+    "caption": "Pesa ya advance imeingia kwenye M-Pesa lakini hakuna anayejua ni ya booking gani, sio?\n\nOperra inatua usumbufu huu mapokezi. Malipo ya M-Pesa, Tigo Pesa na Airtel Money yanaingia moja kwa moja kwenye folio ya mgeni pamoja na namba yake ya kumbukumbu.\n\nPia unaweza kutafuta booking yoyote kwa jina au namba ya simu kwa sekunde chache. Hakuna tena mgeni anayesubiri wala chumba kinachogongana.",
+    "hashtags": [
+      "#TanzaniaHospitality",
+      "#HotelManagement",
+      "#MwanzaHotels",
+      "#OperraTech"
+    ],
+    "imagePrompt": "A bright manager office inside a hotel along Lake Victoria in Mwanza. Outside the window, soft daylight illuminates distant granite boulders. On a polished dark timber desk right of centre rests a plain, untitled brass key tray next to a sleek smartphone. Next to them sits a clear glass of water and a plain unmarked beige paper notepad with a metallic pen. In the soft-focus background, a hotel manager stands looking toward the lake. Composition: a close detail filling the right half of the frame, with the room visual background soft and blurred. Light/tone: light, high-key, clean and airy. Treatment: 100mm macro lens at f/4, fine texture detail — wood grain, brass, paper fibre. Keep the left half quiet with soft wall shadow.",
+    "cta": "Jaribu Operra leo",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Mwanza",
+    "feature": "reservations",
+    "angle": "the deposit paid by M-Pesa that nobody matched to the booking",
+    "backgroundPath": "state/bg/operra-2026-12-30-08-client-proof.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-30T05:00:00.000Z",
+    "createdAt": "2026-12-29T18:04:39.182Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 688308372,
+    "slideFiles": [
+      "operra-2026-12-30-08-client-proof-1.png",
+      "operra-2026-12-30-08-client-proof-2.png",
+      "operra-2026-12-30-08-client-proof-3.png",
+      "operra-2026-12-30-08-client-proof-4.png"
+    ],
+    "headline": "Mgeni amelipa M-Pesa, ila booking haionekani, sio?"
+  },
+  {
+    "id": "operra-2026-12-30-13-swahili-tip",
+    "eyebrow": "Matukio na Mikutano",
+    "headline": "Amana ya tukio isipotee siku ya mkutano",
+    "body": "Unganisha malipo ya advance ya M-Pesa au kadi moja kwa moja na dossier ya tukio. Hakikisha akaunti na mapokezi wanaona kumbukumbu moja.",
+    "cta": "Tazama inavyofanya kazi",
+    "caption": "Mteja wa mkutano amefika, advance haionekani, sio?\n\nHapo ndipo msukosuko wa asubuhi unapoanzia. Mteja anasisitiza alituma amana wiki mbili zilizopita, lakini akaunti hawapati namba ya muamala.\n\nHuku Moshi, mikutano na sherehe zikiongezeka, ni vyema kila deposit inapoingia iunganishwe moja kwa moja na dossier ya tukio. Risiti na ratiba zikiwa mahali pamoja, hakuna malipo yanayopotea siku ya kazi.",
+    "hashtags": [
+      "#HotelOps",
+      "#TanzaniaHospitality",
+      "#MoshiHotels",
+      "#Operra"
+    ],
+    "imagePrompt": "A sunlit executive banquet office inside a highland lodge in Moshi, with large glass windows overlooking lush banana trees and Mount Kilimanjaro in the distance. In the foreground, a polished teak conference table is neatly arranged for a morning meeting. Right of centre, a plain, untitled dark-brown leatherbound folder lies open, displaying completely blank parchment pages with no writing or letters. Story props include a brass table clock, a pair of wire-rimmed reading glasses, a silver pen, and folded linen napkins. In the far background, a blurred figure of an event coordinator stands turned away towards the garden. Composition is a close detail on the right with light high-key tone, shot on a 100mm macro lens at f/4 showing fine wood and leather texture. The centre band remains visually clean.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Moshi",
+    "series": null,
+    "feature": "events",
+    "angle": "the deposit nobody can find on event day",
+    "backgroundPath": "state/bg/operra-2026-12-30-13-swahili-tip.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-30T10:00:00.000Z",
+    "createdAt": "2026-12-29T18:08:20.203Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2058591064
+  },
+  {
+    "id": "operra-2026-12-30-16-industry-note",
+    "eyebrow": "Front Desk",
+    "headline": "Assigning rooms under repair ruins the check in experience",
+    "body": "A guest walking into an active maintenance job destroys confidence immediately. Live room mapping prevents front desk handovers from relying on manual memory.",
+    "cta": "See live status",
+    "caption": "Your front desk handed over a keycard, right?\n\nThen ten minutes later, the guest comes back downstairs because an AC unit is still open in room 204.\n\nAcross hotels in Dar es Salaam, communication gaps between maintenance and reception cost repeat business. Operra displays all five room states live on one screen: available, occupied, cleaning, maintenance, and out of service. Room moves and blocks remain role-gated and audit-traced, ensuring reception never assigns a room mid-repair.",
+    "hashtags": [
+      "#TanzaniaHospitality",
+      "#HotelManagement",
+      "#DarEsSalaam",
+      "#FrontDeskOps"
+    ],
+    "imagePrompt": "A bright hotel maintenance supervisor office near the Kivukoni waterfront in Dar es Salaam, filled with soft morning ocean light. On the right half of the frame, a plain untitled brass key tag rests on a light timber surface beside a plain brass screwdriver and a folded navy cloth. Through tall glass windows in the soft background, harbour cranes and distant ships sit beneath a hazy blue sky. A staff member in dark uniform works in gentle blur near a doorway. Composition: a close detail filling the right half of the frame, with the wider room still readable in the soft background. Light, high-key, clean and airy tone. 100mm macro lens at f/4, displaying fine wood grain and metallic texture. The centre band remains visually quiet and uncluttered.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "room-operations",
+    "angle": "a guest is given a room that is still under repair",
+    "backgroundPath": "state/bg/operra-2026-12-30-16-industry-note.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-30T13:00:00.000Z",
+    "createdAt": "2026-12-29T18:13:13.388Z",
+    "status": "needs-review",
+    "heldFigures": [
+      "204."
+    ],
+    "bgProvider": "moss-fast",
+    "bgSeed": 4130759835
+  },
+  {
+    "id": "operra-2026-12-30-20-feature-spotlight",
+    "eyebrow": "Audit Trail",
+    "headline": "Who voided that restaurant bill at 2am?",
+    "body": "Every action is bound to a specific user, role, and timestamp. Silent edits keep their full history across six views, so nothing disappears quietly.",
+    "cta": "See it work",
+    "caption": "A bill gets voided at 2am, right?\n\nBy morning, nobody remembers touching the register.\n\nIn busy Arusha properties, silent edits quietly drain revenue when shifts change overnight.\n\nOperra binds every single action to a user, role, and exact time. There are no anonymous edits. Every change keeps its complete history across six views, from restaurant to finance.\n\nWhen an amount changes at night, you see exactly who made the edit.",
+    "hashtags": [
+      "#HotelManagement",
+      "#ArushaHotels",
+      "#HotelOperations",
+      "#HospitalityTech"
+    ],
+    "imagePrompt": "A bright, quiet management office inside a coffee estate lodge in Arusha, with morning light filtering through tall timber windows overlooking distant green acacia trees. The night audit has just finished. On the right side of the frame, the macro focus captures the crisp texture of a plain, untitled cream linen guest folder resting beside a solid brushed-brass paperweight on a pale cedar desk. Nearby sit an unbranded ceramic coffee mug and a sleek metal pen. In the blurred background, a hotel manager in a neutral uniform stands with their back turned, reviewing a high shelf. The left half of the frame remains completely open, quiet, and softly out of focus in gentle morning light, leaving clean space across the lower wall.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "macro",
+    "city": "Arusha",
+    "series": null,
+    "feature": "audit-center",
+    "angle": "a bill voided at 2am and nobody knows who",
+    "backgroundPath": "state/bg/operra-2026-12-30-20-feature-spotlight.png",
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-30T17:00:00.000Z",
+    "createdAt": "2026-12-29T18:20:51.905Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1208056827
   }
 ]
