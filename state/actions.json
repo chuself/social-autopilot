@@ -101,5 +101,33 @@
     "postId": "operra-2026-12-28-13-number-that-lands",
     "fingerprint": "4f911947afae1f46f6994fab889d3007efb88b39",
     "createdAt": "2026-12-27T18:10:03.690Z"
+  },
+  "394c008f": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-30-08-client-proof",
+      "operra-2026-12-30-13-swahili-tip",
+      "operra-2026-12-30-20-feature-spotlight"
+    ],
+    "fingerprint": "cc761b20adc14ff747c6811ddcfac110a6da2170",
+    "createdAt": "2026-12-29T18:22:38.261Z"
+  },
+  "09fad331": {
+    "verb": "approve",
+    "postId": "operra-2026-12-30-16-industry-note",
+    "fingerprint": "ca9fd87694fce3d138b51193dddda36023abe93d",
+    "createdAt": "2026-12-29T18:22:39.145Z"
+  },
+  "7efd221c": {
+    "verb": "reject",
+    "postId": "operra-2026-12-30-16-industry-note",
+    "fingerprint": "bb64d3ad3eeb3bbcf86a271888d018715cca6b44",
+    "createdAt": "2026-12-29T18:22:39.389Z"
+  },
+  "1c37552d": {
+    "verb": "rewrite",
+    "postId": "operra-2026-12-30-16-industry-note",
+    "fingerprint": "e9da91a1b816c5ac55be6568e88ed4361d596850",
+    "createdAt": "2026-12-29T18:22:39.394Z"
   }
 }
