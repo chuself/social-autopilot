@@ -1,0 +1,4 @@
+{"t":"2026-12-29T10:01:34.076Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-29-16-pain-point","in":0,"out":0,"think":0,"outAudio":0,"inImage":0,"ok":false,"error":"This model is currently experiencing high demand. Spikes in demand are usually t","wf":"reel"}
+{"t":"2026-12-29T10:03:53.235Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-29-16-pain-point","in":3183,"out":207,"think":3754,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-29T10:04:20.027Z","provider":"gemini","model":"gemini-3.5-flash","feature":"reel-brief","post":"operra-2026-12-29-16-pain-point","in":3402,"out":306,"think":1765,"outAudio":0,"inImage":0,"ok":true,"wf":"reel"}
+{"t":"2026-12-29T10:04:45.913Z","provider":"gemini","model":"gemini-2.5-flash-preview-tts","feature":"tts","post":"voice","in":95,"out":520,"think":0,"outAudio":520,"inImage":0,"ok":true,"wf":"reel"}
