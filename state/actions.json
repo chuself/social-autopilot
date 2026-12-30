@@ -129,5 +129,33 @@
     "postId": "operra-2026-12-30-16-industry-note",
     "fingerprint": "e9da91a1b816c5ac55be6568e88ed4361d596850",
     "createdAt": "2026-12-29T18:22:39.394Z"
+  },
+  "129f065c": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2026-12-31-08-pain-point",
+      "operra-2026-12-31-16-client-proof",
+      "operra-2026-12-31-20-swahili-tip"
+    ],
+    "fingerprint": "ec1fa9a652ea2e497a695a6e20ff6fe5d914baa5",
+    "createdAt": "2026-12-30T18:09:32.382Z"
+  },
+  "09a3f949": {
+    "verb": "approve",
+    "postId": "operra-2026-12-31-13-number-that-lands",
+    "fingerprint": "27f34ca1e1f87bd6fd04ab570aa3f0e8efbad1c6",
+    "createdAt": "2026-12-30T18:09:33.541Z"
+  },
+  "9ad0f1f3": {
+    "verb": "reject",
+    "postId": "operra-2026-12-31-13-number-that-lands",
+    "fingerprint": "2da10bccc0beef78703c601a7a2430d7f441e833",
+    "createdAt": "2026-12-30T18:09:33.542Z"
+  },
+  "2ac2c6b7": {
+    "verb": "rewrite",
+    "postId": "operra-2026-12-31-13-number-that-lands",
+    "fingerprint": "856df67d7f185e3a5fe138994504abd7a5e70177",
+    "createdAt": "2026-12-30T18:09:33.542Z"
   }
 }
