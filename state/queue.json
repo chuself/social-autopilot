@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-30T09:14:27.456Z"
+    "missedAt": "2026-12-30T10:15:33.919Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2026-12-30T09:14:27.527Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-30T09:14:27.457Z"
+    "missedAt": "2026-12-30T10:15:33.920Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -20336,7 +20336,7 @@
     },
     "lastAttempt": "2026-12-30T09:14:27.528Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-30T09:14:27.457Z"
+    "missedAt": "2026-12-30T10:15:33.920Z"
   },
   {
     "id": "operra-2026-12-28-16-client-proof",
@@ -20780,7 +20780,7 @@
     ],
     "scheduledFor": "2026-12-30T10:00:00.000Z",
     "createdAt": "2026-12-29T18:08:20.203Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 2058591064,
     "reel": {
@@ -20804,10 +20804,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-29T20:47:32.702Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-30T10:16:59.819Z",
+      "postIds": [
+        "instagram:18082418321461940",
+        "facebook:2727717727695084"
+      ]
     },
-    "lastAttempt": "2026-12-30T09:14:27.528Z",
-    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
+    "lastAttempt": "2026-12-30T10:16:59.819Z"
   },
   {
     "id": "operra-2026-12-30-16-industry-note",
