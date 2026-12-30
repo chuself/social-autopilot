@@ -20916,5 +20916,167 @@
       "facebook:1049514968255534_122202978561351110",
       "instagram:18103182860659071"
     ]
+  },
+  {
+    "id": "operra-2026-12-31-08-pain-point",
+    "slides": [
+      {
+        "eyebrow": "Simu Mapokezi",
+        "headline": "Simu za chakula zinasumbua mapokezi, sio?",
+        "body": "Mapokezi inasimama kila mgeni anapotaka menu au kuagiza chakula. Oda za room service zinachelewesha kazi zote."
+      },
+      {
+        "eyebrow": "QR Chumbani",
+        "headline": "Sticker ya QR chumbani inamaliza simu",
+        "body": "Mgeni anascan sticker chumbani, anaweka PIN yake na kuagiza. Mapokezi inathibitisha oda kabla haijafika jikoni."
+      },
+      {
+        "eyebrow": "Bili ya Folio",
+        "headline": "Bili inaenda kwenye folio ya chumba",
+        "body": "Oda ikithibitishwa, bili inaingia kwenye folio ya mgeni papo hapo. Hakuna chiti ya karatasi inayopotea."
+      }
+    ],
+    "caption": "Simu za room service zinakula muda wa mapokezi yako kila jioni, sio? Mgeni anapiga kuulizia menu, anapiga tena kuagiza, kisha anapiga kufuatilia. Operra inakupa QR sticker ya kudumu kwa kila chumba. Mgeni anascan, anaweka PIN ya chumba chake, na kuagiza chakula au kuhifadhi meza. Mapokezi inathibitisha oda kwa tap moja kabla haijafika jikoni, na bili inaingia moja kwa moja kwenye folio kwa TZS au USD.",
+    "hashtags": [
+      "#HotelierTanzania",
+      "#Operra",
+      "#HospitalityTZ",
+      "#ZanzibarHotels"
+    ],
+    "imagePrompt": "A beachfront resort room balcony in Stone Town, Zanzibar, featuring whitewashed coral-stone walls and carved wooden railings overlooking turquoise ocean waters. Right of centre, a plain untitled dark teak tray rests on a low dining table, holding a polished brass dome over a dinner plate. Beside the tray sit a tall glass of fresh juice with a glass straw, a small ceramic bowl of spices, and a folded linen napkin. In the background, a soft-focus staff member is seen from behind near a carved archway. Gouache and ink illustration with visible brush texture, soft flat lighting, and a muted palette of terracotta, bronze, and seafoam blue. The left half of the frame remains visually quiet with a smooth shaded plaster wall.",
+    "cta": "Badili uendeshaji wako",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Zanzibar",
+    "feature": "digital-menu",
+    "angle": "a guest calls reception three times to order dinner",
+    "backgroundPath": "state/bg/operra-2026-12-31-08-pain-point.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-31T05:00:00.000Z",
+    "createdAt": "2026-12-30T18:03:49.227Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1480793576,
+    "slideFiles": [
+      "operra-2026-12-31-08-pain-point-1.png",
+      "operra-2026-12-31-08-pain-point-2.png",
+      "operra-2026-12-31-08-pain-point-3.png"
+    ],
+    "headline": "Simu za chakula zinasumbua mapokezi, sio?"
+  },
+  {
+    "id": "operra-2026-12-31-13-number-that-lands",
+    "eyebrow": "Company Credit",
+    "headline": "Unpaid corporate bills quietly sliding past 90 days",
+    "body": "When corporate credit limits are unmonitored, unpaid balances pile up silently. Categorise debt into 0-30, 31-60, 61-90, and 90+ days to protect cash flow.",
+    "cta": "See Operra live",
+    "caption": "A corporate client owes for three months, right?\n\nNobody chased it because their balances were scattered across weekly folios. In Mwanza, corporate debt slips away fast without clear visibility. Operra categorises accounts into 0-30, 31-60, 61-90, and 90+ day ageing buckets. Over-limit charges are blocked until finance approves, while branded monthly statements are ready for WhatsApp or print instantly.",
+    "hashtags": [
+      "#HotelFinance",
+      "#EastAfricaHospitality",
+      "#MwanzaHotels",
+      "#HotelOperations"
+    ],
+    "imagePrompt": "A finance office inside a lakeside hotel in Mwanza, with a window framing the iconic granite boulders of Lake Victoria at dawn. The quiet room captures a month-end credit audit. Right of centre rests a plain, untitled navy-blue clothbound folder. Story props include a ceramic coffee mug, a brass pen tray, and a plain desk calendar on a dark timber surface. A finance manager is visible in soft focus from behind near the window. Composition: an illustrated scene with real depth and many small details, like a commissioned magazine cover illustration. Light/tone: muted harmonious palette of four or five colours, soft flat light. Treatment: gouache and ink illustration with visible brush texture — clearly an illustration, not a photograph. The centre band remains visually quiet with plain wall shadows.",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "credit-accounts",
+    "angle": "the company that owes for three months and nobody chased",
+    "backgroundPath": "state/bg/operra-2026-12-31-13-number-that-lands.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-31T10:00:00.000Z",
+    "createdAt": "2026-12-30T18:04:31.471Z",
+    "status": "needs-review",
+    "heldFigures": [
+      "90,"
+    ],
+    "bgProvider": "moss-fast",
+    "bgSeed": 995939222
+  },
+  {
+    "id": "operra-2026-12-31-16-client-proof",
+    "eyebrow": "Mapokezi",
+    "headline": "Mgeni wa kurudia haombiwi tena kujaza fomu mapokezi",
+    "body": "Lodge moja Moshi imeondoa kero ya kuomba passport na namba ya simu kila mgeni anaporudi. Operra inafungua kadi ya mgeni yenye historia zake zote papo hapo.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mgeni wako wa mara ya tatu bado anajaza fomu, sio?\n\nKwenye lodge moja hapa Moshi, wameacha kuwauliza wageni wa zamani namba za simu au passport. Mgeni anapofika mapokezi, Operra inaleta historia ya meza, chumba, na VIP flag yake mara moja. Hakuna tena kupoteza muda wala kumkera mgeni. Kila taarifa za NIDA na passport zipo kwenye fomu moja.",
+    "hashtags": [
+      "#HotelManagement",
+      "#MoshiHotels",
+      "#HospitalityTanzania",
+      "#Operra"
+    ],
+    "imagePrompt": "A quiet reception area inside a highland lodge in Moshi, featuring exposed timber ceiling beams and coffee trees outside. Right of centre sits a plain, untitled dark teak box holding unwritten cream card slips. Next to it are brass keys on a ring, a rolled canvas map, trekking boots by the door, and a ceramic mug. In the background, a soft-focus staff member stands facing away near a shelf. Composition: an illustrated scene with real depth and many small details, like a commissioned magazine cover illustration. Light/tone: muted harmonious palette of four or five colours, soft flat light. Treatment: gouache and ink illustration with visible brush texture — clearly an illustration, not a photograph. The centre band features quiet wooden wall paneling.",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Moshi",
+    "series": null,
+    "feature": "guest-crm",
+    "angle": "asking a returning guest for their phone number again",
+    "backgroundPath": "state/bg/operra-2026-12-31-16-client-proof.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-31T13:00:00.000Z",
+    "createdAt": "2026-12-30T18:05:30.706Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1811246978
+  },
+  {
+    "id": "operra-2026-12-31-20-swahili-tip",
+    "eyebrow": "Jikoni",
+    "headline": "Acha kelele za oda dirisha la jikoni",
+    "body": "Oda za POS zinaenda moja kwa moja kwenye skrini ya jikoni ikiwa na maelezo yote na muda wa kusubiri.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mhudumu anapiga kelele dirisha la jikoni, sio? Oda kutoka POS inapokwenda moja kwa moja kwenye skrini ya jikoni hapa Dar es Salaam, mpishi anajua nini cha kupika na kipi kianze. Tiketi inabadilisha rangi ikikaa sana, na sahani ikishatoka, stoo inajikata yenyewe papo hapo.",
+    "hashtags": [
+      "HospitalityTanzania",
+      "HotelManagement",
+      "DarEsSalaamHotels",
+      "Operra"
+    ],
+    "imagePrompt": "A spacious commercial hotel kitchen prep area in Dar es Salaam, with wide windows in the background showing ships anchored in the calm Indian Ocean light. On the right, a clean stainless steel pass-through counter holds a plain white ceramic plate with a freshly prepared grilled fish dish alongside small brass sauce pots. A softly lit wall frame sits neatly above the counter, while polished copper pans hang from hooks on a tiled wall. In the background, two chefs in clean whites work quietly at a distant stove station. Gouache and ink illustration with visible brush texture and a muted palette of slate grey, seafoam green, warm copper, and soft cream. Plain, dark shadowed wall across the left lower half.",
+    "screen": "kds-mobile#0",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Dar es Salaam",
+    "series": null,
+    "feature": "kitchen-display",
+    "angle": "a waiter shouting orders through the hatch",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2026-12-31T17:00:00.000Z",
+    "createdAt": "2026-12-30T18:07:25.603Z",
+    "status": "pending"
   }
 ]
