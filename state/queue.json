@@ -20850,7 +20850,29 @@
       "204."
     ],
     "bgProvider": "moss-fast",
-    "bgSeed": 4130759835
+    "bgSeed": 4130759835,
+    "reel": {
+      "file": "operra-2026-12-30-16-industry-note.mp4",
+      "beats": [
+        "Handing over keys to a room under repair, right?",
+        "Only the rooms that need cleaning",
+        "The whole hotel on one screen",
+        "Keep your front desk completely updated on every room"
+      ],
+      "narration": "Handing over keys to a room under repair ruins the check in experience, right? Manual front desk handovers always lead to costly mistakes. Operra shows room status live across your hotel, keeping maintenance and reception perfectly aligned so every guest steps into a ready room.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:rooms-mobile#0-1",
+        "app:rooms-mobile#2-3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-30T15:02:17.135Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-30-20-feature-spotlight",
