@@ -14316,7 +14316,7 @@
       "builtAt": "2026-11-02T22:21:35.020Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.401Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -16921,7 +16921,7 @@
       "builtAt": "2026-11-14T14:01:31.003Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.401Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -17546,7 +17546,7 @@
       "builtAt": "2026-11-16T22:53:21.167Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.401Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
     "missedAt": "2026-11-21T18:47:22.993Z"
   },
@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-30T20:52:36.425Z"
+    "missedAt": "2026-12-30T21:53:16.324Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18923,9 +18923,9 @@
       "builtAt": "2026-12-22T10:10:58.492Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.401Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-30T20:52:36.426Z"
+    "missedAt": "2026-12-30T21:53:16.325Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -20334,9 +20334,9 @@
       "builtAt": "2026-12-27T18:34:10.864Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.401Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-30T20:52:36.426Z"
+    "missedAt": "2026-12-30T21:53:16.325Z"
   },
   {
     "id": "operra-2026-12-28-16-client-proof",
@@ -20873,7 +20873,7 @@
       "builtAt": "2026-12-30T15:02:17.135Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.402Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff"
   },
   {
@@ -21033,7 +21033,7 @@
       "builtAt": "2026-12-30T20:15:09.569Z",
       "status": "ready"
     },
-    "lastAttempt": "2026-12-30T20:52:36.502Z",
+    "lastAttempt": "2026-12-30T21:53:16.402Z",
     "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
   },
   {
