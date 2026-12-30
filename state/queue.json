@@ -21007,7 +21007,32 @@
       "90,"
     ],
     "bgProvider": "moss-fast",
-    "bgSeed": 995939222
+    "bgSeed": 995939222,
+    "reel": {
+      "file": "operra-2026-12-31-13-number-that-lands.mp4",
+      "beats": [
+        "Are corporate debts quietly sliding past?",
+        "Balance ageing sorted by clear buckets",
+        "Protect cash flow with balance control",
+        "Corporate debt stays visible and paid"
+      ],
+      "narration": "Has a corporate client owed you for three months without anyone chasing it? Unmonitored balances pile up fast. Operra organises company debt into clear ageing buckets and blocks overlimit charges automatically, keeping your cash flow safe and steady.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "ui-screen:reports",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 2,
+      "warnings": [],
+      "repaired": [
+        1
+      ],
+      "builtAt": "2026-12-30T20:15:09.569Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-31-16-client-proof",
