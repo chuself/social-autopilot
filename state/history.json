@@ -1,19 +1,5 @@
 [
   {
-    "platform": "facebook",
-    "postId": "1593812699167452",
-    "id": "operra-2026-11-06-16-pain-point",
-    "format": "reel",
-    "postedAt": "2026-11-06T13:40:22.346Z"
-  },
-  {
-    "platform": "facebook",
-    "postId": "1049514968255534_122182995771351110",
-    "slides": 4,
-    "id": "operra-2026-11-07-08-client-proof",
-    "postedAt": "2026-11-07T05:18:37.256Z"
-  },
-  {
     "platform": "instagram",
     "postId": "17912688903304908",
     "id": "operra-2026-11-07-13-swahili-tip",
@@ -1422,5 +1408,19 @@
     "url": null,
     "id": "operra-2026-12-30-20-feature-spotlight",
     "postedAt": "2026-12-30T17:51:23.658Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "1049514968255534_122203176837351110",
+    "slides": 3,
+    "id": "operra-2026-12-31-08-pain-point",
+    "postedAt": "2026-12-31T05:56:36.350Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18103706573244978",
+    "slides": 3,
+    "id": "operra-2026-12-31-08-pain-point",
+    "postedAt": "2026-12-31T05:57:01.737Z"
   }
 ]
