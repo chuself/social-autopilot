@@ -157,5 +157,16 @@
     "postId": "operra-2026-12-31-13-number-that-lands",
     "fingerprint": "856df67d7f185e3a5fe138994504abd7a5e70177",
     "createdAt": "2026-12-30T18:09:33.542Z"
+  },
+  "6c3b2e79": {
+    "verb": "review-each",
+    "ids": [
+      "operra-2027-01-01-08-industry-note",
+      "operra-2027-01-01-13-feature-spotlight",
+      "operra-2027-01-01-16-pain-point",
+      "operra-2027-01-01-20-number-that-lands"
+    ],
+    "fingerprint": "ae6401584b47b2cae42583685ff2ad79ed1e2f28",
+    "createdAt": "2026-12-31T18:11:58.056Z"
   }
 }
