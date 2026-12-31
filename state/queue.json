@@ -21240,7 +21240,33 @@
     "createdAt": "2026-12-31T18:06:48.495Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 39177471
+    "bgSeed": 39177471,
+    "reel": {
+      "file": "operra-2027-01-01-13-feature-spotlight.mp4",
+      "url": "https://alice-media-861976599182.s3.eu-north-1.amazonaws.com/reels/operra-2027-01-01-13-feature-spotlight.mp4",
+      "beats": [
+        "Mapokezi yako bado yanapishana, sio?",
+        "Booking za leo, kila moja na chumba chake",
+        "Kila mgeni anayekaa kwako",
+        "Kila taarifa ipo tayari mapokezi"
+      ],
+      "narration": "Mapokezi yako bado yanapishana kati ya daftari na simu, sio? Badala ya kupoteza muda kuhesabu au kuandika taarifa ndefu kwenye WhatsApp, Operra inaonyesha kila kitu kwenye dashibodi moja. Wageni wanaoingia, vyumba vilivyo tayari na fedha zote papo hapo.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "app:today-mobile#0-1",
+        "app:today-mobile#2-3",
+        "payoff"
+      ],
+      "attempts": 2,
+      "warnings": [],
+      "repaired": [
+        1
+      ],
+      "builtAt": "2026-12-31T20:35:14.794Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2027-01-01-16-pain-point",
