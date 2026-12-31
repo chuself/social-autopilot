@@ -1,20 +1,6 @@
 [
   {
     "platform": "instagram",
-    "postId": "18079230728562597",
-    "id": "operra-2026-11-07-16-industry-note",
-    "format": "reel",
-    "postedAt": "2026-11-07T13:24:41.932Z"
-  },
-  {
-    "platform": "facebook",
-    "postId": "4707238899551417",
-    "id": "operra-2026-11-07-16-industry-note",
-    "format": "reel",
-    "postedAt": "2026-11-07T13:25:08.990Z"
-  },
-  {
-    "platform": "instagram",
     "postId": "18028092398919760",
     "id": "operra-2026-11-08-13-number-that-lands",
     "format": "reel",
@@ -1422,5 +1408,19 @@
     "id": "operra-2026-12-31-16-client-proof",
     "format": "reel",
     "postedAt": "2026-12-31T13:01:27.884Z"
+  },
+  {
+    "platform": "facebook",
+    "postId": "1049514968255534_122203371783351110",
+    "url": "https://facebook.com/1049514968255534_122203371783351110",
+    "id": "operra-2026-12-31-20-swahili-tip",
+    "postedAt": "2026-12-31T17:03:45.134Z"
+  },
+  {
+    "platform": "instagram",
+    "postId": "18034757669920491",
+    "url": null,
+    "id": "operra-2026-12-31-20-swahili-tip",
+    "postedAt": "2026-12-31T17:04:06.315Z"
   }
 ]
