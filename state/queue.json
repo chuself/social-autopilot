@@ -21146,5 +21146,171 @@
       "facebook:1049514968255534_122203371783351110",
       "instagram:18034757669920491"
     ]
+  },
+  {
+    "id": "operra-2027-01-01-08-industry-note",
+    "slides": [
+      {
+        "eyebrow": "Morning audit",
+        "headline": "You wake up to zero morning figures, right?",
+        "body": "Running a lodge in Arusha means morning decisions cannot wait for manual overnight ledger reconciliation."
+      },
+      {
+        "eyebrow": "Industry trend",
+        "headline": "Fast growth demands instant daily clarity",
+        "body": "Regional hotels are shifting away from manual night closes that stall when cash drawers or folios mismatch."
+      },
+      {
+        "eyebrow": "Automated audit",
+        "headline": "A six-step night audit that runs itself",
+        "body": "Unsettled folios and drawer mismatches flag automatically. Either all steps succeed or none do—no half-closed days."
+      },
+      {
+        "eyebrow": "Sunrise metrics",
+        "headline": "Executive figures delivered right at sunrise",
+        "body": "Occupancy, ADR, RevPAR, and source mix arrive automatically in your inbox before your morning briefing starts."
+      }
+    ],
+    "caption": "Across East African hospitality, morning leadership meetings still get delayed by incomplete night audits. When an end-of-day close stalls over an open folio or mismatched register drawer, owners spend their morning chasing numbers instead of directing operations. Automated six-step night audits ensure that occupancy, ADR, RevPAR, and source mix hit your inbox at sunrise without manual intervention—giving you total operational control before breakfast.",
+    "hashtags": [
+      "HospitalityManagement",
+      "TanzaniaHotels",
+      "ArushaLodges",
+      "HotelOps"
+    ],
+    "imagePrompt": "A quiet timber-paneled manager office inside a safari lodge on the outskirts of Arusha, framed by large glass windows looking out toward Mount Meru under soft early dawn light. The room reflects the peaceful start of the executive day. Right of centre, a plain untitled dark teak wooden desk holds a single white ceramic coffee cup resting on a woven sisal coaster, completely free of any text or markings. Story props include an unlit brass desk lamp, a plain leather tray, an empty brass pen holder, and a framed wildlife sketch on the wall. A soft-focus figure seen from behind walks quietly down the corridor outside. Composition: an illustrated scene with real depth and many small details, like a commissioned magazine cover illustration. Light/tone: muted harmonious palette of four or five colours, soft flat light. Treatment: gouache and ink illustration with visible brush texture — clearly an illustration, not a photograph. Calm zone: keep the left half of the frame, from the middle down to the bottom, visually quiet with smooth shadowed timber wall panels.",
+    "cta": "Simplify your night audit",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Arusha",
+    "feature": "night-audit",
+    "angle": "the owner wakes up to no numbers",
+    "backgroundPath": "state/bg/operra-2027-01-01-08-industry-note.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-01T05:00:00.000Z",
+    "createdAt": "2026-12-31T18:05:57.570Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2071631892,
+    "slideFiles": [
+      "operra-2027-01-01-08-industry-note-1.png",
+      "operra-2027-01-01-08-industry-note-2.png",
+      "operra-2027-01-01-08-industry-note-3.png",
+      "operra-2027-01-01-08-industry-note-4.png"
+    ],
+    "headline": "You wake up to zero morning figures, right?"
+  },
+  {
+    "id": "operra-2027-01-01-13-feature-spotlight",
+    "eyebrow": "Mapokezi",
+    "headline": "Kioo kimoja badala ya daftari na kikokotoo",
+    "body": "Ona wageni wanaoingia, wanaotoka, vyumba vilivyo wazi na hesabu za siku papo hapo kwenye kioo kimoja cha mapokezi.",
+    "cta": "Tazama inavyofanya kazi",
+    "caption": "Mapokezi yako bado yanapishana kati ya daftari na simu, sio?\n\nMhudumu wako wa mapokezi hapa Stone Town anajaribu kukokotoa bili huku wageni wakisubiri na simu ikirekodi malipo. Badala ya kupoteza muda kuandika taarifa za zamu kwenye WhatsApp, Operra inaonyesha kila kitu kwenye dashibodi moja. Wageni wanaoingia, vyumba vilivyo tayari, na fedha zilizokusanywa vinajisasisha papo hapo. Hakuna tena kutafuta hesabu zilizopotea.",
+    "hashtags": [
+      "#HotelManagement",
+      "#ZanzibarHotels",
+      "#TanzaniaHospitality",
+      "#Operra"
+    ],
+    "imagePrompt": "A reception lobby inside a restored historic Stone Town hotel with thick coral-stone walls, intricate carved wooden arches, and polished terrazzo floors. Late afternoon light streams through high arched windows during a quiet moment at the front counter. On the right side of the wooden counter, a plain brass desk bell rests beside a small stack of untitled brass key fobs with woven tassels. A carved wooden compartments sorter, a tropical floral arrangement in a terracotta pot, and vintage brass trays sit neatly nearby. In the soft-focus background, a staff member in neatly tailored linen uniform is seen from behind. Composition: an illustrated scene with real depth and many small details, like a commissioned magazine cover illustration. Light/tone: muted harmonious palette of four or five colours, soft flat light. Treatment: gouache and ink illustration with visible brush texture — clearly an illustration, not a photograph. The upper central wall is a plain whitewashed surface in soft shadow.",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "front-desk",
+    "angle": "the receptionist flipping between a book, a calculator and a phone",
+    "backgroundPath": "state/bg/operra-2027-01-01-13-feature-spotlight.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-01T10:00:00.000Z",
+    "createdAt": "2026-12-31T18:06:48.495Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 39177471
+  },
+  {
+    "id": "operra-2027-01-01-16-pain-point",
+    "eyebrow": "Usafi wa Vyumba",
+    "headline": "Mgeni anasubiri mapokezi na chumba kimeshasafishwa",
+    "body": "Chumba kiko tayari lakini mapokezi hawajajua. Mhudumu anapomaliza kusafisha, kioo cha mapokezi kinabadilika papo hapo bila kuchelewesha mgeni.",
+    "cta": "Ona inavyofanya kazi",
+    "caption": "Mgeni wako anakaa mapokezi akisubiri chumba, sio? Ila mhudumu wa usafi alishalimaliza saa lililopita. Tatizo sio kasi ya usafi, ni taarifa hazijafika mbele.\n\nMwanza pale wageni wanapowahi kutoka safarini, kuchelewesha chumba kilicho tayari kunaharibu mwanzo wa ugeni. Operra inagawanya vyumba kwa wahudumu kwa ghorofa na uwezo. Mhudumu akimaliza kukagua taulo na sabuni, kioo cha mapokezi kinajulishwa hapo hapo.",
+    "hashtags": [
+      "#HotelManagement",
+      "#TanzaniaHospitality",
+      "#MwanzaHotels",
+      "#HousekeepingOps",
+      "#Operra"
+    ],
+    "imagePrompt": "A bright lakeside hotel room in Mwanza with tall glass windows offering a view of granite boulders along Lake Victoria. Right of centre, a plain untitled wooden housekeeping tray sits on a side table, holding neatly stacked plain white towels and small unlabelled glass bottles. In the background, a soft-focus staff member seen from behind smooths a crisp white bedsheet. A wicker laundry basket and a brass service cart rest quietly near the open room doorway. Gouache and ink illustration with visible brush texture, rendered in a muted palette of deep lake blue, warm timber, ochre, and soft grey. Soft flat daylight fills the space. The central wall area above the bed remains plain and visually calm.",
+    "template": "app",
+    "pillar": "pain-point",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "housekeeping",
+    "angle": "the guest waits in the lobby while the room is already clean",
+    "backgroundPath": "state/bg/operra-2027-01-01-16-pain-point.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-01T13:00:00.000Z",
+    "createdAt": "2026-12-31T18:08:06.904Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 1804180599
+  },
+  {
+    "id": "operra-2027-01-01-20-number-that-lands",
+    "eyebrow": "Finance & Tax",
+    "headline": "18% VAT calculated after discounts across all folios",
+    "body": "Every room charge, restaurant post, and event payment feeds straight into one ledger. Taxes calculate automatically after discounts, with zero manual spreadsheet adjustments.",
+    "cta": "See it work",
+    "caption": "Still wrestling with midnight spreadsheets in Moshi, right?\n\nReconciling three separate systems at month-end usually means manual math and fixing tax errors on discounted rates. Operra brings everything together. Every room charge, restaurant chit, and event deposit rolls into one live ledger instantly. 18% VAT is applied strictly after any discount on every line, with sequential folio numbers that keep your P&L accurate and audit-ready.",
+    "hashtags": [
+      "#HotelFinance",
+      "#MoshiHotels",
+      "#TanzaniaHospitality",
+      "#HotelOperations"
+    ],
+    "imagePrompt": "A quiet finance office in a highland lodge in Moshi, with framed windows overlooking Mount Kilimanjaro in the background mist. Late afternoon light fills the room after a week of mountain trekking arrivals. On the right side of a heavy timber desk sits a plain, untitled brass calculator alongside a stack of plain, untitled cream paper receipts. Additional props include a ceramic mug, a wooden pen holder, and a rolled map resting near an antique desk lamp. In the soft-focus background, a hotel accountant is seen from behind writing at a side table. Composition: an illustrated scene with real depth and many small details, like a commissioned magazine cover illustration. Light/tone: muted harmonious palette of soft forest green, warm timber, and cream with flat soft light. Treatment: gouache and ink illustration with visible brush texture — clearly an illustration, not a photograph. The left half of the frame features a plain, dark-shadowed wall creating a visually quiet zone.",
+    "screen": "stay-mobile#0",
+    "template": "app",
+    "pillar": "number-that-lands",
+    "language": "en",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Moshi",
+    "series": null,
+    "feature": "finance",
+    "angle": "the midnight spreadsheet that reconciles three systems",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-01T17:00:00.000Z",
+    "createdAt": "2026-12-31T18:10:12.386Z",
+    "status": "pending"
   }
 ]
