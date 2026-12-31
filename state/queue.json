@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2026-12-31T12:00:03.514Z"
+    "missedAt": "2026-12-31T13:00:44.954Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2026-12-31T12:00:03.577Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-31T12:00:03.514Z"
+    "missedAt": "2026-12-31T13:00:44.955Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -20336,7 +20336,7 @@
     },
     "lastAttempt": "2026-12-31T12:00:03.577Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-31T12:00:03.515Z"
+    "missedAt": "2026-12-31T13:00:44.955Z"
   },
   {
     "id": "operra-2026-12-28-16-client-proof",
@@ -20875,7 +20875,7 @@
     },
     "lastAttempt": "2026-12-31T12:00:03.577Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2026-12-31T12:00:03.515Z"
+    "missedAt": "2026-12-31T13:00:44.955Z"
   },
   {
     "id": "operra-2026-12-30-20-feature-spotlight",
@@ -21075,7 +21075,7 @@
     ],
     "scheduledFor": "2026-12-31T13:00:00.000Z",
     "createdAt": "2026-12-30T18:05:30.706Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 1811246978,
     "reel": {
@@ -21099,10 +21099,13 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2026-12-31T07:50:26.650Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2026-12-31T13:01:24.009Z",
+      "postIds": [
+        "facebook:1169331129342679"
+      ]
     },
-    "lastAttempt": "2026-12-31T12:00:03.577Z",
-    "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
+    "lastAttempt": "2026-12-31T13:01:24.009Z"
   },
   {
     "id": "operra-2026-12-31-20-swahili-tip",
