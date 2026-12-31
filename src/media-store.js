@@ -23,7 +23,7 @@ export function mediaStoreConfigured() {
 }
 
 export function mediaUrl(key) {
-  const region = process.env.MEDIA_REGION ?? "eu-west-1";
+  const region = process.env.MEDIA_REGION ?? "eu-north-1";
   return `https://${process.env.MEDIA_BUCKET}.s3.${region}.amazonaws.com/${key}`;
 }
 
@@ -37,7 +37,7 @@ export async function uploadMedia(file, key, contentType) {
     ...process.env,
     AWS_ACCESS_KEY_ID: process.env.ALICE_MEDIA_KEY_ID,
     AWS_SECRET_ACCESS_KEY: process.env.ALICE_MEDIA_SECRET,
-    AWS_DEFAULT_REGION: process.env.MEDIA_REGION ?? "eu-west-1",
+    AWS_DEFAULT_REGION: process.env.MEDIA_REGION ?? "eu-north-1",
   };
   // Runners have the aws binary. Locally, AWS_CLI_PYTHON can point at a
   // python with awscli installed (Windows has no aws binary here).

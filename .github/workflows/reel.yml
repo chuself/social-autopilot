@@ -58,7 +58,7 @@ jobs:
           # The finished MP4 goes to the media bucket (src/media-store.js), not
           # into git. Empty MEDIA_BUCKET = off: the reel ships through Pages.
           MEDIA_BUCKET: ${{ vars.ALICE_MEDIA_BUCKET }}
-          MEDIA_REGION: eu-west-1
+          MEDIA_REGION: eu-north-1
           ALICE_MEDIA_KEY_ID: ${{ secrets.ALICE_MEDIA_KEY_ID }}
           ALICE_MEDIA_SECRET: ${{ secrets.ALICE_MEDIA_SECRET }}
         run: node src/cli-reel.js "${{ inputs.post_id }}"

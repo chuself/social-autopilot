@@ -20,7 +20,7 @@ jobs:
       - name: Upload a test file
         env:
           MEDIA_BUCKET: ${{ vars.ALICE_MEDIA_BUCKET }}
-          MEDIA_REGION: eu-west-1
+          MEDIA_REGION: eu-north-1
           ALICE_MEDIA_KEY_ID: ${{ secrets.ALICE_MEDIA_KEY_ID }}
           ALICE_MEDIA_SECRET: ${{ secrets.ALICE_MEDIA_SECRET }}
         run: |
