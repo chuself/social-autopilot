@@ -21077,7 +21077,30 @@
     "createdAt": "2026-12-30T18:05:30.706Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1811246978
+    "bgSeed": 1811246978,
+    "reel": {
+      "file": "operra-2026-12-31-16-client-proof.mp4",
+      "url": "https://alice-media-861976599182.s3.eu-north-1.amazonaws.com/reels/operra-2026-12-31-16-client-proof.mp4",
+      "beats": [
+        "Mgeni anayerudi bado anajaza fomu mapokezi?",
+        "Operra inaleta historia ya mgeni mara moja",
+        "Taarifa zote kwenye fomu moja pekee",
+        "Mapokezi ya haraka bila kumkera mgeni wako"
+      ],
+      "narration": "Hivi mgeni anayerudi mara kwa mara bado unamuomba namba ya simu na passport mapokezi, sio? Kwenye lodge moja hapa Moshi, Operra inafungua kadi ya mgeni yenye historia zake zote papo hapo. Bendera ya VIP na taarifa za NIDA ziko tayari, bila kupoteza muda.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "ui-screen:frontdesk",
+        "checklist",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2026-12-31T07:50:26.650Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2026-12-31-20-swahili-tip",
