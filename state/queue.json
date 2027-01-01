@@ -21386,5 +21386,165 @@
       "facebook:1049514968255534_122203730481351110",
       "instagram:18005653893049858"
     ]
+  },
+  {
+    "id": "operra-2027-01-02-08-client-proof",
+    "slides": [
+      {
+        "eyebrow": "RIPOTI ZA KUNDI",
+        "headline": "Unasubiri tarehe kumi kuona hesabu, sio?",
+        "body": "Mmiliki wa hoteli kadhaa anahitaji kuona mapato ya kundi zima mara moja, bila kuchelewa."
+      },
+      {
+        "eyebrow": "UZOEFU WETU",
+        "headline": "Kioo kimoja kwa hoteli zako zote",
+        "body": "Operra inakupa picha kamili ya kila hoteli, huku kila kitengo kikiwa na kikomo chake cha deni."
+      },
+      {
+        "eyebrow": "MATOKEO HALISI",
+        "headline": "Wafanyakazi wanaona yao, mmiliki anaona zote",
+        "body": "Kila hoteli inabaki na logo na risiti zake, lakini hesabu za kundi zinasomwa papo hapo."
+      }
+    ],
+    "caption": "Ukiwa na hoteli zaidi ya moja Dar es Salaam, kusubiri ripoti zilizokusanywa kwa mkono hadi tarehe kumi za mwezi unaofuata kunakutesa. Operra inakuwezesha kuona biashara yako yote mahali pamoja hapo hapo. Kila hoteli inajiendesha yenyewe na kutumia risiti zake zenye logo yake, huku wafanyakazi wakiona hoteli yao tu. Lakini wewe kama mmiliki unapata ripoti za kundi zima mara moja bila kusubiri. Rahisisha uongozi wa hoteli zako leo.",
+    "hashtags": [
+      "#HotelManagement",
+      "#TanzaniaHospitality",
+      "#DarEsSalaamHotels",
+      "#Operra"
+    ],
+    "imagePrompt": "A high-rise executive hotel management office along the Kivukoni waterfront in Dar es Salaam, with large windows overlooking harbour cranes, calm ocean waters, and dhows in humid afternoon light. An owner's desk sits near the window made of dark polished mahogany. Right of centre features a plain, untitled teak desk organizer with two brass pen holders. Props include a ceramic cup of spiced Tanzanian tea, an off-white desk lamp casting a warm glow, a folded linen napkin, and a stack of plain olive-green clothbound ledgers. A soft-focus figure of a hotel manager stands near the glass in the background, looking out over the harbour. The style is an illustrated scene with real depth and visible gouache and ink brush texture, featuring a muted harmonious palette of deep teal, mahogany, ochre, and warm slate. The left half of the frame from middle down remains visually quiet with soft shadows on a plain office wall.",
+    "cta": "Tazama Operra leo",
+    "template": "app",
+    "pillar": "client-proof",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Dar es Salaam",
+    "feature": "multi-property",
+    "angle": "the owner waits until the tenth to see last month",
+    "backgroundPath": "state/bg/operra-2027-01-02-08-client-proof.png",
+    "format": "carousel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-02T05:00:00.000Z",
+    "createdAt": "2027-01-01T18:04:58.981Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 2580779532,
+    "calmMissing": true,
+    "slideFiles": [
+      "operra-2027-01-02-08-client-proof-1.png",
+      "operra-2027-01-02-08-client-proof-2.png",
+      "operra-2027-01-02-08-client-proof-3.png"
+    ],
+    "headline": "Unasubiri tarehe kumi kuona hesabu, sio?"
+  },
+  {
+    "id": "operra-2027-01-02-13-swahili-tip",
+    "eyebrow": "Mgahawa na Meza",
+    "headline": "Kusanya uhifadhi wote wa meza kupitia link moja",
+    "body": "Weka link moja kwenye WhatsApp na Instagram. Wateja wanaomba meza, timu yako inathibitisha bila vurugu ya meza kuingiliana.",
+    "cta": "Tazama inavyofanya kazi",
+    "caption": "Oda za meza zimetapakaa WhatsApp na Instagram, sio? Siku ya Jumamosi ikifika, mhudumu wa mapokezi anaanza kutafuta meza kwenye madaftari na meseji zilizotapakaa.\n\nWeka link moja tu ya uhifadhi kwenye bio na WhatsApp ya hoteli yako hapa Arusha. Wateja wanatuma maombi ya meza bila kuona meza zilizo wazi, kisha timu yako inathibitisha maombi hayo kwa urahisi. Meza ikishahifadhiwa, inaonekana kwenye ramani ya mgahawa ili kuzuia meza moja kupewa wageni wawili.",
+    "hashtags": [
+      "#ArushaHotels",
+      "#HotelOperations",
+      "#RestaurantManagement",
+      "#EastAfricaHospitality"
+    ],
+    "imagePrompt": "An open-air lodge dining veranda in Arusha with views of lush gardens and Mount Meru framed under a soft afternoon sky. The scene shows table preparation before dinner service. Right of centre sits a dark teak dining table with a crisp, plain, untitled brass reservation block, two polished cutlery settings, and folded cloth napkins. Nearby tables feature woven rattan chairs, tall glass candleholders, and potted tropical ferns. In the blurred background, a waiter seen from behind is lightly dusting a sideboard. Muted harmonious palette of forest green, terracotta, warm timber, and soft cream under gentle flat light. Gouache and ink illustration with visible brush texture and real depth. The central vertical band remains clear and quiet.",
+    "template": "app",
+    "pillar": "swahili-tip",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Arusha",
+    "series": null,
+    "feature": "table-management",
+    "angle": "Saturday bookings scattered across DMs and phone calls",
+    "backgroundPath": "state/bg/operra-2027-01-02-13-swahili-tip.png",
+    "format": "reel",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-02T10:00:00.000Z",
+    "createdAt": "2027-01-01T18:05:55.718Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3280571306
+  },
+  {
+    "id": "operra-2027-01-02-16-industry-note",
+    "eyebrow": "Finance & POS",
+    "headline": "Twenty mobile payments and zero names at audit",
+    "body": "Matching loose mobile transaction codes to guest folios at midnight slows down your night audit in Zanzibar.",
+    "cta": "See instant matching",
+    "caption": "Twenty mobile payments hit your account, but whose are they?\n\nAt the end of the day in Zanzibar, matching M-Pesa, Tigo Pesa, and Airtel Money reference numbers to guest folios by hand takes hours. When references get lost, night audit stalls.\n\nAttach mobile money transaction references directly to the folio at payment. Reconciliation takes seconds, not hours, and every reference stays searchable on the guest stay.",
+    "hashtags": [
+      "#ZanzibarHotels",
+      "#HotelOperations",
+      "#EastAfricaHospitality",
+      "#HotelManagement"
+    ],
+    "imagePrompt": "A back-office finance desk inside a quiet coral-stone hotel in Stone Town, Zanzibar, with high arched windows overlooking turquoise water. In the late afternoon, quiet audit work is underway. To the right of center sits a plain, untitled dark teak desktop organizer containing a stack of plain, unlabelled cream-colored receipts. A classic brass desk lamp lights the polished mahogany surface, where an unbranded metal calculator and reading glasses rest beside a pair of hands holding a pencil. Composition has real depth and detail like a magazine cover illustration. Muted palette of terracotta, warm brass, sage green, and soft blue under soft flat light. Gouache and ink illustration with visible brush texture. Center band remains visually quiet.",
+    "template": "app",
+    "pillar": "industry-note",
+    "language": "en",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Zanzibar",
+    "series": null,
+    "feature": "mobile-money",
+    "angle": "end of day: twenty mobile payments and no names",
+    "backgroundPath": "state/bg/operra-2027-01-02-16-industry-note.png",
+    "format": "reel",
+    "style": "ink",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-02T13:00:00.000Z",
+    "createdAt": "2027-01-01T18:07:14.500Z",
+    "status": "pending",
+    "bgProvider": "moss-fast",
+    "bgSeed": 3135053074
+  },
+  {
+    "id": "operra-2027-01-02-20-feature-spotlight",
+    "eyebrow": "Bili na Malipo",
+    "headline": "Gharama zote za mgeni kwenye bili moja",
+    "body": "Kila huduma ya mgeni inaingia kwenye folio yake kwa miguso mitatu tu, bila kupoteza kumbukumbu mapokezi.",
+    "cta": "Tazama mfumo",
+    "caption": "Mgeni akitaka kuondoka asubuhi, bili inakuwa mjadala, sio? Mhudumu anaanza kutafuta risiti za vinywaji au huduma zilizosahaulika.\n\nKwenye Operra, kila gharama inayochukuliwa inaingia moja kwa moja kwenye folio ya mgeni kwa miguso mitatu tu. Kila mstari unaonyesha mchanganuo wa VAT ya 18% baada ya punguzo.\n\nHoteli yako ya Mwanza inakamilisha malipo kwa njia yoyote anayochagua mgeni bila kuchelewesha safari yake.",
+    "hashtags": [
+      "#HotelManagement",
+      "#MwanzaHotels",
+      "#EastAfricaHospitality",
+      "#OperraTech"
+    ],
+    "imagePrompt": "A bright management office inside a lakeside hotel in Mwanza, looking out through tall glass windows toward Lake Victoria with granite boulders visible in the calm water. To the right of centre, a plain untitled wooden tray holds a polished brass desk bell and a pair of reading glasses. Soft morning light fills the room, casting long gentle shadows across a clean wooden desk. In the background, a hotel manager stands out of focus near the window looking out at the lake. Composition is an illustrated scene with real depth and detailed textures, styled as a gouache and ink illustration with visible brush texture. Muted harmonious palette of indigo, ochre, warm white, and slate blue. The left half of the frame remains visually quiet with a shaded wall.",
+    "screen": "stay-mobile#0",
+    "template": "app",
+    "pillar": "feature-spotlight",
+    "language": "sw",
+    "brand": "operra",
+    "look": "blueprint",
+    "city": "Mwanza",
+    "series": null,
+    "feature": "guest-stay",
+    "angle": "checkout morning: the folio does not match what the guest remembers",
+    "backgroundPath": null,
+    "format": "poster",
+    "platforms": [
+      "facebook",
+      "instagram"
+    ],
+    "scheduledFor": "2027-01-02T17:00:00.000Z",
+    "createdAt": "2027-01-01T18:07:38.176Z",
+    "status": "pending"
   }
 ]

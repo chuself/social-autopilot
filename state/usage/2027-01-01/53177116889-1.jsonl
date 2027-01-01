@@ -1,0 +1,4 @@
+{"t":"2027-01-01T18:04:58.978Z","provider":"gemini","model":"gemini-3.5-flash","feature":"plan-carousel","post":"operra-2027-01-02-08-client-proof","in":3180,"out":659,"think":2130,"outAudio":0,"inImage":0,"ok":true,"wf":"plan-week"}
+{"t":"2027-01-01T18:05:55.717Z","provider":"gemini","model":"gemini-3.5-flash","feature":"plan-reel","post":"operra-2027-01-02-13-swahili-tip","in":3775,"out":443,"think":1705,"outAudio":0,"inImage":0,"ok":true,"wf":"plan-week"}
+{"t":"2027-01-01T18:07:14.499Z","provider":"gemini","model":"gemini-3.5-flash","feature":"plan-reel","post":"operra-2027-01-02-16-industry-note","in":3673,"out":350,"think":1689,"outAudio":0,"inImage":0,"ok":true,"wf":"plan-week"}
+{"t":"2027-01-01T18:07:38.174Z","provider":"gemini","model":"gemini-3.5-flash","feature":"plan-poster","post":"operra-2027-01-02-20-feature-spotlight","in":4393,"out":439,"think":2289,"outAudio":0,"inImage":0,"ok":true,"wf":"plan-week"}
