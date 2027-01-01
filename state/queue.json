@@ -21312,7 +21312,30 @@
     "createdAt": "2026-12-31T18:08:06.904Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 1804180599
+    "bgSeed": 1804180599,
+    "reel": {
+      "file": "operra-2027-01-01-16-pain-point.mp4",
+      "url": "https://alice-media-861976599182.s3.eu-north-1.amazonaws.com/reels/operra-2027-01-01-16-pain-point.mp4",
+      "beats": [
+        "Mgeni anasubiri na chumba kimeshasafishwa, sio?",
+        "Gusa Tayari, mapokezi wanaona kiko wazi",
+        "Weka alama taulo au vitu vya minibar",
+        "Mapokezi wanaona chumba kiko tayari mara moja"
+      ],
+      "narration": "Mgeni wako anakaa mapokezi akisubiri chumba, kumbe usafi ulishamalizika kitambo. Ukiwa na Operra, mhudumu akimaliza kusafisha na kuweka alama ya vitu vilivyotumika, anagusa chumba kiko tayari. Mapokezi wanapata taarifa papo hapo na kukabidhi funguo bila kuchelewa.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:hk-mobile#0-1",
+        "app:hk-mobile#3",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2027-01-01T10:06:56.763Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2027-01-01-20-number-that-lands",
