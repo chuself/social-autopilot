@@ -21475,7 +21475,30 @@
     "createdAt": "2027-01-01T18:05:55.718Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 3280571306
+    "bgSeed": 3280571306,
+    "reel": {
+      "file": "operra-2027-01-02-13-swahili-tip.mp4",
+      "url": "https://alice-media-861976599182.s3.eu-north-1.amazonaws.com/reels/operra-2027-01-02-13-swahili-tip.mp4",
+      "beats": [
+        "Maombi ya meza yametapakaa kila mahali, sio?",
+        "Wateja wanaomba meza kupitia link moja",
+        "Kila meza iliyothibitishwa inaonekana wazi",
+        "Hakuna meza kuingiliana tena mwishoni mwa wiki"
+      ],
+      "narration": "Jumamosi ikifika, maombi ya meza yanatanda kwenye meseji na simu bila utaratibu, sio? Wateja wanaomba meza kupitia link moja maalum, kisha timu yako inathibitisha kila ombi. Operra inaonyesha meza zote mgahawani bila vurugu.",
+      "hasVoice": true,
+      "engine": "studio",
+      "scenes": [
+        "place",
+        "ui-screen:booking",
+        "ui-screen:tables",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2027-01-01T20:49:00.696Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2027-01-02-16-industry-note",
