@@ -18868,7 +18868,7 @@
     "heldFigures": [
       "14"
     ],
-    "missedAt": "2027-01-01T12:14:38.742Z"
+    "missedAt": "2027-01-01T13:15:07.963Z"
   },
   {
     "id": "operra-2026-12-22-13-number-that-lands",
@@ -18925,7 +18925,7 @@
     },
     "lastAttempt": "2027-01-01T12:14:38.813Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2027-01-01T12:14:38.742Z"
+    "missedAt": "2027-01-01T13:15:07.964Z"
   },
   {
     "id": "operra-2026-12-22-16-client-proof",
@@ -20336,7 +20336,7 @@
     },
     "lastAttempt": "2027-01-01T12:14:38.813Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2027-01-01T12:14:38.742Z"
+    "missedAt": "2027-01-01T13:15:07.964Z"
   },
   {
     "id": "operra-2026-12-28-16-client-proof",
@@ -20875,7 +20875,7 @@
     },
     "lastAttempt": "2027-01-01T12:14:38.813Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2027-01-01T12:14:38.742Z"
+    "missedAt": "2027-01-01T13:15:07.964Z"
   },
   {
     "id": "operra-2026-12-30-20-feature-spotlight",
@@ -21042,7 +21042,7 @@
     },
     "lastAttempt": "2027-01-01T12:14:38.813Z",
     "lastSkipReason": "filmed but past the 6h lateness cutoff",
-    "missedAt": "2027-01-01T12:14:38.742Z"
+    "missedAt": "2027-01-01T13:15:07.964Z"
   },
   {
     "id": "operra-2026-12-31-16-client-proof",
@@ -21314,7 +21314,7 @@
     ],
     "scheduledFor": "2027-01-01T13:00:00.000Z",
     "createdAt": "2026-12-31T18:08:06.904Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 1804180599,
     "reel": {
@@ -21338,10 +21338,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2027-01-01T10:06:56.763Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2027-01-01T13:16:25.887Z",
+      "postIds": [
+        "instagram:18093319124334145",
+        "facebook:1488836909985930"
+      ]
     },
-    "lastAttempt": "2027-01-01T12:14:38.814Z",
-    "lastSkipReason": "filmed, waiting for its 16:00 EAT slot"
+    "lastAttempt": "2027-01-01T13:16:25.887Z"
   },
   {
     "id": "operra-2027-01-01-20-number-that-lands",
