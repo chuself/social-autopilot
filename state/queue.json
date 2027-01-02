@@ -21542,7 +21542,30 @@
     "createdAt": "2027-01-01T18:07:14.500Z",
     "status": "pending",
     "bgProvider": "moss-fast",
-    "bgSeed": 3135053074
+    "bgSeed": 3135053074,
+    "reel": {
+      "file": "operra-2027-01-02-16-industry-note.mp4",
+      "url": "https://alice-media-861976599182.s3.eu-north-1.amazonaws.com/reels/operra-2027-01-02-16-industry-note.mp4",
+      "beats": [
+        "Mobile payments arrive without guest names, right?",
+        "Mobile money? Type the transaction code",
+        "Checked in, and the bill is open",
+        "Reconciliation takes seconds and stays searchable"
+      ],
+      "narration": "Mobile payments arrive without guest names, right? Matching reference codes late at night stalls your audit. Operra attaches mobile money transaction references directly to the guest folio during payment. Every payment stays searchable, turning hours of night audit into seconds.",
+      "hasVoice": true,
+      "engine": "studio-ink",
+      "scenes": [
+        "place",
+        "app:checkin-mobile#3",
+        "app:checkin-mobile#4",
+        "payoff"
+      ],
+      "attempts": 1,
+      "warnings": [],
+      "builtAt": "2027-01-02T10:30:56.969Z",
+      "status": "ready"
+    }
   },
   {
     "id": "operra-2027-01-02-20-feature-spotlight",
