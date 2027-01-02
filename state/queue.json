@@ -21479,7 +21479,7 @@
     ],
     "scheduledFor": "2027-01-02T10:00:00.000Z",
     "createdAt": "2027-01-01T18:05:55.718Z",
-    "status": "pending",
+    "status": "posted",
     "bgProvider": "moss-fast",
     "bgSeed": 3280571306,
     "reel": {
@@ -21503,10 +21503,14 @@
       "attempts": 1,
       "warnings": [],
       "builtAt": "2027-01-01T20:49:00.696Z",
-      "status": "ready"
+      "status": "posted",
+      "postedAt": "2027-01-02T10:32:59.089Z",
+      "postIds": [
+        "instagram:17990418162137001",
+        "facebook:1695188375482453"
+      ]
     },
-    "lastAttempt": "2027-01-02T09:18:06.073Z",
-    "lastSkipReason": "filmed, waiting for its 13:00 EAT slot"
+    "lastAttempt": "2027-01-02T10:32:59.088Z"
   },
   {
     "id": "operra-2027-01-02-16-industry-note",
